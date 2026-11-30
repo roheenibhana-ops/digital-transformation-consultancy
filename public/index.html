@@ -206,6 +206,14 @@
   .base li{font-size:15.5px;line-height:1.5;color:var(--muted)}
   .base li b{display:block;color:var(--text);font-size:16px;margin-bottom:2px}
   @media(max-width:900px){.base{padding:22px 20px}.base ul{grid-template-columns:1fr}}
+  .jobs{padding:96px 0 40px}
+  .jgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+  .jcard{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:30px;display:flex;flex-direction:column;gap:6px}
+  .jn{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--amber);color:var(--ink);font-family:"Bebas Neue",sans-serif;font-size:28px;line-height:1;margin-bottom:10px}
+  .jk{color:var(--amber);font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+  .jcard h3{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:40px;line-height:1;margin:4px 0 8px}
+  .jcard p:last-child{color:var(--muted);font-size:16px}
+  @media(max-width:900px){.jgrid{grid-template-columns:1fr}.jobs{padding:72px 0 24px}}
   .fine{margin-top:26px;font-size:15px;color:var(--dim);max-width:52em}
 
   .proof{background:var(--panel);padding:96px 0}
@@ -551,6 +559,20 @@
   </div>
 </section>
 
+<section class="jobs" id="jobs">
+  <div class="wrap">
+    <p class="eyebrow">See it work</p>
+    <h2 class="big">What it does on a real job.</h2>
+    <p class="p">Three things that happened for the companies below. Nobody had to sit down and type any of it.</p>
+    <div class="jgrid">
+      <div class="jcard"><span class="jn">1</span><p class="jk">A quote request, answered</p><h3>A text sold two gutter cleans.</h3><p>A promo text went to 50 past customers. One replied. The quote was built and sent, and the customer approved it and paid the deposit. Nobody touched it.</p></div>
+      <div class="jcard"><span class="jn">2</span><p class="jk">A site visit, finished</p><h3>The visit became the quote.</h3><p>The owner wrote what was wrong on his paper form and took photos. Before he was back in the truck, the customer had a clear report and a quote built from his own price book.</p></div>
+      <div class="jcard"><span class="jn">3</span><p class="jk">A bill, switched off</p><h3>$433 a month, gone.</h3><p>He was about to pay $733 a month to connect his apps. The same job now runs inside his own app, and it's live.</p></div>
+    </div>
+    <div class="cta-row"><a class="btn" href="#apply">Get this for your business</a></div>
+  </div>
+</section>
+
 <section class="steps3" id="packages">
   <div class="wrap">
     <h2 class="big">Three steps. Start with one.</h2>
@@ -583,8 +605,8 @@
     <h2 class="big">Real home service businesses. Real leaks found.</h2>
     <p class="p">Here's what I found, and built, for three companies a lot like yours.</p>
     <div class="grid3b" style="margin-top:40px">
-      <div class="case"><p class="k">Holiday lighting · Sacramento, CA</p><h3>Santa's Lights</h3><p><strong>Found:</strong> paid ads closing at 1% while past customers brought in 55% of the money.</p><p><strong>Built:</strong> one app that ties every lead to a sold job: a live scoreboard, follow-up texts that chase quotes and pass the customer to a real person when it matters, and a plan to cut the middleman fees.</p><p><strong>Result:</strong> the middleman bill is switched off. It was $433 a month, with a jump to $733 coming.</p></div>
-      <div class="case"><p class="k">Gutters · Sacramento, CA</p><h3>Dunzo Gutters</h3><p><strong>Found:</strong> photos, calls and jobs scattered across four apps, with a fee every time they connected.</p><p><strong>Built:</strong> a fast new website, and one app that ties the calls, photos and jobs together.</p><p><strong>Result:</strong> a text to 50 past customers sold two gutter cleans start to finish. A customer replied, the quote was built and sent, and they approved it and paid the deposit. Nobody touched it.</p></div>
+      <div class="case"><p class="k">Holiday lighting · Sacramento, CA</p><h3>Santa's Lights</h3><p><strong>Found:</strong> paid ads closing at 1% while past customers brought in 55% of the money.</p><p><strong>Built:</strong> one app that ties every lead to a sold job: a live scoreboard, follow-up texts that chase quotes and pass the customer to a real person when it matters, and a plan to cut the middleman fees.</p></div>
+      <div class="case"><p class="k">Gutters · Sacramento, CA</p><h3>Dunzo Gutters</h3><p><strong>Found:</strong> photos, calls and jobs scattered across four apps, with a fee every time they connected.</p><p><strong>Built:</strong> a fast new website, and one app that ties the calls, photos and jobs together.</p></div>
       <div class="case"><p class="k">Home renovation &middot; Lindon, UT</p><h3>Pro-Worx Construction</h3><p><strong>Built:</strong> a new website with a 7-question project quiz that sends every answer straight into the sales pipeline, plus automatic follow-up so none of them go unanswered.</p><p><strong>Result:</strong> 180 organic leads in 12 months, and none of them go unanswered.</p></div>
     </div>
         <figure class="tmn">
