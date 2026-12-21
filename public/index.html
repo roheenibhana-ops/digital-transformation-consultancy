@@ -196,7 +196,7 @@
   .stk-head p{max-width:34ch;color:var(--muted);font-size:16px}
   .stk{position:sticky;top:calc(24px + var(--i)*14px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:center;padding:52px;border-radius:28px;margin-bottom:32px;min-height:540px;border:1px solid rgba(255,255,255,.07);box-shadow:0 -18px 50px rgba(0,0,0,.45)}
   .stk:last-child{margin-bottom:0}
-  .c1{background:#12233F}.c2{background:#1D1A12}.c3{background:#0F2A2A}.c4{background:#1E1830}.c5{background:#14233a}.c6{background:#241a10}
+  .c1{background:#12233F}.c2{background:#1D1A12}.c3{background:#0F2A2A}.c4{background:#1E1830}.c5{background:#14233a}.c6{background:#241a10}.c7{background:#2a1418}
   .stk-k{display:flex;align-items:center;gap:12px;font-weight:700;font-size:15px;color:var(--amber);letter-spacing:.5px;margin-bottom:18px}
   .stk-k span{width:40px;height:40px;border-radius:999px;border:1.5px solid rgba(255,176,32,.6);display:inline-flex;align-items:center;justify-content:center;font-family:"Bebas Neue",sans-serif;font-size:22px}
   .stk h4{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:clamp(38px,4.4vw,60px);line-height:.95;margin-bottom:16px}
@@ -241,6 +241,7 @@
   .stk-proof .pn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
   .stk-proof .pn span{font-size:13px;color:var(--soft);line-height:1.3}
   .stk-proof .pn b{display:block;font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:44px;line-height:1;color:#fff}
+  .stk-proof .pq{font-family:"Bebas Neue",sans-serif;font-size:32px;line-height:1.05;color:#fff}
   .stk-proof .pf{font-size:12.5px;color:var(--muted);margin-top:10px}
   .tl{display:flex;gap:14px;padding:0 0 16px;position:relative}
   .tl i{flex:0 0 14px;height:14px;border-radius:50%;border:3px solid #3B82F6;background:#F6F4EF;margin-top:3px;position:relative;z-index:1}
@@ -271,7 +272,7 @@
     .stk-m{padding:16px 0 10px}
     .p-tr{right:-6px}.p-bl{left:-6px}
   }
-  @media(max-width:520px){.mchip{font-size:12px;padding:7px 10px;white-space:normal;max-width:78%}.p-tr{right:-4px;top:-16px}.p-bl{left:-4px;bottom:-18px}.cb b{min-width:96px;font-size:24px}.c-lg{display:none}.c-sh{display:inline}.mk{padding:26px 16px 38px}}
+  @media(max-width:520px){.mchip{font-size:12px;padding:7px 10px;white-space:normal;max-width:78%}.p-tr{right:-4px;top:-16px}.p-bl{left:-4px;bottom:-18px}.cb b{min-width:96px;font-size:24px}.c-lg{display:none}.c-sh{display:inline}.mk-td .dr{grid-template-columns:54px 1fr;row-gap:4px}.mk-td .dr .tag{grid-column:2;justify-self:start}.mk{padding:26px 16px 38px}}
   @media(min-width:901px){.stk{min-height:0;height:var(--sh,640px)}}
   @media(min-width:901px) and (max-height:779px){.stk{position:relative;top:auto;height:auto;min-height:540px}}
   @media (prefers-reduced-motion:reduce){.js-stk .rv{opacity:1;transform:none;transition:none}.typing span{animation:none}.stk{position:relative;top:auto}}
@@ -779,6 +780,20 @@
   <div class="tl rv" style="--d:2"><i></i><div><b>Follow up on the quote</b><span>Fri</span></div></div>
   <div class="tl ok rv" style="--d:3"><i></i><div><b>Approved</b><span>Mon</span></div></div>
   <span class="mchip am p-tr rv" style="--d:4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Nobody goes cold</span>
+</div></div>
+      </article>
+      <article class="stk c7" style="--i:6">
+        <div class="stk-t"><p class="stk-k"><span>7</span>Christmas lights</p><h4>Every takedown planned before New Year.</h4><p>HOA deadlines, dates customers asked for in texts and calls, and area by area so the crew never goes back. Recut every evening, and next season's quote goes out after.</p><div class="stk-proof"><p class="pk">Santa's Lights, this season</p><p class="pq">Three weeks of takedown stress, off the owner's plate.</p><p class="pf">Every home planned in one go, then kept right every evening as new installs and customer requests come in.</p></div></div>
+        <div class="stk-m"><div class="mk mk-td">
+  <div class="mk-h"><b>Takedown plan</b><span>24 days · Jan 2 to 29</span></div>
+  <div class="dr rv" style="--d:0"><i>Jan 2</i><div><b>Serrano</b><span>El Dorado Hills · HOA</span></div><em class="tag tag-am">HOA: down by Jan 15</em></div>
+  <div class="dr rv" style="--d:1"><i>Jan 3</i><div><b>Rest of El Dorado Hills, Folsom</b><span>One batch, straight after</span></div><em class="tag">Never back</em></div>
+  <div class="dr rv" style="--d:2"><i>Jan 9</i><div><b>Gold River</b><span>Done with that batch</span></div><em class="tag">By Jan 10</em></div>
+  <div class="dr rv" style="--d:3"><i>Jan 20</i><div><b>Land Park, Curtis Park</b><span>Held back on purpose</span></div><em class="tag">Not before Jan 20</em></div>
+  <p class="mk-k">Read from a customer's text · example</p>
+  <p class="mk-p rv" style="--d:4">"Can they come down before the 7th?" <em class="tag tag-gr">Booked Jan 5</em></p>
+  <span class="mchip am p-tr rv" style="--d:5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Recut every evening at 4:40</span>
+  <span class="mchip  p-bl rv" style="--d:6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Next season's quote, $100 deposit</span>
 </div></div>
       </article>
     </section>
