@@ -76,7 +76,7 @@ Claude runs the Plan First Studio Instagram through Buffer (organization "My Org
 2. DONE (Dec 2026): applicants and scorecard takers go straight to the Calendly embed on `thanks.html`. When ad pixels go live, fire the Lead event on arrival and a separate Schedule event from Calendly's `calendly.event_scheduled` message, and tag `from=scorecard` apart.
 3. DONE: the owner confirmed all clients (Clark, Bryant at Pro-Worx and the realtors and clinics in the logo strip) are fine with being named, and with the screenshots and testimonial. Do not raise client permission again.
 4. Add base pixel/tag code to the `<head>` of all three pages when ads start.
-6. DONE (2026-12-21): test submissions sent from the live site (application form and scorecard), both saved and alerted; the owner deleted the test rows from D1 `leads`.
+6. DONE (2026-12-21): test submissions sent from the live site (application form and scorecard), both returned 200 and reached the booking and score pages; the owner deleted the test rows from D1 `leads`.
 7. Write down what a build phase and the monthly run + coach include, so scope stays fixed.
 
 ## Possible next work
