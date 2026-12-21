@@ -190,8 +190,36 @@
   @media (max-width:520px){.lk{flex-wrap:wrap}.lk>div:nth-child(2){flex:1 1 0;min-width:0}.lk .pay{margin-left:50px}.board{padding:22px 18px}}
   .lk .pay{margin-left:auto;flex:0 0 auto;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:rgba(255,176,32,.14);color:var(--amber)}
   .lk .pay.m{background:rgba(59,130,246,.16);color:var(--blue)}
-  .noforms{margin-top:64px;max-width:760px;margin-bottom:24px}
-  .nf-h{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:clamp(34px,4.5vw,52px);line-height:1;margin:10px 0 14px}
+  .pfl{margin-top:40px;background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:28px}
+  .fl-top{display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;align-items:baseline;margin-bottom:22px}
+  .fl-top h3{font-size:36px;line-height:1}
+  .fl-log{font-size:14px;font-weight:700;color:var(--amber);min-height:1.4em;transition:opacity .3s}
+  .fl-log.fade{opacity:0}
+  .fl-row{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:fl}
+  .fl-st{position:relative;overflow:hidden;padding:18px 16px 16px;border-radius:16px;background:var(--panel);border:1px solid var(--line2);display:flex;flex-direction:column;gap:4px;transition:border-color .4s,background .4s,transform .4s;counter-increment:fl}
+  .fl-st:before{content:counter(fl);position:absolute;top:14px;right:16px;font-family:"Bebas Neue",sans-serif;font-size:22px;color:var(--dim)}
+  .fl-st:after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--amber);border-radius:0 0 0 16px;transition:width .4s}
+  .fl-ic{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:rgba(59,130,246,.14);margin-bottom:8px;transition:background .4s}
+  .fl-ic svg{width:26px;height:26px;fill:none;stroke:var(--blue);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:stroke .4s}
+  .fl-st b{font-size:17px;line-height:1.2}
+  .fl-s{font-size:14px;color:var(--muted)}
+  .fl-ticks{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+  .fl-ticks em{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:3px 7px;border-radius:999px;border:1px solid var(--line2);color:var(--dim);transition:all .3s;transition-delay:calc(var(--d)*.25s + .2s)}
+  .fl-st.on .fl-ticks em{color:var(--amber);border-color:rgba(255,176,32,.5);background:rgba(255,176,32,.1)}
+  .fl-st.on .fl-ticks em:before{content:"\2713  "}
+  .fl-st.on{border-color:rgba(255,176,32,.35)}
+  .fl-st.on:after{width:100%;border-radius:0 0 16px 16px}
+  .fl-st.on .fl-ic{background:rgba(255,176,32,.14)}
+  .fl-st.on .fl-ic svg{stroke:var(--amber)}
+  .fl-st.cur{border-color:var(--amber);background:rgba(255,176,32,.08);transform:translateY(-4px)}
+  .fl-st.cur .fl-ic{animation:flpulse 1.6s ease-out infinite}
+  @keyframes flpulse{0%{box-shadow:0 0 0 0 rgba(255,176,32,.5)}100%{box-shadow:0 0 0 14px rgba(255,176,32,0)}}
+  .fl-st{cursor:pointer}.fl-st:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+  .fl-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .fl-foot{margin-top:18px;font-size:14px;color:var(--muted)}
+  @media(max-width:900px){.fl-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:520px){.pfl{padding:22px 18px}.fl-row{grid-template-columns:1fr;gap:10px}.fl-st{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:12px;padding:12px 40px 12px 12px}.fl-ic{margin:0;width:40px;height:40px}.fl-st b{flex:1 1 0;min-width:0}.fl-s{flex-basis:100%;padding-left:52px;margin-top:-6px}.fl-ticks{padding-left:52px;margin-top:2px}.fl-st:before{top:50%;transform:translateY(-50%)}.fl-st.cur{transform:none}}
+  @media (prefers-reduced-motion:reduce){.fl-st,.fl-st:after,.fl-ic,.fl-ic svg,.fl-ticks em,.fl-log{transition:none}.fl-st.cur .fl-ic{animation:none}.fl-st.cur{transform:none}}
   .ph{border-left:4px solid var(--amber);background:var(--panel);border-radius:0 14px 14px 0;padding:16px 18px;margin-bottom:12px}
   .ph .t{font-family:"Bebas Neue",sans-serif;font-size:26px;letter-spacing:1px;color:var(--amber);line-height:1}
   .ph ul{margin:8px 0 0 18px;color:var(--muted);font-size:15px}
@@ -609,49 +637,20 @@
       <div class="jcard"><span class="jn">2</span><p class="jk">A site visit, finished</p><h3>The visit became the quote.</h3><p>The crew took photos and talked through the job on their phones. The app wrote the customer a report card of what was done and found, checked it against the job, and drafted the quote from the owner's own price book for the office to send. If anything didn't add up, it held the card for a person.</p></div>
       <div class="jcard"><span class="jn">3</span><p class="jk">A bill, switched off</p><h3>$433 a month, gone.</h3><p>He was about to pay $733 a month to connect his apps. The same job now runs inside his own app, and it's live.</p></div>
     </div>
-    <div class="boards" style="margin-top:40px">
-      <div class="board" aria-label="One quote request, step by step">
-        <div class="bh"><h3>A quote request at 7:12pm</h3><span>An example evening</span></div>
-        <div class="ph"><div class="t">7:12pm · It comes in</div><ul><li>A homeowner texts asking for a price. The crew is packing up and the office has gone home.</li></ul></div>
-        <div class="ph"><div class="t">7:17pm · Nobody has replied, so it does</div><ul><li>If nobody on the team has answered in 5 minutes, it picks up the lead and asks one question by text. Just one.</li></ul></div>
-        <div class="ph"><div class="t">The evening · One question at a time</div><ul><li>It keeps asking until it has what the price book needs, then stops. Anything after the evening cut off is answered at 8am. Nothing goes at night.</li></ul></div>
-        <div class="ph"><div class="t">Once it can price it · A draft quote is waiting</div><ul><li>It builds a draft quote in the job app from the owner's own price book. A person checks it and sends it.</li></ul></div>
-        <div class="ph"><div class="t">The days after · Nobody goes cold</div><ul><li>Follow ups on the quote, a text when a day is booked or moves, and a check in before the work.</li></ul></div>
-        <div class="ph"><div class="t">"Can you do Friday instead?"</div><ul><li>It checks the crew and the day, moves the visit in the job app, then tells them. No phone tag.</li></ul></div>
-      </div>
-      <div class="board" aria-label="What it checks before it texts a customer">
-        <div class="bh"><h3>Checks before it texts</h3><span>Every time</span></div>
-        <div class="lk"><div class="r">1</div><div><b>The job app</b><i>Jobber</i><em>Is there already a quote, a job or a booked visit? Has it moved?</em></div></div>
-        <div class="lk"><div class="r">2</div><div><b>Your phone texts and calls</b><i>Quo</i><em>Did someone on the team already talk to them?</em></div></div>
-        <div class="lk"><div class="r">3</div><div><b>Your customer app</b><i>GoHighLevel</i><em>A do not contact note, an open complaint, or a STOP</em></div></div>
-        <div class="lk"><div class="r">4</div><div><b>The crew's job photos</b><i>CompanyCam</i><em>So a report says what was really done that day</em></div></div>
-        <div class="lk"><div class="r">5</div><div><b>The weather and the crew</b><em>Rain, cold or a crew member off sick changes the day</em></div></div>
-        <div class="lk"><div class="r">!</div><div><b>Can't read one? It waits.</b><em>It holds the text for a person. It never guesses.</em></div></div>
-      </div>
-    </div>
-    <div class="noforms">
-      <p class="eyebrow">No forms for the crew</p>
-      <h3 class="nf-h">They take photos and talk. The app does the paperwork.</h3>
-      <p class="p">Tradies don't fill in forms at the end of a long day, so I don't ask them to. The crew uploads photos to CompanyCam and talks through the job, the way they'd tell the owner. The app reads the photos, hears what they said, and writes two things from it.</p>
-    </div>
-    <div class="boards">
-      <div class="board" aria-label="The customer report card, step by step">
-        <div class="bh"><h3>The customer report card</h3><span>After every visit</span></div>
-        <div class="ph"><div class="t">On the job · Photos and a few words</div><ul><li>Before and after photos, then a voice note on a photo, a walkthrough, or a short video. A photo of the paper card works too.</li></ul></div>
-        <div class="ph"><div class="t">After the visit · The card writes itself</div><ul><li>It reads the photos and what the crew said, then writes the customer a report card: what was done today, what it found, and the photos to show it.</li></ul></div>
-        <div class="ph"><div class="t">Before it goes · Checked against the job</div><ul><li>It checks the card against the job in Jobber, so it never recommends the work the crew just did. A complaint, a dispute or no photos to show? It holds the card for a person.</li></ul></div>
-        <div class="ph"><div class="t">Later that day · It keeps up</div><ul><li>The crew adds more photos or another note? The card updates on the same link, and the customer gets a short text to have a look.</li></ul></div>
-        <div class="ph"><div class="t">Work it found · A draft quote</div><ul><li>Anything that needs work becomes a draft quote from the owner's price book, for the office to check and send.</li></ul></div>
-      </div>
-      <div class="board" aria-label="The crew card for each job">
-        <div class="bh"><h3>The crew card</h3><span>Before every job</span></div>
-        <div class="lk"><div class="r">1</div><div><b>What to bring</b><em>Gutter feet, size, colour, downspouts, end caps, guards and filters, read from the quote, the notes, the customer's texts and calls, and the photos.</em></div></div>
-        <div class="lk"><div class="r">2</div><div><b>The house</b><em>Stories, the roof, how to get in, the gate code and the dog.</em></div></div>
-        <div class="lk"><div class="r">3</div><div><b>Where it came from</b><em>Every line says its source. Read off a photo or estimated? It's marked to check. Not known? It goes on the list to check on site, never made up.</em></div></div>
-        <div class="lk"><div class="r">4</div><div><b>Something changed?</b><em>The crew types a line in Jobber or snaps a photo of a piece of paper. The card updates.</em></div></div>
-        <div class="lk"><div class="r">5</div><div><b>The night before</b><em>The crew lead gets a text with a link to each card for tomorrow. The link is on the job in Jobber too.</em></div></div>
-      </div>
-    </div>
+    <section class="pfl" id="flow" aria-labelledby="flow-h">
+      <div class="fl-top"><h3 id="flow-h">The whole flow</h3><span class="fl-log" aria-hidden="true">7:12pm · a homeowner texts for a price</span></div>
+      <ol class="fl-row">
+        <li class="fl-st" tabindex="0" data-log="7:12pm · a homeowner texts for a price"><span class="fl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span><b>A request comes in</b><span class="fl-s">Text, call or form</span><span class="fl-sr">7:12pm · a homeowner texts for a price</span></li>
+        <li class="fl-st" tabindex="0" data-log="Already quoted? Told us STOP? Talking to the team? It checks"><span class="fl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><b>It checks first</b><span class="fl-s">Job app, phone and CRM</span><span class="fl-ticks"><em style="--d:0">Jobber</em><em style="--d:1">Quo</em><em style="--d:2">GoHighLevel</em></span><span class="fl-sr">Already quoted? Told us STOP? Talking to the team? It checks</span></li>
+        <li class="fl-st" tabindex="0" data-log="A draft waits for the office to send"><span class="fl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7M9 7h4"/></svg></span><b>Draft quote</b><span class="fl-s">From your price book</span><span class="fl-sr">A draft waits for the office to send</span></li>
+        <li class="fl-st" tabindex="0" data-log="Roof washes only in good weather. Rain day marked? It rebooks and tells them"><span class="fl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/><path d="M9 15l2 2 4-4"/></svg></span><b>Booked by route</b><span class="fl-s">Fills each day, nearest jobs first</span><span class="fl-ticks"><em style="--d:0">Nearest jobs</em><em style="--d:1">Weather</em><em style="--d:2">One crew</em><em style="--d:3">Installs first</em></span><span class="fl-sr">Roof washes only in good weather. Rain day marked? It rebooks and tells them</span></li>
+        <li class="fl-st" tabindex="0" data-log="What to bring is on the job in Jobber"><span class="fl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span><b>Crew card</b><span class="fl-s">What to bring</span><span class="fl-sr">What to bring is on the job in Jobber</span></li>
+        <li class="fl-st" tabindex="0" data-log="Photos and a few words. A snap of the paper card works too"><span class="fl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span><b>Photos and talk</b><span class="fl-s">Photos, voice or video</span><span class="fl-sr">Photos and a few words. A snap of the paper card works too</span></li>
+        <li class="fl-st" tabindex="0" data-log="Checked against the job. Anything off is held for a person"><span class="fl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h4M7 13h10M7 16h6"/><circle cx="16" cy="9" r="1.5"/></svg></span><b>Report card</b><span class="fl-s">Checked against the job</span><span class="fl-sr">Checked against the job. Anything off is held for a person</span></li>
+        <li class="fl-st" tabindex="0" data-log="Follow ups, and a draft for the next job"><span class="fl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg></span><b>Nobody goes cold</b><span class="fl-s">Work it found, drafted</span><span class="fl-sr">Follow ups, and a draft for the next job</span></li>
+      </ol>
+      <p class="fl-foot">Nothing extra for the crew to fill in. Can't read a source? It waits for a person. It never guesses.</p>
+    </section>
     <div class="cta-row"><a class="btn" href="#apply">Get this for your business</a></div>
   </div>
 </section>
@@ -915,6 +914,26 @@
   var rt; window.addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(build, 150); });
   view.addEventListener('mouseenter', function(){ paused = true; });
   view.addEventListener('mouseleave', function(){ paused = false; });
+})();
+</script>
+<script>
+(function(){
+  var box=document.getElementById('flow'); if(!box) return;
+  var st=box.querySelectorAll('.fl-st'), log=box.querySelector('.fl-log'), i=-1, t=null;
+  var still=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function show(n){
+    for(var k=0;k<st.length;k++){st[k].classList.toggle('on',k<=n);st[k].classList.toggle('cur',k===n);}
+    log.classList.add('fade');
+    setTimeout(function(){log.textContent=st[n].getAttribute('data-log');log.classList.remove('fade');},250);
+  }
+  function step(){ i=(i+1)%(st.length+1); if(i===st.length){ for(var k=0;k<st.length;k++){st[k].classList.remove('cur');} return; } show(i); }
+  function go(){ if(!t){ t=setInterval(step,1900); if(i<0) step(); } }
+  function stop(){ clearInterval(t); t=null; }
+  if(still){ for(var k=0;k<st.length;k++){st[k].classList.add('on');} log.textContent='From the first text to the report card'; return; }
+  for(var k=0;k<st.length;k++){(function(n){var pick=function(){stop();i=n;show(n);go();};st[n].addEventListener('click',pick);st[n].addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick();}});})(k);}
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(e){ e[0].isIntersecting?go():stop(); },{threshold:.35}).observe(box);
+  } else go();
 })();
 </script>
 </body>
