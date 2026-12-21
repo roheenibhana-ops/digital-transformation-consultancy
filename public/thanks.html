@@ -70,6 +70,28 @@
   </div>
 </section>
 <script>
+  // Free bot check: same booking, worded for the bot check.
+  (function(){
+    if (!/[?&]from=botcheck/.test(location.search)) return;
+    document.title = 'Book your free bot check | Plan First Studio';
+    var h = document.querySelector('.hero h1');
+    if (h) h.innerHTML = 'Got it. <em>Now pick a time.</em>';
+    var p = document.querySelector('.hero p');
+    if (p) p.textContent = "Pick a time for your free 30-minute bot check below. I'll read what you sent before we talk. Bring screenshots of the bot, what it does and what it costs to run, if you have them.";
+    document.addEventListener('DOMContentLoaded', function(){
+      var b = document.querySelector('.book h2');
+      if (b) b.textContent = 'Book your free 30-minute bot check';
+      var steps = [
+        ["I read what you sent before we talk", "So the 30 minutes go on your bot, not on background."],
+        ["We go through your bot together", "Thirty minutes, free. Why the bill is what it is, where it could text a customer the wrong thing, and what it can't see. No pitch deck, no obligation."],
+        ["You decide what's next", "Keep running it as it is, fix it yourself, or have me build it properly. If you want that, the next step is discovery: $2,500, credited in full to your build."]
+      ];
+      var ol = document.querySelector('.steps');
+      if (ol) { ol.innerHTML = ''; steps.forEach(function(s){ var li = document.createElement('li'), d = document.createElement('div'), h3 = document.createElement('h3'), p = document.createElement('p'); h3.textContent = s[0]; p.textContent = s[1]; d.appendChild(h3); d.appendChild(p); li.appendChild(d); ol.appendChild(li); }); }
+      var ul = document.querySelector('.ready ul');
+      if (ul) { ul.innerHTML = ''; ['Screenshots of the bot, or a rough list of what it does', 'Your last AI bill, if you have it', 'Which tools it touches (CRM, job software, phones)', "No prep needed if you'd rather talk it through"].forEach(function(t){ var li = document.createElement('li'); li.textContent = t; ul.appendChild(li); }); }
+    });
+  })();
   // Scorecard visitors have not sent an application: say what the call is for instead.
   (function(){
     if (!/[?&]from=scorecard/.test(location.search)) return;
@@ -77,7 +99,9 @@
     var h = document.querySelector('.hero h1');
     if (h) h.innerHTML = 'Your score is in. <em>Now pick a time.</em>';
     var p = document.querySelector('.hero p');
-    if (p) p.textContent = "Bring your score. In 30 minutes we'll look at your top leaks and which one to plug first. No pitch deck, no obligation.";
+    if (p) p.textContent = /[?&]bot=1/.test(location.search)
+      ? "Bring your score and your bot. In 30 minutes we'll look at your top leaks, which one to plug first, and go through your bot. No pitch deck, no obligation."
+      : "Bring your score. In 30 minutes we'll look at your top leaks and which one to plug first. No pitch deck, no obligation.";
     document.addEventListener('DOMContentLoaded', function(){
       var first = document.querySelector('.steps li');
       if (first) first.hidden = true;

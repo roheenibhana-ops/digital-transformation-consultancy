@@ -10,7 +10,7 @@ Static two-page funnel for a business analyst who builds. It sells a paid discov
 - `public/robots.txt`, `public/sitemap.xml`, `public/img/og.png`: crawl hints and the social share image (LinkedIn link previews). Canonical and Open Graph tags point at planfirststudio.com
 - `public/img/trades/`: eight free stock photos from Pexels (Pexels License: free for commercial use, no attribution needed; do not imply the people shown endorse the business). Photo IDs: roofing 33404248, concrete 37121405, builders 33405084, gutters 35153375, lighting 1472673, HVAC 5463575, landscaping 5231236, solar 9875418
 - `public/img/clients/`: client logos in the scrolling "Businesses I've built for" strip on the landing page (Santa's Lights, Dunzo Gutters, Pro-Worx Construction, Alex Yu Team, Form + Function, Legacy Real Estate Team, Peninsula Osteopaths, A Better Way Realty, Jana Adams & Associates). Supplied by the owner; Peninsula's logo is white so it sits on a dark tile. Jana Adams & Associates stays: the owner confirmed she was a client (Dec 2026)
-- `public/thanks.html`: booking page. Applicants land here straight after applying, and scorecard takers via "Book my call" (`?from=scorecard` swaps the heading and hides the application step). The Calendly embed is prefilled from sessionStorage `pfs_lead` (name, email, a1 business, a2 headache or score summary)
+- `public/thanks.html`: booking page. Applicants land here straight after applying, and scorecard takers via "Book my call" (`?from=scorecard` swaps the heading and hides the application step; `&bot=1` adds the bot line for scorecard takers whose AI answer was costly, wrong or fine). `?from=botcheck` (free bot check) swaps the title, heading, steps and the ready list. The Calendly embed is prefilled from sessionStorage `pfs_lead` (name, email, a1 business, a2 headache or score summary)
 - `src/worker.js`: serves the site and handles `POST /api/lead`, saving each lead to the Cloudflare D1 table in `db/schema.sql`
 - `wrangler.jsonc`: Cloudflare config (assets folder `public/`, D1 binding)
 - `CLAUDE.md`: this brief
@@ -34,6 +34,8 @@ Funnel: landing page (calculator, scorecard, application) -> fit call (30 min) -
 Everything runs on the client's own accounts. Their data, their accounts and their setup are theirs, and nothing is locked to the owner. The underlying system and methods stay Plan First Studio's, licensed to the client for their business, so the base can be reused for other clients (owner's decision, Dec 2026). The client agreement must say the same. Admin access stays with the owner until the final invoice is paid.
 
 Platform-agnostic: works with the client's own CRM and field software as long as there is a usable API.
+
+Free bot check (Dec 2026, owner's decision): for owners who built their own bot (ChatGPT, Grok and the like). A free 30-minute call, no written report; it covers why the bill is what it is, where the bot could text a customer the wrong thing, and what it can't see. The next step is paid discovery as usual. On the site: the `#botcheck` band below the scorecard box (the hero is unchanged), a link in the DIY FAQ answer, and a bot mode on the application form (`data-mode="bot"`, switched by any `#apply` link with `data-mode="bot"`). Bot mode prefixes `biggest_leak` with "Free bot check: ", sends people to `thanks.html?from=botcheck#book`, the owner's alert email subject starts "Free bot check: " and the MailerLite source is `botcheck` (any future applied group automation should branch on source). Same Calendly link as the fit call.
 
 ## Hard rules
 
@@ -69,6 +71,8 @@ var CONFIG = { webhookUrl: "/api/lead", thanksUrl: "thanks.html" };
 ## Social media (Dec 2026)
 
 Claude runs the Plan First Studio Instagram through Buffer (organization "My Organization", the planfirststudio Instagram channel). Owner's rule: every new post is saved as a Buffer DRAFT for the owner to approve; never schedule or publish one directly. Posts go out at 14:00 UTC, at most one a day, Monday to Saturday, and nothing between Christmas Eve and the first working day of January apart from Dec 28 to 30. Copy follows the hard rules above (no invented numbers, home services only) and the ownership wording: the client's data, accounts and setup are theirs, the underlying system is licensed. Never "once the final invoice is paid, it's yours" or "your system".
+
+Three bot check carousel drafts ("Built your own bot?", "It texted the wrong thing.", "It works fine. For now.") wait in Buffer for approval, suggested for Jan 20, 21 and 22 at 14:00 UTC.
 
 ## Open TODOs
 

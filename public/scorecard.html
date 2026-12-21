@@ -254,6 +254,15 @@
       var dbox = $('rdiy'), note = DIY_NOTE[diy]; dbox.innerHTML = '';
       if (note) { var dd = document.createElement('div'); dd.className = 'leak'; var dr = document.createElement('div'); dr.className = 'r'; dr.textContent = '+'; var dt = document.createElement('div'); var db = document.createElement('b'); db.textContent = note[0]; var ds = document.createElement('span'); ds.textContent = note[1]; dt.appendChild(db); dt.appendChild(ds); dd.appendChild(dr); dd.appendChild(dt); dbox.appendChild(dd); }
       dbox.hidden = !note;
+      // Built their own bot: the same call doubles as a free bot check.
+      var cp = document.querySelector('#res .cta p'), ca = document.querySelector('#res .cta a');
+      var BOT_LINE = {
+        costly: "Book a 30-minute call and bring your bot. I'll show you which leak to plug first, and go through why your bot's bill keeps climbing. The bot check is free.",
+        wrong: "Book a 30-minute call and bring your bot. I'll show you which leak to plug first, and go through where it gets things wrong. The bot check is free.",
+        fine: "Book a 30-minute call and bring your bot. I'll show you which leak to plug first, and give your bot a free check while we're at it."
+      };
+      if (cp) cp.textContent = BOT_LINE[diy] || "Book a 30-minute call and I'll show you how to fix it, and which leak to plug first.";
+      if (ca) ca.setAttribute('href', BOT_LINE[diy] ? 'thanks.html?from=scorecard&bot=1#book' : 'thanks.html?from=scorecard#book');
       btn.disabled = false; btn.textContent = 'Show my leaks';
       show('res');
     };

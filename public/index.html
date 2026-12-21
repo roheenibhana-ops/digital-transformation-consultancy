@@ -109,6 +109,25 @@
   .scorecta p{font-size:18px}
   .scorecta .k{font-weight:700;font-size:14px;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}
 
+  .botcheck{padding:24px 0 0}
+  .botcheck .box{background:var(--panel);border:2px solid var(--amber);border-radius:24px;padding:clamp(28px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:start}
+  .botcheck .tx .k{color:var(--amber);margin:0 0 8px;font-weight:700;font-size:14px;letter-spacing:2px;text-transform:uppercase}
+  #apH:focus{outline:none}
+  .botcheck h2{font-size:clamp(40px,5vw,64px);line-height:.95;margin:0 0 14px}
+  .botcheck .tx p{font-size:18px;color:var(--soft);margin:0 0 22px}
+  .botcheck .tx p.fine{font-size:15px;color:var(--muted);margin:16px 0 0}
+  .botcheck ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  .botcheck li{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:18px 20px 18px 58px;position:relative}
+  .botcheck li b{display:block;font-size:18px;color:var(--text);margin-bottom:4px}
+  .botcheck li span{color:var(--muted);font-size:16px}
+  .botcheck li i{position:absolute;left:18px;top:18px;width:26px;height:26px;border-radius:50%;background:var(--amber);color:var(--ink);font-style:normal;font-weight:800;font-size:14px;display:grid;place-items:center}
+  @media (max-width:900px){.botcheck .box{grid-template-columns:1fr}}
+  .apply .l .modesw{margin:22px 0 0;font-size:16px}
+  .apply .modesw a:focus-visible{outline-color:var(--ink)}
+  .formbox ::placeholder{color:var(--muted);opacity:1}
+  .apply .modesw a{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+  .apply .modesw a:hover{color:var(--ink);text-decoration-thickness:2px}
+
 
   .hero .nextstep{margin-top:14px;font-size:15px}
   .who{padding:96px 0 120px}
@@ -481,6 +500,25 @@
   </div>
 </section>
 
+<section class="botcheck" id="botcheck">
+  <div class="wrap">
+    <div class="box">
+      <div class="tx">
+        <p class="k">Built your own bot?</p>
+        <h2>Get a free 30-minute bot check.</h2>
+        <p>Plenty of trade owners have built a bot with ChatGPT, Grok or something similar. Show me yours on a call and I'll go through it with you.</p>
+        <a class="btn" href="#apply" data-mode="bot">Book my free bot check</a>
+        <p class="fine">Free, no obligation, and you keep what you built. If it's worth fixing properly, I'll tell you what that would take.</p>
+      </div>
+      <ul>
+        <li><i>1</i><b>Why the bill is what it is</b><span>Rereading every conversation, the biggest AI for every small job, running when nothing changed.</span></li>
+        <li><i>2</i><b>Where it could text a customer the wrong thing</b><span>A booked day that moved, someone who replied STOP, a complaint from yesterday.</span></li>
+        <li><i>3</i><b>What it can't see</b><span>Your job app, phones and CRM, and what's missing between them.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section class="jobs" id="jobs">
   <div class="wrap">
     <p class="eyebrow">See it work</p>
@@ -693,7 +731,7 @@
     <div class="faqg">
       <details open><summary>Couldn't we just hire a developer?</summary><p>Sure. A developer builds what you tell them. I find what's worth building.</p></details>
       <details><summary>We already tried software that was meant to fix this.</summary><p>Most of it fails because nobody worked out the real problem first. That's the step I do. And sometimes the fix isn't software at all.</p></details>
-      <details id="diy"><summary>Can't I just build a bot with ChatGPT or Grok?</summary><p>You can, and plenty of trade owners are. I keep seeing them in Facebook groups asking why the AI bill is so high. A bot without a plan answers fast and gets it wrong. I start with where your quotes go cold. Then I build something that checks your job app, phones and texts before it messages a customer, and only spends when something has changed. It runs on your own accounts, so you see every bill.</p></details>
+      <details id="diy"><summary>Can't I just build a bot with ChatGPT or Grok?</summary><p>You can, and plenty of trade owners are. I keep seeing them in Facebook groups asking why the AI bill is so high. A bot without a plan answers fast and gets it wrong. I start with where your quotes go cold. Then I build something that checks your job app, phones and texts before it messages a customer, and only spends when something has changed. It runs on your own accounts, so you see every bill. Already built one? <a href="#botcheck">Get a free 30-minute bot check</a>.</p></details>
       <details><summary>What if it texts a customer something wrong?</summary><p>Each part can run in preview (it shows you and sends nothing), approve (your team signs off each text) or live. It checks your job app, texts and calls again right before it sends, honours STOP, and if it can't read something it holds the text for a person instead of guessing.</p></details>
       <details><summary>We're swamped.</summary><p>Discovery takes about four hours of your team's time over two weeks.</p></details>
       <details><summary>$2,500 for a plan?</summary><p>It's credited in full to your build, and the plan is yours either way.</p></details>
@@ -706,24 +744,25 @@
 <section class="apply" id="apply">
   <div class="wrap">
     <div class="l">
-      <h2>Stop losing jobs.</h2>
-      <p>Apply for discovery, then pick a time for a 30-minute fit call straight away.</p>
-      <p class="s">Only 10 spots each month. High-ticket home service businesses doing $500k+ only.</p>
+      <h2 id="apH" tabindex="-1">Stop losing jobs.</h2>
+      <p id="apP">Apply for discovery, then pick a time for a 30-minute fit call straight away.</p>
+      <p class="s" id="apS">Only 10 spots each month. High-ticket home service businesses doing $500k+ only.</p>
       <ol class="next">
-        <li><div><b>Pick a time for your fit call.</b>Thirty minutes, booked as soon as you apply.</div></li>
-        <li><div><b>I read your application before we talk.</b>If it's not a fit, I'll tell you by email so nobody's time is wasted.</div></li>
-        <li><div><b>Paid discovery.</b>$2,500, credited in full to your build. You keep the plan either way.</div></li>
+        <li><div><b id="ap1b">Pick a time for your fit call.</b><span id="ap1">Thirty minutes, booked as soon as you apply.</span></div></li>
+        <li><div><b id="ap2b">I read your application before we talk.</b><span id="ap2">If it's not a fit, I'll tell you by email so nobody's time is wasted.</span></div></li>
+        <li><div><b id="ap3b">Paid discovery.</b><span id="ap3">$2,500, credited in full to your build. You keep the plan either way.</span></div></li>
       </ol>
+      <p class="modesw" id="modeSw"><a href="#apply" data-mode="bot" id="modeLink">Built your own bot? Book a free bot check instead.</a></p>
     </div>
     <div class="formbox">
-      <div id="sentBox" hidden style="padding:40px 0;text-align:center"><div style="font-family:'Bebas Neue',sans-serif;font-size:56px;line-height:1;color:var(--amber)">Got it.</div><p style="margin:12px 0 0;color:var(--muted)">Taking you to the booking page now.</p><p style="margin:22px 0 0"><a class="btn" href="thanks.html#book">Pick a time for your fit call</a></p></div>
+      <div id="sentBox" hidden style="padding:40px 0;text-align:center"><div style="font-family:'Bebas Neue',sans-serif;font-size:56px;line-height:1;color:var(--amber)">Got it.</div><p style="margin:12px 0 0;color:var(--muted)">Taking you to the booking page now.</p><p style="margin:22px 0 0"><a class="btn" href="thanks.html#book" id="sentLink">Pick a time for your fit call</a></p></div>
       <form id="applyForm" novalidate>
         <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>
         <div class="frow">
         <div class="f"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
         <div class="f"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
         </div>
-        <div class="f"><label for="f-phone">Mobile <span style="font-weight:400;color:var(--dim)">(optional, so I can reach you about the fit call)</span></label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"></div>
+        <div class="f"><label for="f-phone">Mobile <span style="font-weight:400;color:var(--dim)">(optional, so I can reach you about the <span id="phoneWhat">fit call</span>)</span></label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"></div>
         <div class="frow">
         <div class="f"><label for="f-biz">Business name</label><input id="f-biz" name="company" type="text" autocomplete="organization" required></div>
         <div class="f"><label for="f-web">Website <span style="font-weight:400;color:var(--dim)">(optional)</span></label><input id="f-web" name="website" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.com"></div>
@@ -732,7 +771,7 @@
         <div class="f"><label for="f-trade">Your trade</label><select id="f-trade" name="trade" required><option value="">Select…</option><option>Roofing</option><option>Concrete</option><option>Builder, remodeler or basement finishing</option><option>Gutters</option><option>Exterior or lighting</option><option>HVAC or plumbing</option><option>Landscaping</option><option>Solar</option><option>Other home service</option></select></div>
         <div class="f"><label for="f-rev">Yearly revenue</label><select id="f-rev" name="leads_per_month" required><option value="">Select…</option><option>$500k to $1M</option><option>$1M to $3M</option><option>$3M to $10M</option><option>$10M+</option></select></div>
         </div>
-        <div class="f"><label for="f-pain">What's your biggest headache right now?</label><textarea id="f-pain" name="biggest_leak" rows="3"></textarea></div>
+        <div class="f"><label for="f-pain" id="painL">What's your biggest headache right now?</label><textarea id="f-pain" name="biggest_leak" rows="3"></textarea></div>
         <div class="f" id="checkRow" hidden><label for="f-check" id="checkQ">Quick check</label><input id="f-check" name="check" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
         <button class="btn" type="submit" id="submitBtn">Apply and pick a time</button>
         <p class="msg" id="formMsg" role="alert">Something went wrong sending that. Please try again in a minute.</p>
@@ -823,6 +862,37 @@
     new IntersectionObserver(function(e){ onForm = e[0].isIntersecting; upd(); }).observe(form);
   })();
 
+  // ---- Free bot check: the same form, worded for someone who built their own bot ----
+  (function(){
+    var form = document.getElementById('applyForm');
+    var T = {
+      apply: { apH:'Stop losing jobs.', apP:'Apply for discovery, then pick a time for a 30-minute fit call straight away.', apS:'Only 10 spots each month. High-ticket home service businesses doing $500k+ only.',
+        ap1b:'Pick a time for your fit call.', ap1:'Thirty minutes, booked as soon as you apply.', ap2b:'I read your application before we talk.', ap2:"If it's not a fit, I'll tell you by email so nobody's time is wasted.", ap3b:'Paid discovery.', ap3:'$2,500, credited in full to your build. You keep the plan either way.',
+        painL:"What's your biggest headache right now?", phoneWhat:'fit call', sentLink:'Pick a time for your fit call', href:'thanks.html#book', btn:'Apply and pick a time', link:'Built your own bot? Book a free bot check instead.', ph:'' },
+      bot: { apH:'Book your free bot check.', apP:'Tell me a little about your business and your bot, then pick a time for a 30-minute call straight away.', apS:'Free, no obligation. For home service businesses doing $500k+.',
+        ap1b:'Pick a time for your bot check.', ap1:'Thirty minutes, booked as soon as you send this.', ap2b:'I read what you sent before we talk.', ap2:"Screenshots or a rough list of what it does help. You can bring them to the call.", ap3b:'You decide what happens next.', ap3:"Keep running it as it is, fix it yourself, or have me build it properly. If you want that, discovery is $2,500, credited in full to your build.",
+        painL:"What did you build, and what's going wrong?", phoneWhat:'bot check', sentLink:'Pick a time for your bot check', href:'thanks.html?from=botcheck#book', btn:'Send and pick a time', link:'Applying for discovery instead? Switch back.', ph:'For example: a ChatGPT bot that answers our website leads. The bill keeps going up.' }
+    };
+    function setMode(m){
+      var t = T[m];
+      form.setAttribute('data-mode', m);
+      ['apH','apP','apS','ap1b','ap1','ap2b','ap2','ap3b','ap3','painL','phoneWhat','sentLink'].forEach(function(id){ var el = document.getElementById(id); if (el) el.textContent = t[id]; });
+      document.getElementById('sentLink').setAttribute('href', t.href);
+      var sb = document.getElementById('submitBtn'); if (!sb.disabled) sb.textContent = t.btn;
+      document.getElementById('f-pain').placeholder = t.ph;
+      var l = document.getElementById('modeLink'); l.textContent = t.link; l.setAttribute('data-mode', m === 'bot' ? 'apply' : 'bot');
+    }
+    document.addEventListener('click', function(e){
+      var a = e.target.closest && e.target.closest('a[href="#apply"]');
+      if (!a) return;
+      var m = a.getAttribute('data-mode') === 'bot' ? 'bot' : 'apply', changed = form.getAttribute('data-mode') !== m;
+      setMode(m);
+      // Tell keyboard and screen reader users the form changed: focus its heading once the jump is done.
+      if (changed) setTimeout(function(){ var h = document.getElementById('apH'); if (h) h.focus({ preventScroll: true }); }, 50);
+    });
+    form.setAttribute('data-mode', 'apply');
+  })();
+
   // ---- Application form -> /api/lead ----
   (function(){
     var form = document.getElementById('applyForm'), btn = document.getElementById('submitBtn'), msg = document.getElementById('formMsg');
@@ -849,8 +919,9 @@
       form.querySelectorAll('[required]').forEach(function(f){ if (!bad && !f.checkValidity()) bad = f; });
       if (bad) { bad.reportValidity(); return; }
       if (!checkId) { loadCheck(); msg.textContent = 'One quick check to stop spam. Answer it just above the button, then send again.'; msg.style.display = 'block'; return; }
-      var data = {};
+      var data = {}, isBot = form.getAttribute('data-mode') === 'bot';
       new FormData(form).forEach(function(v,k){ if (k !== 'company_website' && k !== 'check') data[k] = v; });
+      if (isBot) { data.biggest_leak = 'Free bot check: ' + (data.biggest_leak || '(nothing written)'); }
       data.check_id = checkId; data.check_answer = (document.getElementById('f-check').value || '').trim();
       if (data.website) { data.company = (data.company || '') + ' · ' + data.website; } delete data.website;
       data.sms_consent = 'contact-ok';
@@ -864,8 +935,8 @@
       var opts = { method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams(data).toString() };
       if (!same) { opts.mode = 'no-cors'; }
       fetch(CONFIG.webhookUrl, opts)
-        .then(function(r){ if (same && !r.ok) { throw r; } try { sessionStorage.setItem('pfs_lead', JSON.stringify({ name: data.name || '', email: data.email || '', company: data.company || '', leak: data.biggest_leak || '', from: 'apply' })); } catch(e){} form.hidden = true; document.getElementById('sentBox').hidden = false; if (CONFIG.thanksUrl) { window.location.assign(CONFIG.thanksUrl + '#book'); } })
-        .catch(function(err){ btn.disabled = false; btn.textContent = 'Apply and pick a time'; msg.textContent = (err && err.status === 400) ? "That quick check answer isn't right. Here's a new question, have another go." : defMsg; msg.style.display = 'block'; if (err && err.status === 400) { loadCheck(); } });
+        .then(function(r){ if (same && !r.ok) { throw r; } try { sessionStorage.setItem('pfs_lead', JSON.stringify({ name: data.name || '', email: data.email || '', company: data.company || '', leak: data.biggest_leak || '', from: isBot ? 'botcheck' : 'apply' })); } catch(e){} form.hidden = true; document.getElementById('sentBox').hidden = false; if (CONFIG.thanksUrl) { window.location.assign(CONFIG.thanksUrl + (isBot ? '?from=botcheck' : '') + '#book'); } })
+        .catch(function(err){ btn.disabled = false; btn.textContent = form.getAttribute('data-mode') === 'bot' ? 'Send and pick a time' : 'Apply and pick a time'; msg.textContent = (err && err.status === 400) ? "That quick check answer isn't right. Here's a new question, have another go." : defMsg; msg.style.display = 'block'; if (err && err.status === 400) { loadCheck(); } });
     });
   })();
 </script>

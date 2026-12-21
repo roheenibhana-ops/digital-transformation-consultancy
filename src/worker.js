@@ -86,7 +86,8 @@ async function addToEmailTool(env, row, extra) {
     const isScorecard = row.company === 'Leak Scorecard';
     const group = isScorecard ? env.MAILERLITE_GROUP_SCORECARD : env.MAILERLITE_GROUP_APPLIED;
     const parts = (row.name || '').trim().split(/\s+/);
-    const fields = { name: parts[0] || '', last_name: parts.slice(1).join(' '), source: isScorecard ? 'scorecard' : 'application' };
+    const isBot = /^Free bot check:/.test(row.biggest_leak || '');
+    const fields = { name: parts[0] || '', last_name: parts.slice(1).join(' '), source: isScorecard ? 'scorecard' : isBot ? 'botcheck' : 'application' };
     if (!isScorecard && row.company) fields.company = row.company;
     if (row.biggest_leak && !isScorecard) fields.biggest_leak = row.biggest_leak;
     Object.assign(fields, extra);
@@ -113,7 +114,8 @@ async function alertOwner(env, row, extra, saved) {
     const from = env.ALERT_FROM || 'leads@planfirststudio.com';
     const one = s => String(s || '').replace(/[\r\n]+/g, ' ').trim();
     const isScorecard = row.company === 'Leak Scorecard';
-    const subject = (saved ? '' : 'NOT SAVED: ') + (isScorecard ? 'Scorecard: ' : 'Application: ') + one(row.name) +
+    const isBot = /^Free bot check:/.test(row.biggest_leak || '');
+    const subject = (saved ? '' : 'NOT SAVED: ') + (isScorecard ? 'Scorecard: ' : isBot ? 'Free bot check: ' : 'Application: ') + one(row.name) +
       (isScorecard ? (extra.leak_score ? ' (' + extra.leak_score + '/100)' : '') : (row.trade ? ', ' + one(row.trade) : ''));
     const show = [['Name', 'name'], ['Email', 'email'], ['Mobile', 'phone'], ['Business', 'company'], ['Trade', 'trade'],
       ['Revenue', 'leads_per_month'], ['Headache or score', 'biggest_leak'], ['Page', 'page_url'], ['Came from', 'referrer'],
