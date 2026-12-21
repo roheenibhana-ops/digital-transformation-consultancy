@@ -1,4 +1,6 @@
 // Serves the static site from ./public and handles POST /api/lead.
+import { EmailMessage } from 'cloudflare:email';
+
 const FIELDS = [
   'name','company','phone','email','trade','leads_per_month','field_software','crm',
   'biggest_leak','sms_consent','consent_text','consent_at','page_url','referrer','submitted_at',
@@ -51,6 +53,12 @@ export default {
       if (!c || !c.a.includes(ans)) return new Response('Check failed', { status: 400 });
     }
 
+    const extra = {};
+    for (const k of ['leak_score', 'top_leak_1', 'top_leak_2', 'top_leak_3']) {
+      const v = form.get(k); if (v) extra[k] = String(v).slice(0, 200);
+    }
+    const diyBot = String(form.get('diy_bot') || '').slice(0, 40);
+    let saved = true;
     try {
       const cols = Object.keys(row);
       await env.DB.prepare(
@@ -58,17 +66,15 @@ export default {
       ).bind(...cols.map(k => row[k])).run();
     } catch (e) {
       console.error('D1 insert failed', e);
-      return new Response('Could not save', { status: 502 });
+      saved = false;
     }
+    // Email the owner straight away, also when the save failed so the lead is never lost.
+    // Does nothing until the ALERT binding exists and ALERT_TO is set; never blocks or fails the lead.
+    ctx.waitUntil(alertOwner(env, row, diyBot ? Object.assign({ diy_bot: diyBot }, extra) : extra, saved));
+    if (!saved) return new Response('Could not save', { status: 502 });
     // Optional: add the person to the email tool so its automations can start.
     // Does nothing until MAILERLITE_API_KEY is set as a Worker secret.
-    if (env.MAILERLITE_API_KEY) {
-      const extra = {};
-      for (const k of ['leak_score', 'top_leak_1', 'top_leak_2', 'top_leak_3']) {
-        const v = form.get(k); if (v) extra[k] = String(v).slice(0, 200);
-      }
-      ctx.waitUntil(addToEmailTool(env, row, extra));
-    }
+    if (env.MAILERLITE_API_KEY) ctx.waitUntil(addToEmailTool(env, row, extra));
     return new Response('ok');
   }
 };
@@ -97,3 +103,44 @@ async function addToEmailTool(env, row, extra) {
   }
 }
 
+
+// Instant email to the owner for every lead, through Cloudflare Email Routing (send_email binding ALERT).
+// Setup: verify the inbox as a destination address in Email Routing for planfirststudio.com,
+// then add the Worker secret ALERT_TO with that address. Until both exist this does nothing.
+async function alertOwner(env, row, extra, saved) {
+  if (!env.ALERT || !env.ALERT_TO) return;
+  try {
+    const from = env.ALERT_FROM || 'leads@planfirststudio.com';
+    const one = s => String(s || '').replace(/[\r\n]+/g, ' ').trim();
+    const isScorecard = row.company === 'Leak Scorecard';
+    const subject = (saved ? '' : 'NOT SAVED: ') + (isScorecard ? 'Scorecard: ' : 'Application: ') + one(row.name) +
+      (isScorecard ? (extra.leak_score ? ' (' + extra.leak_score + '/100)' : '') : (row.trade ? ', ' + one(row.trade) : ''));
+    const show = [['Name', 'name'], ['Email', 'email'], ['Mobile', 'phone'], ['Business', 'company'], ['Trade', 'trade'],
+      ['Revenue', 'leads_per_month'], ['Headache or score', 'biggest_leak'], ['Page', 'page_url'], ['Came from', 'referrer'],
+      ['Source', 'utm_source'], ['Campaign', 'utm_campaign'], ['Ad', 'utm_content']];
+    const lines = [saved ? 'New lead, saved.' : 'The database save FAILED. This email is the only copy of this lead.', ''];
+    for (const [label, k] of show) if (row[k]) lines.push(label + ': ' + one(row[k]));
+    for (const [k, v] of Object.entries(extra)) lines.push(k + ': ' + one(v));
+    lines.push('', saved ? 'They were sent to the booking page. Check Calendly to see if they booked.' : 'They saw an error and were asked to try again, so they may send it twice.');
+    lines.push('Reply to this email to answer them directly.');
+    const replyTo = /^[^\s<>"@,;]+@[^\s<>"@,;]+\.[^\s<>"@,;]+$/.test(row.email || '') ? row.email : '';
+    const raw = [
+      'From: "Plan First Studio leads" <' + from + '>',
+      'To: <' + env.ALERT_TO + '>',
+      replyTo ? 'Reply-To: <' + replyTo + '>' : null,
+      'Subject: ' + mimeWord(subject),
+      'Date: ' + new Date().toUTCString(),
+      'Message-ID: <' + crypto.randomUUID() + '@planfirststudio.com>',
+      'MIME-Version: 1.0',
+      'Content-Type: text/plain; charset=utf-8',
+      'Content-Transfer-Encoding: base64',
+      '',
+      b64(lines.join('\r\n')).replace(/.{76}/g, '$&\r\n')
+    ].filter(x => x !== null).join('\r\n');
+    await env.ALERT.send(new EmailMessage(from, env.ALERT_TO, raw));
+  } catch (e) {
+    console.error('Owner alert failed', e);
+  }
+}
+function b64(s) { const bytes = new TextEncoder().encode(s); let bin = ''; for (const b of bytes) bin += String.fromCharCode(b); return btoa(bin); }
+function mimeWord(s) { const cp = Array.from(s), out = []; for (let i = 0; i < cp.length; i += 30) out.push('=?UTF-8?B?' + b64(cp.slice(i, i + 30).join('')) + '?='); return out.join('\r\n '); }

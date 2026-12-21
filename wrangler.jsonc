@@ -7,6 +7,8 @@
     "binding": "ASSETS",
     "run_worker_first": ["/api/*"]
   },
+  "send_email": [ { "name": "ALERT" } ],
+  "vars": { "ALERT_FROM": "leads@planfirststudio.com" },
   "d1_databases": [
     {
       "binding": "DB",

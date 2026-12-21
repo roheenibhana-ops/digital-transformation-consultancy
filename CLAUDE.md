@@ -78,5 +78,5 @@ var CONFIG = { webhookUrl: "/api/lead", thanksUrl: "thanks.html" };
 ## Possible next work
 
 - Trade-specific variants (roofing, concrete, builders): swap the eyebrow, pain list and proof section only. Keep structure.
-- Cloudflare Worker form handler as a no-CRM fallback (receive POST, store lead, email the owner).
+- DONE (Dec 2026): the Worker emails the owner each lead (`alertOwner` in `src/worker.js`, send_email binding `ALERT`, from `ALERT_FROM`), also when the D1 save fails. It does nothing until the owner verifies the inbox as a destination in Cloudflare Email Routing and adds the Worker secret `ALERT_TO` with that address (kept out of this public repo). Untested against live Cloudflare.
 - Follow-up email and text sequence copy for form submitters.
