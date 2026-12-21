@@ -10,7 +10,7 @@ Static two-page funnel for a business analyst who builds. It sells a paid discov
 - `public/robots.txt`, `public/sitemap.xml`, `public/img/og.png`: crawl hints and the social share image (LinkedIn link previews). Canonical and Open Graph tags point at planfirststudio.com
 - `public/img/trades/`: eight free stock photos from Pexels (Pexels License: free for commercial use, no attribution needed; do not imply the people shown endorse the business). Photo IDs: roofing 33404248, concrete 37121405, builders 33405084, gutters 35153375, lighting 1472673, HVAC 5463575, landscaping 5231236, solar 9875418
 - `public/img/clients/`: client logos in the scrolling "Businesses I've built for" strip on the landing page (Santa's Lights, Dunzo Gutters, Pro-Worx Construction, Alex Yu Team, Form + Function, Legacy Real Estate Team, Peninsula Osteopaths, A Better Way Realty). Supplied by the owner; Peninsula's logo is white so it sits on a dark tile. Jana Adams Homes was left out on purpose
-- `public/thanks.html`: post-submit page with the booking embed placeholder and "what happens next"
+- `public/thanks.html`: booking page. Applicants land here straight after applying, and scorecard takers via "Book my call" (`?from=scorecard` swaps the heading and hides the application step). The Calendly embed is prefilled from sessionStorage `pfs_lead` (name, email, a1 business, a2 headache or score summary)
 - `src/worker.js`: serves the site and handles `POST /api/lead`, saving each lead to the Cloudflare D1 table in `db/schema.sql`
 - `wrangler.jsonc`: Cloudflare config (assets folder `public/`, D1 binding)
 - `CLAUDE.md`: this brief
@@ -31,7 +31,7 @@ Funnel: landing page (calculator, scorecard, application) -> fit call (20 min) -
 2. Build: from $5,000 per phase, 2 to 6 weeks per phase, quoted from discovery. Each phase goes live on its own.
 3. Run + coach: from $1,500 a month. Agents and scoreboard kept running and improved, plus monthly team coaching.
 
-Everything runs on the client's own accounts. Once the final invoice is paid it is theirs (accounts, prompts, documentation). Admin access stays with the owner until then. No lock-in.
+Everything runs on the client's own accounts. Their data, their accounts and their setup are theirs, and nothing is locked to the owner. The underlying system and methods stay Plan First Studio's, licensed to the client for their business, so the base can be reused for other clients (owner's decision, Dec 2026). The client agreement must say the same. Admin access stays with the owner until the final invoice is paid.
 
 Platform-agnostic: works with the client's own CRM and field software as long as there is a usable API.
 
@@ -61,13 +61,15 @@ var CONFIG = { webhookUrl: "/api/lead", thanksUrl: "thanks.html" };
 - `webhookUrl`: the lead destination, currently `/api/lead` (the Worker in `src/worker.js`, which saves to D1). The application form and scorecard reuse the existing columns: `company` = business and website, `leads_per_month` = yearly revenue band, `biggest_leak` = the headache (or the scorecard summary). Only `name` and `email` are required. For GoHighLevel use a workflow with an Inbound Webhook trigger. It posts form-encoded with `mode: 'no-cors'`, so no CORS setup is needed, but the response cannot be read.
 - Fields sent: name, company, phone, email, trade, leads_per_month, field_software, crm, biggest_leak, sms_consent, consent_text, consent_at, page_url, referrer, submitted_at, plus any `utm_*` params and ad click IDs (`fbclid`, `gclid`, `gbraid`, `wbraid`, `msclkid`) present in the landing URL.
 - Ads: conversion events fire on `thanks.html` (placeholder block at the bottom, commented out). Base pixel/tag code goes in the `<head>` of both pages. Leads must land in a CRM with attribution and instant reply, not a spreadsheet.
+- `thanksUrl`: after a confirmed save the application form sends people to `thanks.html#book` to pick a time.
+- Application fields: name and email required; mobile (optional, for the fit call only, never marketing texts: there is no SMS consent wording), business, website (optional), trade and revenue band required, headache. The scorecard asks one extra unscored question (built their own AI bot?) when the AI answer is not "No"; it goes into `biggest_leak` and `diy_bot`.
 - If `webhookUrl` is empty the form only logs to the console and redirects. Nothing is saved.
 - Anti-spam: the application form has a honeypot plus a "quick check" quiz. `GET /api/check` returns a random question; the answers live only in `src/worker.js` (`CHECKS`) and `POST /api/lead` rejects a wrong or missing answer with 400 (the scorecard is exempt and uses the honeypot only). If spam still gets through, upgrade to Cloudflare Turnstile.
 
 ## Open TODOs
 
 1. Name the state or country in the terms' governing-law line once the business is formed (it currently says "where Plan First Studio is established"). Contact email is info@planfirststudio.com (forwarding is set up in Cloudflare Email Routing).
-2. The Calendly embed (calendly.com/planfirststudio/new-meeting) is on `thanks.html`. The application form currently shows a success message in place, so `thanks.html` is not linked from it; send people there (or use the Calendly link directly in emails) if you add a booking step.
+2. DONE (Dec 2026): applicants and scorecard takers go straight to the Calendly embed on `thanks.html`. When ad pixels go live, fire the Lead event on arrival and a separate Schedule event from Calendly's `calendly.event_scheduled` message, and tag `from=scorecard` apart.
 3. DONE: the owner confirmed all clients (Clark, Bryant at Pro-Worx and the realtors and clinics in the logo strip) are fine with being named, and with the screenshots and testimonial. Do not raise client permission again.
 4. Add base pixel/tag code to the `<head>` of all three pages when ads start.
 6. Send one real test submission from the live site (application form and scorecard) and delete the rows from the D1 `leads` table.

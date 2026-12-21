@@ -13,6 +13,8 @@
 <meta property="og:description" content="I'm a business analyst who builds for roofers, builders and other high-ticket home service companies. I find where quote requests go cold and jobs slip away, then build the fix.">
 <meta property="og:url" content="https://planfirststudio.com/">
 <meta property="og:image" content="https://planfirststudio.com/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0B0C0F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -94,7 +96,7 @@
   input[type=range]{width:100%;height:32px;accent-color:var(--amber)}
   .out{flex:1 1 340px;min-width:0;background:var(--bg);border:2px solid var(--blue);border-radius:20px;padding:32px;display:flex;flex-direction:column;justify-content:center}
   .out .k{font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
-  .out .big{font-family:"Bebas Neue",sans-serif;font-size:clamp(64px,8vw,96px);line-height:1;color:var(--blue);margin:8px 0 20px}
+  .out .big{font-family:"Bebas Neue",sans-serif;font-size:clamp(48px,8vw,96px);line-height:1;color:var(--blue);margin:8px 0 20px;overflow-wrap:anywhere}
   .out .ln{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:16px}
   .out .ln span{color:var(--muted)}
   .out .note{margin:16px 0 24px;color:var(--dim);font-size:14px}
@@ -117,6 +119,10 @@
   .step.bad{border-top-color:var(--blue)}
   .step.bad .s{color:var(--blue)}
   .step.bad h3{font-size:34px}
+  .diy{padding:0 0 120px}
+  .diy h2{margin-bottom:12px}
+  .diy .p{margin-bottom:40px;max-width:640px;color:var(--muted)}
+  .hero .nextstep{margin-top:14px;font-size:15px}
   .who{padding:0 0 120px}
   .who .box{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:clamp(28px,5vw,56px);display:flex;flex-wrap:wrap;gap:40px;align-items:center}
   .who .l{flex:1 1 320px;min-width:0}
@@ -328,7 +334,8 @@
   .foot-brand .foot-line{color:var(--text);font-weight:600}
   .foot-brand .btn{margin-top:10px}
   .foot h4{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:20px;letter-spacing:1.5px;color:var(--amber);margin-bottom:12px}
-  .foot nav,.foot-contact{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+  .foot nav,.foot-contact{display:flex;flex-direction:column;align-items:flex-start;gap:0}
+  .foot nav a,.foot-contact a{min-height:44px;display:inline-flex;align-items:center}
   .foot nav a{color:var(--soft);text-decoration:none}
   .foot nav a:hover{color:var(--amber)}
   .foot-contact .todo{width:fit-content}
@@ -361,7 +368,7 @@
     .marq{margin:0 -20px}
     .calc{padding:96px 0 72px}
     .claim{padding:80px 0}
-    .who,.method{padding-bottom:80px}
+    .who,.method,.diy{padding-bottom:80px}
     .formbox{padding:24px 20px}
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marq .t,.live .dot{animation:none}.btn{transition:none}}
@@ -391,6 +398,7 @@
         <a class="btn" href="#calc">Work out what I'm losing</a>
         <a class="btn ghost" href="#apply">Apply for discovery</a>
       </div>
+      <p class="sub nextstep">Next step: a 20-minute fit call. No pitch, no obligation. Discovery ($2,500, credited to your build) only if it's a fit.</p>
       <div class="live"><span class="dot" aria-hidden="true"></span><div><div class="lk">A $500k-a-year leak, since you opened this page</div><div class="lv" id="leakNow">$0.00</div></div></div>
     </div>
     <div class="report" aria-label="Real findings">
@@ -470,6 +478,32 @@
   </div>
 </section>
 
+<section class="diy" id="diy">
+  <div class="wrap">
+    <p class="eyebrow blue">What I keep seeing</p>
+    <h2 class="big">A bot without a plan answers fast and gets it wrong.</h2>
+    <p class="p">In trade owner groups on Facebook I keep seeing the same post. An owner built their own bot on ChatGPT or Grok, and now they want to know why the AI bill is so high. It's rarely the tool. It's the missing plan.</p>
+    <div class="grid">
+      <div class="step bad"><div class="s">Why the bill climbs</div><h3>It rereads everything</h3><p>Every customer, every message, every time it runs, even when nothing new came in.</p></div>
+      <div class="step bad"><div class="s">Why the bill climbs</div><h3>The biggest model for every job</h3><p>The most expensive AI writing a two word reply.</p></div>
+      <div class="step bad"><div class="s">Why the bill climbs</div><h3>It runs when nothing changed</h3><p>Checking and rewriting the same thing again and again, all day.</p></div>
+      <div class="step bad"><div class="s">Why the bill climbs</div><h3>No brakes</h3><p>It gets stuck in a loop and there's no spending limit to stop it.</p></div>
+    </div>
+    <div class="base">
+      <h3>How I build it instead.</h3>
+      <p>I start with where your quotes go cold. Then I build something that checks before it texts a customer, and only spends when something changed.</p>
+      <ul>
+        <li><b>It checks before it texts.</b> Right before anything goes to a customer it reads your job software, your phone texts and calls, your customer app, the job photos, the weather and the crew again. If it can't read one, it waits. It never guesses.</li>
+        <li><b>Every message answered within 5 minutes.</b> If nobody on your team has replied, seven days a week. Never at night: late messages get answered at 8am.</li>
+        <li><b>It drafts the quote. A person sends it.</b> It asks one question at a time by text until it can price the job, then puts a draft quote from your own price book in your job software for your team to check.</li>
+        <li><b>It only spends when something changed.</b> It remembers what it last read, uses a small cheap model for small jobs, works to a budget on every run and stops rather than loops. It runs on your own accounts, with your own spending limit.</li>
+      </ul>
+      <p class="fine" style="margin-top:18px">All of this runs today for a Sacramento gutter and Christmas lights company. Each part can be set to preview, approve or live.</p>
+    </div>
+    <div class="cta-row"><a class="btn" href="#apply">Plan it before you build it</a><span class="hint">I start with where your quotes go cold.</span></div>
+  </div>
+</section>
+
 <section class="who" id="who">
   <div class="wrap">
     <div class="box">
@@ -541,10 +575,10 @@
           <li><b>Job app</b><span>estimates, jobs, money</span></li>
           <li><b>Your ads</b><span>what each one costs</span></li>
           <li><b>Crew photos</b><span>from every job</span></li>
-          <li><b>Phone calls</b><span>recorded and written up</span></li>
+          <li><b>Phone calls</b><span>recorded and written up</span></li><li><b>Weather and crew</b><span>who's on, and if it'll rain</span></li>
         </ul>
         <div class="sys-arr" aria-hidden="true"></div>
-        <div class="sys-engine"><b>Your app</b><span>Every quote request, job and dollar in one place</span><span>Sends the replies and follow-ups</span><span>Trace any job back to where it came from</span></div>
+        <div class="sys-engine"><b>Your app</b><span>Every quote request, job and dollar in one place</span><span>Checks every source again before it sends anything</span><span>Sends the replies and follow-ups</span><span>Trace any job back to where it came from</span></div>
         <div class="sys-arr" aria-hidden="true"></div>
         <ul class="sys-out">
           <li><b>Replies and follow-up</b><span>written and sent for you</span></li>
@@ -566,8 +600,28 @@
     <p class="p">Three things that happened for the companies below. Nobody had to sit down and type any of it.</p>
     <div class="jgrid">
       <div class="jcard"><span class="jn">1</span><p class="jk">A quote request, answered</p><h3>A text sold two gutter cleans.</h3><p>A promo text went to 50 past customers. One replied. The quote was built and sent, and the customer approved it and paid the deposit. Nobody touched it.</p></div>
-      <div class="jcard"><span class="jn">2</span><p class="jk">A site visit, finished</p><h3>The visit became the quote.</h3><p>The owner wrote what was wrong on his paper form and took photos. Before he was back in the truck, the customer had a clear report and a quote built from his own price book.</p></div>
+      <div class="jcard"><span class="jn">2</span><p class="jk">A site visit, finished</p><h3>The visit became the quote.</h3><p>The crew took photos and talked through the job on their phones. The app wrote the customer a report card of what was done and found, checked it against the job, and drafted the quote from his own price book for the office to send. If anything didn't add up, it held the card for a person.</p></div>
       <div class="jcard"><span class="jn">3</span><p class="jk">A bill, switched off</p><h3>$433 a month, gone.</h3><p>He was about to pay $733 a month to connect his apps. The same job now runs inside his own app, and it's live.</p></div>
+    </div>
+    <div class="boards" style="margin-top:40px">
+      <div class="board" aria-label="One quote request, step by step">
+        <div class="bh"><h3>A quote request at 7:12pm</h3><span>An example evening</span></div>
+        <div class="ph"><div class="t">7:12pm · It comes in</div><ul><li>A homeowner texts asking for a price. The crew is packing up and the office has gone home.</li></ul></div>
+        <div class="ph"><div class="t">7:17pm · Nobody has replied, so it does</div><ul><li>If nobody on the team has answered in 5 minutes, it picks up the lead and asks one question by text. Just one.</li></ul></div>
+        <div class="ph"><div class="t">The evening · One question at a time</div><ul><li>It keeps asking until it has what the price book needs, then stops. Anything after the evening cut off is answered at 8am. Nothing goes at night.</li></ul></div>
+        <div class="ph"><div class="t">Once it can price it · A draft quote is waiting</div><ul><li>It builds a draft quote in the job app from the owner's own price book. A person checks it and sends it.</li></ul></div>
+        <div class="ph"><div class="t">The days after · Nobody goes cold</div><ul><li>Follow ups on the quote, a text when a day is booked or moves, and a check in before the work.</li></ul></div>
+        <div class="ph"><div class="t">"Can you do Friday instead?"</div><ul><li>It checks the crew and the day, moves the visit in the job app, then tells them. No phone tag.</li></ul></div>
+      </div>
+      <div class="board" aria-label="What it checks before it texts a customer">
+        <div class="bh"><h3>Checks before it texts</h3><span>Every time</span></div>
+        <div class="lk"><div class="r">1</div><div><b>The job app</b><em>Is there already a quote, a job or a booked visit? Has it moved?</em></div></div>
+        <div class="lk"><div class="r">2</div><div><b>Your phone texts and calls</b><em>Did someone on the team already talk to them?</em></div></div>
+        <div class="lk"><div class="r">3</div><div><b>Your customer app</b><em>A do not contact note, an open complaint, or a STOP</em></div></div>
+        <div class="lk"><div class="r">4</div><div><b>The crew's job photos</b><em>So a report says what was really done that day</em></div></div>
+        <div class="lk"><div class="r">5</div><div><b>The weather and the crew</b><em>Rain, cold or a crew member off sick changes the day</em></div></div>
+        <div class="lk"><div class="r">!</div><div><b>Can't read one? It waits.</b><em>It holds the text for a person. It never guesses.</em></div></div>
+      </div>
     </div>
     <div class="cta-row"><a class="btn" href="#apply">Get this for your business</a></div>
   </div>
@@ -583,11 +637,11 @@
     </div>
     <div class="base">
       <h3>Built just for you.</h3>
-      <p>Your quote process, your crew, your customers, your way of doing things. Nothing generic, and all of it is yours to keep.</p>
+      <p>Your quote process, your crew, your customers, your way of doing things. Nothing generic. Your data, your accounts and your setup are yours.</p>
       <ul>
         <li><b>Works with what you use.</b> Different software? I set it up around the tools you already have, or the ones that suit you better.</li>
-        <li><b>It's all yours.</b> It runs on your own accounts, and you can see every part of it.</li>
-        <li><b>No markup.</b> I don't resell software or usage. You pay the providers directly, at cost, and you set your own limits.</li>
+        <li><b>Your accounts, your data.</b> It runs on your own accounts, you can see every part of it, and nothing is locked to me. The system underneath and my methods stay mine, licensed to you for your business, so I can keep improving them.</li>
+        <li><b>No markup, no runaway bill.</b> I don't resell software or usage. You pay the providers directly, at cost, with your own spending limit. It only runs the AI when something changed, and uses a small model for small jobs.</li>
         <li><b>It remembers every lead.</b> It reads every conversation, so each reply knows your customer and what was said before, and you can see the whole history in one place.</li>
       </ul>
     </div>
@@ -606,7 +660,7 @@
     <p class="p">Here's what I found, and built, for three companies a lot like yours.</p>
     <div class="grid3b" style="margin-top:40px">
       <div class="case"><p class="k">Holiday lighting · Sacramento, CA</p><h3>Santa's Lights</h3><p><strong>Found:</strong> paid ads closing at 1% while past customers brought in 55% of the money.</p><p><strong>Built:</strong> one app that ties every lead to a sold job: a live scoreboard, follow-up texts that chase quotes and pass the customer to a real person when it matters, and a plan to cut the middleman fees.</p></div>
-      <div class="case"><p class="k">Gutters · Sacramento, CA</p><h3>Dunzo Gutters</h3><p><strong>Found:</strong> photos, calls and jobs scattered across four apps, with a fee every time they connected.</p><p><strong>Built:</strong> a fast new website, and one app that ties the calls, photos and jobs together.</p></div>
+      <div class="case"><p class="k">Gutters · Sacramento, CA</p><h3>Dunzo Gutters</h3><p><strong>Found:</strong> photos, calls and jobs scattered across four apps, with a fee every time they connected.</p><p><strong>Built:</strong> a fast new website, and one app that ties the calls, photos and jobs together. It answers customers within 5 minutes when the team is busy, drafts quotes from the price book, turns crew photos into report cards and books jobs by route.</p></div>
       <div class="case"><p class="k">Home renovation &middot; Lindon, UT</p><h3>Pro-Worx Construction</h3><p><strong>Built:</strong> a new website with a 7-question project quiz that sends every answer straight into the sales pipeline, plus automatic follow-up so none of them go unanswered.</p><p><strong>Result:</strong> 180 organic leads in 12 months, and none of them go unanswered.</p></div>
     </div>
         <figure class="tmn">
@@ -623,9 +677,12 @@
     <div class="faqg">
       <details open><summary>Couldn't we just hire a developer?</summary><p>Sure, and the plan is yours either way. A developer builds what you tell them. I find what's worth building.</p></details>
       <details><summary>We already tried software that was meant to fix this.</summary><p>Most of it fails because nobody worked out the real problem first. That's the step I do. And sometimes the fix isn't software at all.</p></details>
+      <details><summary>Can't I just build a bot with ChatGPT or Grok?</summary><p>You can, and plenty of trade owners are. I keep seeing them in Facebook groups asking why the AI bill is so high. A bot without a plan answers fast and gets it wrong. It rereads everything every time, uses the biggest model for every small job, runs when nothing has changed, gets stuck in loops and has no spending limit. I start with where your quotes go cold. Then I build something that checks your job app, phones and texts before it messages a customer, and only spends when something has changed. It runs on your own accounts, so you see every bill.</p></details>
+      <details><summary>What if it texts a customer something wrong?</summary><p>Each part can run in preview (it shows you and sends nothing), approve (your team signs off each text) or live. It checks your job app, texts and calls again right before it sends, honours STOP, and if it can't read something it holds the text for a person instead of guessing.</p></details>
       <details><summary>What if I use different software?</summary><p>That's fine. I build it around the tools you already use. If they can't do the job, I'll tell you what would, and set that up instead. I check all of it in discovery.</p></details>
       <details><summary>We're swamped.</summary><p>Discovery takes about four hours of your team's time over two weeks.</p></details>
-      <details><summary>$2,500 for a plan?</summary><p>It's credited to your build, and one plugged leak usually pays for it.</p></details>
+      <details><summary>$2,500 for a plan?</summary><p>It's credited in full to your build, and the plan is yours either way.</p></details>
+      <details><summary>What will the AI cost to run?</summary><p>It depends on how busy you are, and discovery puts a number on it for your business. You pay the AI provider directly, at cost, on your own account, with a spending limit you set. It's built to run only when something changed, to use small, cheap models for small jobs, and to stop instead of looping.</p></details>
     </div>
     <div class="cta-row"><a class="btn" href="#apply">Apply for discovery</a><span class="hint">Questions? Put them in the form and I'll answer them.</span></div>
   </div>
@@ -635,25 +692,26 @@
   <div class="wrap">
     <div class="l">
       <h2>Stop losing jobs.</h2>
-      <p>Apply for discovery. If there's a real problem worth fixing, we'll book a 20-minute fit call.</p>
+      <p>Apply for discovery, then pick a time for a 20-minute fit call straight away.</p>
       <p class="s">Only 10 spots each month. High-ticket home service businesses doing $500k+ only.</p>
       <ol class="next">
-        <li><div><b>I read your application.</b>Within one business day.</div></li>
-        <li><div><b>We book a 20-minute fit call.</b>Only if there's a real problem worth fixing.</div></li>
+        <li><div><b>Pick a time for your fit call.</b>Twenty minutes, booked as soon as you apply.</div></li>
+        <li><div><b>I read your application before we talk.</b>If it's not a fit, I'll tell you by email so nobody's time is wasted.</div></li>
         <li><div><b>Paid discovery.</b>$2,500, credited in full to your build. You keep the plan either way.</div></li>
       </ol>
     </div>
     <div class="formbox">
-      <div id="sentBox" hidden style="padding:40px 0;text-align:center"><div style="font-family:'Bebas Neue',sans-serif;font-size:56px;line-height:1;color:var(--amber)">Got it.</div><p style="margin:12px 0 0;color:var(--muted)">I'll review it and be in touch within one business day.</p><p style="margin:22px 0 0"><a class="btn" href="thanks.html#book">Want to move faster? Book a 20-minute call</a></p></div>
+      <div id="sentBox" hidden style="padding:40px 0;text-align:center"><div style="font-family:'Bebas Neue',sans-serif;font-size:56px;line-height:1;color:var(--amber)">Got it.</div><p style="margin:12px 0 0;color:var(--muted)">Taking you to the booking page now.</p><p style="margin:22px 0 0"><a class="btn" href="thanks.html#book">Pick a time for your fit call</a></p></div>
       <form id="applyForm" novalidate>
         <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>
         <div class="frow">
         <div class="f"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
         <div class="f"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
         </div>
+        <div class="f"><label for="f-phone">Mobile <span style="font-weight:400;color:var(--dim)">(optional, so I can reach you about the fit call)</span></label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"></div>
         <div class="frow">
         <div class="f"><label for="f-biz">Business name</label><input id="f-biz" name="company" type="text" autocomplete="organization" required></div>
-        <div class="f"><label for="f-web">Website</label><input id="f-web" name="website" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.com" required></div>
+        <div class="f"><label for="f-web">Website <span style="font-weight:400;color:var(--dim)">(optional)</span></label><input id="f-web" name="website" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.com"></div>
         </div>
         <div class="frow">
         <div class="f"><label for="f-trade">Your trade</label><select id="f-trade" name="trade" required><option value="">Select…</option><option>Roofing</option><option>Concrete</option><option>Builder, remodeler or basement finishing</option><option>Gutters</option><option>Exterior or lighting</option><option>HVAC or plumbing</option><option>Landscaping</option><option>Solar</option><option>Other home service</option></select></div>
@@ -661,7 +719,7 @@
         </div>
         <div class="f"><label for="f-pain">What's your biggest headache right now?</label><textarea id="f-pain" name="biggest_leak" rows="3"></textarea></div>
         <div class="f" id="checkRow" hidden><label for="f-check" id="checkQ">Quick check</label><input id="f-check" name="check" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
-        <button class="btn" type="submit" id="submitBtn">Apply for discovery</button>
+        <button class="btn" type="submit" id="submitBtn">Apply and pick a time</button>
         <p class="msg" id="formMsg" role="alert">Something went wrong sending that. Please try again in a minute.</p>
       </form>
     </div>
@@ -759,7 +817,7 @@
         checkId = c.id; document.getElementById('checkQ').textContent = 'Quick check: ' + c.q;
         var inp = document.getElementById('f-check'); inp.value = ''; inp.required = true;
         document.getElementById('checkRow').hidden = false;
-      }).catch(function(){});
+      }).catch(function(){ if (!loadCheck.retried) { loadCheck.retried = true; setTimeout(loadCheck, 2000); } });
     }
     loadCheck();
     function params(){
@@ -774,6 +832,7 @@
       var bad = null;
       form.querySelectorAll('[required]').forEach(function(f){ if (!bad && !f.checkValidity()) bad = f; });
       if (bad) { bad.reportValidity(); return; }
+      if (!checkId) { loadCheck(); msg.textContent = 'One quick check to stop spam. Answer it just above the button, then send again.'; msg.style.display = 'block'; return; }
       var data = {};
       new FormData(form).forEach(function(v,k){ if (k !== 'company_website' && k !== 'check') data[k] = v; });
       data.check_id = checkId; data.check_answer = (document.getElementById('f-check').value || '').trim();
@@ -789,8 +848,8 @@
       var opts = { method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams(data).toString() };
       if (!same) { opts.mode = 'no-cors'; }
       fetch(CONFIG.webhookUrl, opts)
-        .then(function(r){ if (same && !r.ok) { throw r; } try { sessionStorage.setItem('pfs_lead', JSON.stringify({ name: data.name || '', email: data.email || '', company: data.company || '', leak: data.biggest_leak || '' })); } catch(e){} form.hidden = true; document.getElementById('sentBox').hidden = false; })
-        .catch(function(err){ btn.disabled = false; btn.textContent = 'Apply for discovery'; msg.textContent = (err && err.status === 400) ? "That quick check answer isn't right. Here's a new question, have another go." : defMsg; msg.style.display = 'block'; if (err && err.status === 400) { loadCheck(); } });
+        .then(function(r){ if (same && !r.ok) { throw r; } try { sessionStorage.setItem('pfs_lead', JSON.stringify({ name: data.name || '', email: data.email || '', company: data.company || '', leak: data.biggest_leak || '', from: 'apply' })); } catch(e){} form.hidden = true; document.getElementById('sentBox').hidden = false; if (CONFIG.thanksUrl) { window.location.assign(CONFIG.thanksUrl + '#book'); } })
+        .catch(function(err){ btn.disabled = false; btn.textContent = 'Apply and pick a time'; msg.textContent = (err && err.status === 400) ? "That quick check answer isn't right. Here's a new question, have another go." : defMsg; msg.style.display = 'block'; if (err && err.status === 400) { loadCheck(); } });
     });
   })();
 </script>

@@ -7,7 +7,7 @@
 <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
 <!-- Keep this permanently: thanks page must never be indexed -->
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0e0f11">
+<meta name="theme-color" content="#0B0C0F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -44,6 +44,7 @@
   .steps li{display:grid;grid-template-columns:56px 1fr;gap:20px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
   .steps li:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:var(--amber);color:#111;font-family:"Bebas Neue",sans-serif;font-size:30px;line-height:1}
   .steps p{margin:0}
+  .steps li[hidden]{display:none}
   .ready{margin-top:26px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:12px;padding:22px 24px}
   .ready ul{margin:10px 0 0 20px;color:#d2d4d8;display:grid;gap:6px}
   .alt{background:var(--bg-2)}
@@ -65,9 +66,24 @@
   <div class="wrap">
     <div class="check" aria-hidden="true"></div>
     <h1>Got it. <em>Now pick a time.</em></h1>
-    <p>Your application is in. I'll review it and be in touch within one business day. Want to move faster? Book a 20-minute fit call below.</p>
+    <p>Your application is in. Pick a time for your 20-minute fit call below. I read every application before the call, and if it's not a fit I'll tell you by email.</p>
   </div>
 </section>
+<script>
+  // Scorecard visitors have not sent an application: say what the call is for instead.
+  (function(){
+    if (!/[?&]from=scorecard/.test(location.search)) return;
+    document.title = 'Book your fit call | Plan First Studio';
+    var h = document.querySelector('.hero h1');
+    if (h) h.innerHTML = 'Your score is in. <em>Now pick a time.</em>';
+    var p = document.querySelector('.hero p');
+    if (p) p.textContent = "Bring your score. In 20 minutes we'll look at your top leaks and which one to plug first. No pitch deck, no obligation.";
+    document.addEventListener('DOMContentLoaded', function(){
+      var first = document.querySelector('.steps li');
+      if (first) first.hidden = true;
+    });
+  })();
+</script>
 
 <div class="hazard" aria-hidden="true"></div>
 
@@ -103,7 +119,7 @@
     <span class="eyebrow">What happens next</span>
     <h2>Here's how it goes.</h2>
     <ol class="steps">
-      <li><div><h3>I review your application</h3><p>Within one business day, and I'll reply by email.</p></div></li>
+      <li><div><h3>I read your application before we talk</h3><p>If it's not a fit, I'll tell you by email so nobody's time is wasted.</p></div></li>
       <li><div><h3>We have the fit call</h3><p>Twenty minutes. I ask how your business runs and where it hurts, and we confirm there's a real problem worth solving. No pitch deck, no obligation.</p></div></li>
       <li><div><h3>Discovery, if it's a fit</h3><p>Two weeks, about four hours of your team's time: interviews, a tool and data audit, a leak map and a phased system plan with costs. The $2,500 fee is credited to the build if you go ahead, and the plan is yours either way.</p></div></li>
       <li><div><h3>You decide what's next</h3><p>I quote the build from the plan. You choose whether and when to go ahead.</p></div></li>

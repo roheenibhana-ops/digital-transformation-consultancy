@@ -13,6 +13,8 @@
 <meta property="og:description" content="Eleven questions, three minutes. For roofers, builders and other home service owners: see where your business leaks time and money and what it may be costing you.">
 <meta property="og:url" content="https://planfirststudio.com/scorecard">
 <meta property="og:image" content="https://planfirststudio.com/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0B0C0F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -125,10 +127,11 @@
     <div class="cost"><div class="ck">Rough yearly cost of these leaks</div><div class="cv" id="rcost"></div><div class="cn">A ballpark from your revenue band and score. Discovery finds the real number.</div></div>
     <h3>Your top three leaks</h3>
     <div id="rleaks"></div>
+    <div id="rdiy" hidden></div>
     <div class="cta">
       <h3>Now you know what's leaking.</h3>
       <p>Book a 20-minute call and I'll show you how to fix it, and which leak to plug first.</p>
-      <a href="index.html#apply">Book my call</a>
+      <a href="thanks.html?from=scorecard#book">Book my call</a>
     </div>
     <button class="back" type="button" id="restart">Start again</button>
   </div>
@@ -147,13 +150,42 @@
     { area:'Referrals', text:'Does every happy customer get asked for a review and a referral?', title:'Referrals never asked for', what:'Referred leads close best and cost nothing, but only if someone asks.', options:[['Always',10],['Sometimes',5],['Rarely',0]] },
     { area:'Owner', text:'If you took a month off, would things slip?', title:'Everything runs through you', what:'When the owner is the system, growth stops where your hours do.', options:[['No, it runs without me',10],['A little',5],['Badly',0]] },
     { area:'Spend', text:'Do you know what every app and automatic tool costs, and that each one earns its keep?', title:'Paying for middlemen', what:'Per-task fees, unused seats and marked-up AI add up month after month.', options:[['Yes',10],['Roughly',5],['No',0]] },
-    { area:'AI', text:'Have you added AI or automation without a clear plan?', title:'AI without a plan', what:'Tools bought before the problem is mapped tend to cost more than they save.', options:[['No',10],['Some',5],['Yes, a fair bit',0]] }
+    { area:'AI', text:'Have you added AI or automation without a clear plan?', title:'AI without a plan', what:'A bot built without a plan answers fast and gets it wrong. It rereads everything, runs when nothing changed and has no spending limit, so the bill climbs too.', options:[['No',10],['Some',5],['Yes, a fair bit',0]] }
   ];
   var $ = function(id){ return document.getElementById(id); };
   var i = 0, answers = [], labels = [];
 
   function show(which){ ['intro','quiz','gate','res'].forEach(function(id){ $(id).hidden = id !== which; }); window.scrollTo(0,0); }
+  // Asked only after the last question, when the AI answer was 'Some' or 'Yes, a fair bit'.
+  // Not scored: the score, the top three and the yearly cost are worked out exactly as before.
+  var DIY = { area:'AI', text:'Did you build any of it yourself, with ChatGPT, Grok or something similar?', options:[
+    ['No, someone set it up for us','no'],
+    ['Yes, and the bill keeps climbing','costly'],
+    ['Yes, and it gets things wrong','wrong'],
+    ['Tried it, gave up','gaveup'],
+    ['Yes, it works fine','fine'] ] };
+  var DIY_NOTE = {
+    costly: ['Your bot\u2019s bill', 'DIY bots get expensive when they reread everything every time, use the biggest model for every small job, run when nothing has changed and loop with no spending limit. What I build only spends when something has changed.'],
+    wrong: ['Fast answers, wrong answers', 'A bot without a plan answers fast and gets it wrong. What I build reads your job app, phones and texts right before anything goes to a customer, and waits if it can\u2019t.'],
+    gaveup: ['Built before it was planned', 'Building the bot is the easy part. Knowing where your quotes go cold, and what it must check before it texts a customer, is what makes it work.']
+  };
+  var diy = '', diyLabel = '', onDiy = false;
+  function renderDiy(){
+    onDiy = true;
+    $('qn').textContent = 'One more, not scored';
+    $('qa').textContent = DIY.area;
+    $('qbar').style.width = '100%';
+    $('qt').textContent = DIY.text;
+    var box = $('qo'); box.innerHTML = '';
+    DIY.options.forEach(function(o){
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'opt'; b.textContent = o[0];
+      b.addEventListener('click', function(){ diy = o[1]; diyLabel = o[0]; show('gate'); $('g-name').focus(); });
+      box.appendChild(b);
+    });
+    $('back').hidden = false;
+  }
   function renderQ(){
+    onDiy = false;
     var q = QS[i];
     $('qn').textContent = 'Question ' + (i+1) + ' of ' + QS.length;
     $('qa').textContent = q.area;
@@ -164,15 +196,15 @@
       var b = document.createElement('button'); b.type = 'button'; b.className = 'opt'; b.textContent = o[0];
       b.addEventListener('click', function(){
         answers[i] = o[1]; labels[i] = o[0];
-        if (i + 1 < QS.length) { i++; renderQ(); } else { show('gate'); $('g-name').focus(); }
+        if (i + 1 < QS.length) { i++; renderQ(); } else if (QS[i].area === 'AI' && o[1] < 10) { renderDiy(); } else { diy = ''; diyLabel = ''; show('gate'); $('g-name').focus(); }
       });
       box.appendChild(b);
     });
     $('back').hidden = i === 0;
   }
   $('begin').addEventListener('click', function(){ i = 0; show('quiz'); renderQ(); });
-  $('back').addEventListener('click', function(){ if (i > 0) { i--; renderQ(); } });
-  $('restart').addEventListener('click', function(){ i = 0; answers = []; labels = []; show('intro'); });
+  $('back').addEventListener('click', function(){ if (onDiy) { renderQ(); return; } if (i > 0) { i--; renderQ(); } });
+  $('restart').addEventListener('click', function(){ i = 0; answers = []; labels = []; diy = ''; diyLabel = ''; show('intro'); });
 
   function compute(){
     var score = 0, scored = [], revenue = 750000;
@@ -199,6 +231,7 @@
     data.name = name; data.email = email; data.company = 'Leak Scorecard';
     data.leads_per_month = labels[0] || '';
     data.biggest_leak = 'Scorecard ' + r.score + '/100 (' + r.grade + '). Top leaks: ' + r.top.map(function(t){ return t.title; }).join('; ');
+    if (diyLabel) { data.biggest_leak += '. Built own AI: ' + diyLabel; data.diy_bot = diy; }
     data.leak_score = String(r.score);
     r.top.slice(0,3).forEach(function(t,i){ data['top_leak_' + (i+1)] = t.title; });
     data.sms_consent = 'email-ok';
@@ -206,6 +239,7 @@
     data.page_url = window.location.href; data.submitted_at = new Date().toISOString(); data.consent_at = data.submitted_at; data.referrer = document.referrer || '';
     var btn = $('gbtn'); btn.disabled = true; btn.textContent = 'One moment…';
     var done = function(){
+      try { sessionStorage.setItem('pfs_lead', JSON.stringify({ name: name, email: email, company: '', leak: data.biggest_leak, from: 'scorecard' })); } catch(e){}
       $('rlab').textContent = name + ', here’s your leak score';
       var sc = $('rscore'); sc.style.color = r.color; sc.innerHTML = ''; sc.appendChild(document.createTextNode(r.score)); var sm = document.createElement('small'); sm.textContent = '/100'; sc.appendChild(sm);
       $('rcost').textContent = '$' + (Math.round(r.leak / 1000) * 1000).toLocaleString('en-US');
@@ -217,10 +251,16 @@
         var tx = document.createElement('div'); var b = document.createElement('b'); b.textContent = t.title; var s = document.createElement('span'); s.textContent = t.what; tx.appendChild(b); tx.appendChild(s);
         d.appendChild(rk); d.appendChild(tx); box.appendChild(d);
       });
+      var dbox = $('rdiy'), note = DIY_NOTE[diy]; dbox.innerHTML = '';
+      if (note) { var dd = document.createElement('div'); dd.className = 'leak'; var dr = document.createElement('div'); dr.className = 'r'; dr.textContent = '+'; var dt = document.createElement('div'); var db = document.createElement('b'); db.textContent = note[0]; var ds = document.createElement('span'); ds.textContent = note[1]; dt.appendChild(db); dt.appendChild(ds); dd.appendChild(dr); dd.appendChild(dt); dbox.appendChild(dd); }
+      dbox.hidden = !note;
       btn.disabled = false; btn.textContent = 'Show my leaks';
       show('res');
     };
-    fetch(CONFIG.webhookUrl, { method:'POST', mode:'no-cors', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams(data).toString() }).then(done).catch(done);
+    var same = CONFIG.webhookUrl.charAt(0) === '/';
+    var opts = { method:'POST', headers:{'Content-Type':'application/x-www-form-urlencoded'}, body:new URLSearchParams(data).toString() };
+    if (!same) { opts.mode = 'no-cors'; }
+    fetch(CONFIG.webhookUrl, opts).then(function(r){ if (same && !r.ok) { console.error('Scorecard lead not saved', r.status); } done(); }).catch(done);
   });
 </script>
 </body>
