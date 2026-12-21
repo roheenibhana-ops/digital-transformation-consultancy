@@ -76,11 +76,11 @@ Claude runs the Plan First Studio Instagram through Buffer (organization "My Org
 2. DONE (Dec 2026): applicants and scorecard takers go straight to the Calendly embed on `thanks.html`. When ad pixels go live, fire the Lead event on arrival and a separate Schedule event from Calendly's `calendly.event_scheduled` message, and tag `from=scorecard` apart.
 3. DONE: the owner confirmed all clients (Clark, Bryant at Pro-Worx and the realtors and clinics in the logo strip) are fine with being named, and with the screenshots and testimonial. Do not raise client permission again.
 4. Add base pixel/tag code to the `<head>` of all three pages when ads start.
-6. Send one real test submission from the live site (application form and scorecard) and delete the rows from the D1 `leads` table.
+6. DONE (2026-12-21): test submissions sent from the live site (application form and scorecard), both saved and alerted; the owner deleted the test rows from D1 `leads`.
 7. Write down what a build phase and the monthly run + coach include, so scope stays fixed.
 
 ## Possible next work
 
 - Trade-specific variants (roofing, concrete, builders): swap the eyebrow, pain list and proof section only. Keep structure.
-- DONE (Dec 2026): the Worker emails the owner each lead (`alertOwner` in `src/worker.js`, send_email binding `ALERT`, from `ALERT_FROM`), also when the D1 save fails. It needs the inbox verified as a destination in Cloudflare Email Routing and the Worker secret `ALERT_TO` with that address (kept out of this public repo). Set up and tested live on 2026-12-21: a test application arrived in the owner's inbox (not spam). Delete the test row "TEST from Claude (delete me)" from D1 `leads` if it is still there.
+- DONE (Dec 2026): the Worker emails the owner each lead (`alertOwner` in `src/worker.js`, send_email binding `ALERT`, from `ALERT_FROM`), also when the D1 save fails. It needs the inbox verified as a destination in Cloudflare Email Routing and the Worker secret `ALERT_TO` with that address (kept out of this public repo). Set up and tested live on 2026-12-21: a test application arrived in the owner's inbox (not spam).
 - Follow-up email and text sequence copy for form submitters.
