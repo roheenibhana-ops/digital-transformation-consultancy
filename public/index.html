@@ -25,7 +25,7 @@
   :root{--bg:#0B0C0F;--panel:#15171C;--panel2:#1D2027;--line:#2A2D35;--line2:#3A3D46;--text:#F4F1EA;--soft:#D9D4CA;--muted:#A8A399;--dim:#8C877E;--amber:#FFB020;--blue:#3B82F6;--ink:#121006}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth;overflow-x:hidden}
-  body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:18px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:18px;line-height:1.6;overflow-x:hidden;overflow-x:clip;-webkit-font-smoothing:antialiased}
   a{color:var(--amber)}a:hover{color:#FFC85C}
   h1,h2,h3{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400}
   .wrap{width:min(1200px,100% - 48px);margin-inline:auto}
@@ -190,36 +190,91 @@
   @media (max-width:520px){.lk{flex-wrap:wrap}.lk>div:nth-child(2){flex:1 1 0;min-width:0}.lk .pay{margin-left:50px}.board{padding:22px 18px}}
   .lk .pay{margin-left:auto;flex:0 0 auto;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:rgba(255,176,32,.14);color:var(--amber)}
   .lk .pay.m{background:rgba(59,130,246,.16);color:var(--blue)}
-  .pfl{margin-top:40px;background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:28px}
-  .fl-top{display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;align-items:baseline;margin-bottom:22px}
-  .fl-top h3{font-size:36px;line-height:1}
-  .fl-log{font-size:14px;font-weight:700;color:var(--amber);min-height:1.4em;transition:opacity .3s}
-  .fl-log.fade{opacity:0}
-  .fl-row{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:fl}
-  .fl-st{position:relative;overflow:hidden;padding:18px 16px 16px;border-radius:16px;background:var(--panel);border:1px solid var(--line2);display:flex;flex-direction:column;gap:4px;transition:border-color .4s,background .4s,transform .4s;counter-increment:fl}
-  .fl-st:before{content:counter(fl);position:absolute;top:14px;right:16px;font-family:"Bebas Neue",sans-serif;font-size:22px;color:var(--dim)}
-  .fl-st:after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--amber);border-radius:0 0 0 16px;transition:width .4s}
-  .fl-ic{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:rgba(59,130,246,.14);margin-bottom:8px;transition:background .4s}
-  .fl-ic svg{width:26px;height:26px;fill:none;stroke:var(--blue);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:stroke .4s}
-  .fl-st b{font-size:17px;line-height:1.2}
-  .fl-s{font-size:14px;color:var(--muted)}
-  .fl-ticks{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
-  .fl-ticks em{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;padding:3px 7px;border-radius:999px;border:1px solid var(--line2);color:var(--dim);transition:all .3s;transition-delay:calc(var(--d)*.25s + .2s)}
-  .fl-st.on .fl-ticks em{color:var(--amber);border-color:rgba(255,176,32,.5);background:rgba(255,176,32,.1)}
-  .fl-st.on .fl-ticks em:before{content:"\2713  "}
-  .fl-st.on{border-color:rgba(255,176,32,.35)}
-  .fl-st.on:after{width:100%;border-radius:0 0 16px 16px}
-  .fl-st.on .fl-ic{background:rgba(255,176,32,.14)}
-  .fl-st.on .fl-ic svg{stroke:var(--amber)}
-  .fl-st.cur{border-color:var(--amber);background:rgba(255,176,32,.08);transform:translateY(-4px)}
-  .fl-st.cur .fl-ic{animation:flpulse 1.6s ease-out infinite}
-  @keyframes flpulse{0%{box-shadow:0 0 0 0 rgba(255,176,32,.5)}100%{box-shadow:0 0 0 14px rgba(255,176,32,0)}}
-  .fl-st{cursor:pointer}.fl-st:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
-  .fl-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-  .fl-foot{margin-top:18px;font-size:14px;color:var(--muted)}
-  @media(max-width:900px){.fl-row{grid-template-columns:repeat(2,minmax(0,1fr))}}
-  @media(max-width:520px){.pfl{padding:22px 18px}.fl-row{grid-template-columns:1fr;gap:10px}.fl-st{flex-direction:row;flex-wrap:wrap;align-items:center;column-gap:12px;padding:12px 40px 12px 12px}.fl-ic{margin:0;width:40px;height:40px}.fl-st b{flex:1 1 0;min-width:0}.fl-s{flex-basis:100%;padding-left:52px;margin-top:-6px}.fl-ticks{padding-left:52px;margin-top:2px}.fl-st:before{top:50%;transform:translateY(-50%)}.fl-st.cur{transform:none}}
-  @media (prefers-reduced-motion:reduce){.fl-st,.fl-st:after,.fl-ic,.fl-ic svg,.fl-ticks em,.fl-log{transition:none}.fl-st.cur .fl-ic{animation:none}.fl-st.cur{transform:none}}
+  .stack{margin-top:56px}
+  .stk-head{display:flex;flex-wrap:wrap;gap:12px 40px;align-items:flex-end;justify-content:space-between;margin-bottom:28px}
+  .stk-head h3{font-size:clamp(40px,5.5vw,72px);line-height:.95;max-width:12ch}
+  .stk-head p{max-width:34ch;color:var(--muted);font-size:16px}
+  .stk{position:sticky;top:calc(24px + var(--i)*14px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:center;padding:52px;border-radius:28px;margin-bottom:32px;min-height:540px;border:1px solid rgba(255,255,255,.07);box-shadow:0 -18px 50px rgba(0,0,0,.45)}
+  .stk:last-child{margin-bottom:0}
+  .c1{background:#12233F}.c2{background:#1D1A12}.c3{background:#0F2A2A}.c4{background:#1E1830}.c5{background:#14233a}.c6{background:#241a10}
+  .stk-k{display:flex;align-items:center;gap:12px;font-weight:700;font-size:15px;color:var(--amber);letter-spacing:.5px;margin-bottom:18px}
+  .stk-k span{width:40px;height:40px;border-radius:999px;border:1.5px solid rgba(255,176,32,.6);display:inline-flex;align-items:center;justify-content:center;font-family:"Bebas Neue",sans-serif;font-size:22px}
+  .stk h4{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:clamp(38px,4.4vw,60px);line-height:.95;margin-bottom:16px}
+  .stk-t>h4+p{color:var(--soft);font-size:17px;max-width:36ch}
+  .stk-m{position:relative;padding:18px 10px}
+  .mk{position:relative;background:#F6F4EF;color:#16181D;border-radius:20px;padding:22px 22px 24px;box-shadow:0 24px 60px rgba(0,0,0,.4);font-size:14.5px;line-height:1.45;max-width:440px;margin-left:auto}
+  .mk-h{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid #E3DFD6}
+  .mk-h b{font-size:17px}.mk-h span{font-size:12.5px;color:#6B6A66}
+  .mk-sub{font-size:12.5px;color:#6B6A66;margin:-6px 0 12px}
+  .mk-k{font-size:11.5px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:#6B6A66;margin:12px 0 6px}
+  .mk-p{font-size:14px;color:#2A2C31}
+  .tag{font-style:normal;display:inline-block;font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:#E8E4DA;color:#4A4943;white-space:nowrap}
+  .tag-am{background:#FFE7B3;color:#7A4E00}.tag-gr{background:#D5F0DD;color:#1E6B36}.tag-dr{background:#16181D;color:#F6F4EF}
+  .bub{max-width:82%;padding:10px 13px;border-radius:16px;margin-bottom:8px;position:relative}
+  .bub i{display:block;font-style:normal;font-size:11px;opacity:.6;margin-top:3px}
+  .bub.b-out i{opacity:1;color:#DCE6FF}
+  .bub.b-in{background:#E8E4DA;border-bottom-left-radius:4px}
+  .bub.b-out{background:#1D4ED8;color:#fff;margin-left:auto;border-bottom-right-radius:4px}
+  .typing{display:flex;gap:4px;padding:10px 13px;background:#E8E4DA;border-radius:16px;width:max-content}
+  .typing span{width:6px;height:6px;border-radius:50%;background:#8A867C;animation:tdot 1.2s infinite}
+  .typing span:nth-child(2){animation-delay:.2s}.typing span:nth-child(3){animation-delay:.4s}
+  @keyframes tdot{0%,60%,100%{opacity:.3;transform:none}30%{opacity:1;transform:translateY(-3px)}}
+  .ql,.qt,.gr{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed #DDD8CC}
+  .ql.opt{color:#6B6A66}.ql .box{display:inline-block;width:13px;height:13px;border:1.5px solid #9A968C;border-radius:3px;margin-right:8px;vertical-align:-2px}
+  .qt{border-bottom:0;font-size:17px;padding-top:12px}
+  .qbar{margin-top:10px;background:#16181D;color:#FFB020;font-weight:700;font-size:13px;text-align:center;padding:10px;border-radius:12px}
+  .dr{display:grid;grid-template-columns:64px 1fr auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid #E3DFD6;position:relative}
+  .dr:last-of-type{border-bottom:0}
+  .dr i{font-style:normal;font-weight:700;font-size:13px;color:#1D4ED8}
+  .dr b{display:block;font-size:14.5px}.dr span{font-size:12.5px;color:#6B6A66}
+  .cb{display:flex;align-items:baseline;gap:12px;padding:7px 0}
+  .cb b{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:28px;line-height:1;min-width:120px}
+  .cb span{font-size:13.5px;color:#3A3C41}
+  .ph2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+  .ph2 img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}
+  .gr b{width:28px;height:28px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;font-size:14px}
+  .g-a{background:#D5F0DD;color:#1E6B36}.g-c{background:#FFE7B3;color:#7A4E00}
+  .mk-report .mk-p{margin-top:10px}
+  .sam{margin-top:6px;padding-top:4px;border-top:1px solid #E3DFD6}.sam .bub{max-width:100%;font-size:13.5px}.sam u{text-underline-offset:2px}
+  .stk-proof{margin-top:26px;padding:18px 20px;border:1.5px solid rgba(255,176,32,.45);border-radius:18px;background:rgba(255,176,32,.06);max-width:440px}
+  .stk-proof .pk{font-size:12px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--amber);margin-bottom:10px}
+  .stk-proof .pn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  .stk-proof .pn span{font-size:13px;color:var(--soft);line-height:1.3}
+  .stk-proof .pn b{display:block;font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:44px;line-height:1;color:#fff}
+  .stk-proof .pf{font-size:12.5px;color:var(--muted);margin-top:10px}
+  .tl{display:flex;gap:14px;padding:0 0 16px;position:relative}
+  .tl i{flex:0 0 14px;height:14px;border-radius:50%;border:3px solid #3B82F6;background:#F6F4EF;margin-top:3px;position:relative;z-index:1}
+  .tl:not(:last-of-type):before{content:"";position:absolute;left:6px;top:16px;bottom:-2px;width:2px;background:#D5D0C4}
+  .tl b{display:block;font-size:14.5px}.tl span{font-size:12.5px;color:#6B6A66}
+  .tl.ok i{background:#1E9E4A;border-color:#1E9E4A}.tl.ok b{color:#1E6B36}
+  .map{display:block;width:100%;height:auto;margin:-2px 0 6px;border-radius:12px}
+  .map .mt{font:600 10px Inter,sans-serif;fill:#4F5A48}
+  .map .pt{font:700 10px Inter,sans-serif;fill:#fff;text-anchor:middle}
+  .map .pn{font:700 13px Inter,sans-serif;fill:#16181D;text-anchor:middle}
+  .js-stk .map .route{stroke-dashoffset:1;transition:stroke-dashoffset 1.6s ease .5s}
+  .js-stk .stk.in .map .route{stroke-dashoffset:0}
+  .js-stk .map .pin.rv{transform:none;transform-box:fill-box;transform-origin:center}
+  .rn{font-style:normal;display:inline-flex;width:17px;height:17px;border-radius:50%;background:#FFB020;color:#16181D;font-size:10.5px;align-items:center;justify-content:center;margin-right:5px;vertical-align:1px}
+  .mchip{position:absolute;z-index:2;display:inline-flex;align-items:center;gap:7px;background:#fff;color:#16181D;font-weight:700;font-size:13.5px;padding:9px 13px;border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,.28);white-space:nowrap}
+  .mchip svg{width:18px;height:18px;flex:0 0 18px;padding:2px;border-radius:50%;background:#16181D;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+  .c-sh{display:none}
+  .mchip.am{background:#FFB020}.mchip.am svg{background:#16181D}
+  .p-tr{top:-18px;right:-22px;transform:rotate(3deg)}
+  .p-bl{bottom:-20px;left:-26px;transform:rotate(-2.5deg)}
+  .js-stk .rv{opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease;transition-delay:calc(var(--d)*.28s + .15s)}
+  .js-stk .mchip.rv{transform:scale(.8) rotate(0deg)}
+  .js-stk .stk.in .rv{opacity:1;transform:none}
+  .js-stk .stk.in .p-tr{transform:rotate(3deg)}.js-stk .stk.in .p-bl{transform:rotate(-2.5deg)}
+  @media(max-width:900px){
+    .stk{position:relative;top:auto;grid-template-columns:1fr;gap:30px;padding:30px 22px 38px;min-height:0;margin-bottom:20px;box-shadow:none}
+    .mk{margin:0 auto}
+    .stk-m{padding:16px 0 10px}
+    .p-tr{right:-6px}.p-bl{left:-6px}
+  }
+  @media(max-width:520px){.mchip{font-size:12px;padding:7px 10px;white-space:normal;max-width:78%}.p-tr{right:-4px;top:-16px}.p-bl{left:-4px;bottom:-18px}.cb b{min-width:96px;font-size:24px}.c-lg{display:none}.c-sh{display:inline}.mk{padding:26px 16px 38px}}
+  @media(min-width:901px){.stk{min-height:0;height:var(--sh,640px)}}
+  @media(min-width:901px) and (max-height:779px){.stk{position:relative;top:auto;height:auto;min-height:540px}}
+  @media (prefers-reduced-motion:reduce){.js-stk .rv{opacity:1;transform:none;transition:none}.typing span{animation:none}.stk{position:relative;top:auto}}
   .ph{border-left:4px solid var(--amber);background:var(--panel);border-radius:0 14px 14px 0;padding:16px 18px;margin-bottom:12px}
   .ph .t{font-family:"Bebas Neue",sans-serif;font-size:26px;letter-spacing:1px;color:var(--amber);line-height:1}
   .ph ul{margin:8px 0 0 18px;color:var(--muted);font-size:15px}
@@ -637,19 +692,95 @@
       <div class="jcard"><span class="jn">2</span><p class="jk">A site visit, finished</p><h3>The visit became the quote.</h3><p>The crew took photos and talked through the job on their phones. The app wrote the customer a report card of what was done and found, checked it against the job, and drafted the quote from the owner's own price book for the office to send. If anything didn't add up, it held the card for a person.</p></div>
       <div class="jcard"><span class="jn">3</span><p class="jk">A bill, switched off</p><h3>$433 a month, gone.</h3><p>He was about to pay $733 a month to connect his apps. The same job now runs inside his own app, and it's live.</p></div>
     </div>
-    <section class="pfl" id="flow" aria-labelledby="flow-h">
-      <div class="fl-top"><h3 id="flow-h">The whole flow</h3><span class="fl-log" aria-hidden="true">7:12pm · a homeowner texts for a price</span></div>
-      <ol class="fl-row">
-        <li class="fl-st" tabindex="0" data-log="7:12pm · a homeowner texts for a price"><span class="fl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span><b>A request comes in</b><span class="fl-s">Text, call or form</span><span class="fl-sr">7:12pm · a homeowner texts for a price</span></li>
-        <li class="fl-st" tabindex="0" data-log="Already quoted? Told us STOP? Talking to the team? It checks"><span class="fl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><b>It checks first</b><span class="fl-s">Job app, phone and CRM</span><span class="fl-ticks"><em style="--d:0">Jobber</em><em style="--d:1">Quo</em><em style="--d:2">GoHighLevel</em></span><span class="fl-sr">Already quoted? Told us STOP? Talking to the team? It checks</span></li>
-        <li class="fl-st" tabindex="0" data-log="A draft waits for the office to send"><span class="fl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7M9 7h4"/></svg></span><b>Draft quote</b><span class="fl-s">From your price book</span><span class="fl-sr">A draft waits for the office to send</span></li>
-        <li class="fl-st" tabindex="0" data-log="Roof washes only in good weather. Rain day marked? It rebooks and tells them"><span class="fl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/><path d="M9 15l2 2 4-4"/></svg></span><b>Booked by route</b><span class="fl-s">Fills each day, nearest jobs first</span><span class="fl-ticks"><em style="--d:0">Nearest jobs</em><em style="--d:1">Weather</em><em style="--d:2">One crew</em><em style="--d:3">Installs first</em></span><span class="fl-sr">Roof washes only in good weather. Rain day marked? It rebooks and tells them</span></li>
-        <li class="fl-st" tabindex="0" data-log="What to bring is on the job in Jobber"><span class="fl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span><b>Crew card</b><span class="fl-s">What to bring</span><span class="fl-sr">What to bring is on the job in Jobber</span></li>
-        <li class="fl-st" tabindex="0" data-log="Photos and a few words. A snap of the paper card works too"><span class="fl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></span><b>Photos and talk</b><span class="fl-s">Photos, voice or video</span><span class="fl-sr">Photos and a few words. A snap of the paper card works too</span></li>
-        <li class="fl-st" tabindex="0" data-log="Checked against the job. Anything off is held for a person"><span class="fl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h4M7 13h10M7 16h6"/><circle cx="16" cy="9" r="1.5"/></svg></span><b>Report card</b><span class="fl-s">Checked against the job</span><span class="fl-sr">Checked against the job. Anything off is held for a person</span></li>
-        <li class="fl-st" tabindex="0" data-log="Follow ups, and a draft for the next job"><span class="fl-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg></span><b>Nobody goes cold</b><span class="fl-s">Work it found, drafted</span><span class="fl-sr">Follow ups, and a draft for the next job</span></li>
-      </ol>
-      <p class="fl-foot">Nothing extra for the crew to fill in. Can't read a source? It waits for a person. It never guesses.</p>
+    <section class="stack" id="flow" aria-labelledby="flow-h">
+      <div class="stk-head"><h3 id="flow-h">From one text to a finished job.</h3><p>Each card shows what the app does, in the order a job runs. Customers and jobs shown are examples.</p></div>
+      <article class="stk c1" style="--i:0">
+        <div class="stk-t"><p class="stk-k"><span>1</span>Quote request</p><h4>Answered in 5 minutes when the team is busy.</h4><p>It checks who they are first, then asks one question at a time.</p></div>
+        <div class="stk-m"><div class="mk mk-thread">
+  <div class="mk-h"><b>Mike R.</b><span>Text · example</span></div>
+  <div class="bub b-in rv" style="--d:0">Hi, how much for a gutter clean? It's a two story.<i>7:12pm</i></div>
+  <div class="bub b-out rv" style="--d:1">Hi Mike, thanks for getting in touch! Are there gutter guards on at the moment?<i>7:17pm</i></div>
+  <div class="bub b-in rv" style="--d:2">No guards. About 4 downspouts.<i>7:20pm</i></div>
+  <div class="typing rv" style="--d:3"><span></span><span></span><span></span></div>
+  <span class="mchip am p-tr rv" style="--d:4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Answered in 5 min</span>
+  <span class="mchip  p-bl rv" style="--d:5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Checked Jobber, Quo and GoHighLevel</span>
+</div></div>
+      </article>
+      <article class="stk c2" style="--i:1">
+        <div class="stk-t"><p class="stk-k"><span>2</span>Draft quote</p><h4>The quote builds itself from your price book.</h4><p>In your job app, as a draft. A person checks it and sends it.</p></div>
+        <div class="stk-m"><div class="mk mk-quote">
+  <div class="mk-h"><b>Quote #1042</b><span class="tag tag-dr">Draft</span></div>
+  <p class="mk-sub">Mike R. · Elk Grove · example</p>
+  <div class="ql rv" style="--d:0"><span>Gutter cleaning</span><b>$249</b></div>
+  <div class="ql rv" style="--d:1"><span>Clog Hog downspout filters × 4</span><b>$240</b></div>
+  <div class="ql opt rv" style="--d:2"><span><i class="box"></i>Option: thorough hand clean</span><b>+$200</b></div>
+  <div class="qt rv" style="--d:3"><span>Total</span><b>$489</b></div>
+  <div class="qbar rv" style="--d:4">Waiting for the office to check and send</div>
+  <span class="mchip am p-tr rv" style="--d:5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>From your price book</span>
+</div></div>
+      </article>
+      <article class="stk c3" style="--i:2">
+        <div class="stk-t"><p class="stk-k"><span>3</span>Scheduling</p><h4>Booked by route, around the weather.</h4><p>Installs first, nearest jobs next, roof washes only in good weather or held for a person to OK. The crew is never split.</p></div>
+        <div class="stk-m"><div class="mk mk-day">
+  <div class="mk-h"><b>Tue 12 Jan</b><span>One crew · example</span></div>
+  <svg class="map" viewBox="0 0 400 170" role="img" aria-label="Example route map: the shop, then an install in Rancho Cordova, then two jobs in Folsom">
+    <rect width="400" height="170" rx="12" fill="#E4EBDD"/>
+    <path d="M0 140 C 80 120, 120 150, 200 128 S 330 96, 400 104" fill="none" stroke="#B9D4EA" stroke-width="10" stroke-linecap="round"/>
+    <path d="M0 96 H400 M120 0 V170 M260 0 V170 M0 40 C120 52 240 30 400 44" fill="none" stroke="#fff" stroke-width="6"/>
+    <path d="M0 96 H400 M120 0 V170 M260 0 V170" fill="none" stroke="#F2D58A" stroke-width="2"/>
+    <text x="24" y="160" class="mt">American River</text><text x="148" y="122" class="mt">Rancho Cordova</text><text x="292" y="30" class="mt">Folsom</text>
+    <path class="route" pathLength="1" d="M44 74 C 90 70, 120 96, 172 92 S 262 70, 300 58 S 336 74, 344 82" fill="none" stroke="#3B82F6" stroke-width="4" stroke-linecap="round" stroke-dasharray="1" stroke-dashoffset="0"/>
+    <g class="pin rv" style="--d:0"><rect x="26" y="60" width="36" height="26" rx="7" fill="#16181D"/><text x="44" y="78" class="pt">Shop</text></g>
+    <g class="pin rv" style="--d:2"><circle cx="172" cy="92" r="13" fill="#FFB020" stroke="#fff" stroke-width="3"/><text x="172" y="97" class="pn">1</text></g>
+    <g class="pin rv" style="--d:3"><circle cx="300" cy="58" r="13" fill="#FFB020" stroke="#fff" stroke-width="3"/><text x="300" y="63" class="pn">2</text></g>
+    <g class="pin rv" style="--d:4"><circle cx="344" cy="82" r="13" fill="#FFB020" stroke="#fff" stroke-width="3"/><text x="344" y="87" class="pn">3</text></g>
+  </svg>
+  <div class="dr rv" style="--d:5"><i><em class="rn">1</em>8:00</i><div><b>Gutter install</b><span>Rancho Cordova</span></div><em class="tag tag-am">Installs first</em></div>
+  <div class="dr rv" style="--d:6"><i><em class="rn">2</em>12:30</i><div><b>Gutter clean</b><span>Folsom · 9 min drive</span></div><em class="tag">Next nearest</em></div>
+  <div class="dr rv" style="--d:7"><i><em class="rn">3</em>2:00</i><div><b>Roof wash</b><span>Folsom · 4 min drive</span></div><em class="tag tag-gr">62°F · light wind</em></div>
+  <span class="mchip  p-tr rv" style="--d:8"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Customer texted their day</span>
+  <span class="mchip am p-bl rv" style="--d:9"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="c-lg">Rain Thursday? The team gets a heads up</span><span class="c-sh">Rain? The team is told</span></span>
+</div></div>
+      </article>
+      <article class="stk c4" style="--i:3">
+        <div class="stk-t"><p class="stk-k"><span>4</span>Crew card</p><h4>The crew knows what to bring.</h4><p>Read from the quote, the notes, texts and calls. Not sure? It says check on site. At 5pm the crew lead gets every new card by text.</p></div>
+        <div class="stk-m"><div class="mk mk-crew">
+  <div class="mk-h"><b>Crew card</b><span>#1188 · example</span></div>
+  <p class="mk-k">What to bring</p>
+  <div class="cb rv" style="--d:0"><b>120 ft</b><span>5 inch · K style · White</span></div>
+  <div class="cb rv" style="--d:1"><b>4 downspouts</b><span>2x3 square · White <em class="tag">default</em></span></div>
+  <div class="cb rv" style="--d:2"><b>End caps</b><span><em class="tag tag-am">to count on site</em></span></div>
+  <p class="mk-k">Getting in</p>
+  <p class="mk-p rv" style="--d:3">Side gate. Dog in the yard. <em class="tag">from a text, Jan 8</em></p>
+  <div class="sam rv" style="--d:4"><p class="mk-k">5:00pm · text to the crew lead</p><div class="bub b-out">#1188 Mike R.: <u>crew card</u><br>#1191 Dana K., clean, nothing to bring<i>New and changed cards for tomorrow</i></div></div>
+  <span class="mchip am p-tr rv" style="--d:4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Updated from the crew's note</span>
+  <span class="mchip  p-bl rv" style="--d:6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Link on the job in Jobber</span>
+</div></div>
+      </article>
+      <article class="stk c5" style="--i:4">
+        <div class="stk-t"><p class="stk-k"><span>5</span>Report card</p><h4>Photos and a few words become a report card.</h4><p>The crew snaps photos and talks. It checks the card against the job, and holds anything off for a person. Work that needs doing becomes a draft quote.</p></div>
+        <div class="stk-m"><div class="mk mk-report">
+  <div class="mk-h"><b>Health Report Card</b><span>Mike R. · example</span></div>
+  <div class="ph2 rv" style="--d:0"><img src="img/trades/gutters.jpg" alt="" loading="lazy"><img src="img/trades/roofing.jpg" alt="" loading="lazy"></div>
+  <div class="gr rv" style="--d:1"><span>Gutters</span><b class="g-a">A</b></div>
+  <div class="gr rv" style="--d:2"><span>Downspouts</span><b class="g-a">A</b></div>
+  <div class="gr rv" style="--d:3"><span>Roof · moss on the north side</span><b class="g-c">C</b></div>
+  <p class="mk-p rv" style="--d:4"><b>What we did today:</b> gutter cleaning</p>
+  <span class="mchip  p-tr rv" style="--d:5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Checked against the job</span>
+  <span class="mchip am p-bl rv" style="--d:6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Sent 4:12pm</span>
+</div></div>
+      </article>
+      <article class="stk c6" style="--i:5">
+        <div class="stk-t"><p class="stk-k"><span>6</span>Follow up</p><h4>Nobody goes cold.</h4><p>Open quotes get followed up, and the work a report card finds becomes the next draft.</p><div class="stk-proof"><p class="pk">From the first build, its first three weeks</p><div class="pn"><span><b>47</b>report cards</span><span><b>33</b>draft quotes from them</span><span><b>4</b>approved so far, $3,130</span></div><p class="pf">Counted from the app's own records. Each quote is for work the crew spotted on the visit.</p></div></div>
+        <div class="stk-m"><div class="mk mk-tl">
+  <div class="mk-h"><b>Mike R.</b><span>After the visit · example</span></div>
+  <div class="tl rv" style="--d:0"><i></i><div><b>Report card sent</b><span>Tue</span></div></div>
+  <div class="tl rv" style="--d:1"><i></i><div><b>Draft quote: roof moss treatment</b><span>Tue · for the office</span></div></div>
+  <div class="tl rv" style="--d:2"><i></i><div><b>Follow up on the quote</b><span>Fri</span></div></div>
+  <div class="tl ok rv" style="--d:3"><i></i><div><b>Approved</b><span>Mon</span></div></div>
+  <span class="mchip am p-tr rv" style="--d:4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Nobody goes cold</span>
+</div></div>
+      </article>
     </section>
     <div class="cta-row"><a class="btn" href="#apply">Get this for your business</a></div>
   </div>
@@ -918,22 +1049,11 @@
 </script>
 <script>
 (function(){
-  var box=document.getElementById('flow'); if(!box) return;
-  var st=box.querySelectorAll('.fl-st'), log=box.querySelector('.fl-log'), i=-1, t=null;
-  var still=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function show(n){
-    for(var k=0;k<st.length;k++){st[k].classList.toggle('on',k<=n);st[k].classList.toggle('cur',k===n);}
-    log.classList.add('fade');
-    setTimeout(function(){log.textContent=st[n].getAttribute('data-log');log.classList.remove('fade');},250);
-  }
-  function step(){ i=(i+1)%(st.length+1); if(i===st.length){ for(var k=0;k<st.length;k++){st[k].classList.remove('cur');} return; } show(i); }
-  function go(){ if(!t){ t=setInterval(step,1900); if(i<0) step(); } }
-  function stop(){ clearInterval(t); t=null; }
-  if(still){ for(var k=0;k<st.length;k++){st[k].classList.add('on');} log.textContent='From the first text to the report card'; return; }
-  for(var k=0;k<st.length;k++){(function(n){var pick=function(){stop();i=n;show(n);go();};st[n].addEventListener('click',pick);st[n].addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick();}});})(k);}
-  if('IntersectionObserver' in window){
-    new IntersectionObserver(function(e){ e[0].isIntersecting?go():stop(); },{threshold:.35}).observe(box);
-  } else go();
+  var box=document.getElementById('flow'); if(!box||!('IntersectionObserver' in window)) return;
+  if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('js-stk');
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{threshold:.3});
+  box.querySelectorAll('.stk').forEach(function(c){ io.observe(c); });
 })();
 </script>
 </body>
