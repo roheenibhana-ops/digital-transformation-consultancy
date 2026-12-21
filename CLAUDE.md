@@ -66,6 +66,10 @@ var CONFIG = { webhookUrl: "/api/lead", thanksUrl: "thanks.html" };
 - If `webhookUrl` is empty the form only logs to the console and redirects. Nothing is saved.
 - Anti-spam: the application form has a honeypot plus a "quick check" quiz. `GET /api/check` returns a random question; the answers live only in `src/worker.js` (`CHECKS`) and `POST /api/lead` rejects a wrong or missing answer with 400 (the scorecard is exempt and uses the honeypot only). If spam still gets through, upgrade to Cloudflare Turnstile.
 
+## Social media (Dec 2026)
+
+Claude runs the Plan First Studio Instagram through Buffer (organization "My Organization", the planfirststudio Instagram channel). Owner's rule: every new post is saved as a Buffer DRAFT for the owner to approve; never schedule or publish one directly. Posts go out at 14:00 UTC, at most one a day, Monday to Saturday, and nothing between Christmas Eve and the first working day of January apart from Dec 28 to 30. Copy follows the hard rules above (no invented numbers, home services only) and the ownership wording: the client's data, accounts and setup are theirs, the underlying system is licensed. Never "once the final invoice is paid, it's yours" or "your system".
+
 ## Open TODOs
 
 1. Name the state or country in the terms' governing-law line once the business is formed (it currently says "where Plan First Studio is established"). Contact email is info@planfirststudio.com (forwarding is set up in Cloudflare Email Routing).
