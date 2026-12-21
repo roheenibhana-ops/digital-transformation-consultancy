@@ -121,7 +121,8 @@ async function alertOwner(env, row, extra, saved) {
     const lines = [saved ? 'New lead, saved.' : 'The database save FAILED. This email is the only copy of this lead.', ''];
     for (const [label, k] of show) if (row[k]) lines.push(label + ': ' + one(row[k]));
     for (const [k, v] of Object.entries(extra)) lines.push(k + ': ' + one(v));
-    lines.push('', saved ? 'They were sent to the booking page. Check Calendly to see if they booked.' : 'They saw an error and were asked to try again, so they may send it twice.');
+    if (isScorecard) lines.push('', saved ? 'They saw their score. The results page links to booking, so check Calendly.' : 'They saw their results and were not told the save failed, so add them by hand.');
+    else lines.push('', saved ? 'They were sent to the booking page. Check Calendly to see if they booked.' : 'They saw an error and were asked to try again, so they may send it twice.');
     lines.push('Reply to this email to answer them directly.');
     const replyTo = /^[^\s<>"@,;]+@[^\s<>"@,;]+\.[^\s<>"@,;]+$/.test(row.email || '') ? row.email : '';
     const raw = [
@@ -143,4 +144,5 @@ async function alertOwner(env, row, extra, saved) {
   }
 }
 function b64(s) { const bytes = new TextEncoder().encode(s); let bin = ''; for (const b of bytes) bin += String.fromCharCode(b); return btoa(bin); }
-function mimeWord(s) { const cp = Array.from(s), out = []; for (let i = 0; i < cp.length; i += 30) out.push('=?UTF-8?B?' + b64(cp.slice(i, i + 30).join('')) + '?='); return out.join('\r\n '); }
+// Encoded words stay under 75 characters: at most 45 bytes each, never splitting a character.
+function mimeWord(s) { const out = []; let cur = ''; for (const ch of s) { if (new TextEncoder().encode(cur + ch).length > 45) { out.push(cur); cur = ''; } cur += ch; } if (cur) out.push(cur); return out.map(c => '=?UTF-8?B?' + b64(c) + '?=').join('\r\n '); }
