@@ -25,7 +25,7 @@ Who it's for: high-ticket home service companies (roofers, concreters, builders 
 
 Hook (Nov 2026): "Are you losing money on quote requests?" Lead with losing jobs after a quote is requested (slow replies, no follow-up). Underneath, the owner can automate and fix any other issue, but the hook stays this one. Ads are hand-drawn style statics that link to /scorecard.
 
-Funnel: landing page (calculator, scorecard, application) -> fit call (20 min) -> paid discovery -> build -> run + coach.
+Funnel: landing page (calculator, scorecard, application) -> fit call (30 min) -> paid discovery -> build -> run + coach.
 
 1. Discovery: $2,500, credited to the build, two weeks, about four hours of the client's team time. Owner kickoff, stakeholder interviews, tool and data audit, leak map, phased system plan with costs, handover call. The client keeps the plan either way.
 2. Build: from $5,000 per phase, 2 to 6 weeks per phase, quoted from discovery. Each phase goes live on its own.
