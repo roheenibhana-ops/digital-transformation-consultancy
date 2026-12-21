@@ -78,5 +78,5 @@ var CONFIG = { webhookUrl: "/api/lead", thanksUrl: "thanks.html" };
 ## Possible next work
 
 - Trade-specific variants (roofing, concrete, builders): swap the eyebrow, pain list and proof section only. Keep structure.
-- DONE (Dec 2026): the Worker emails the owner each lead (`alertOwner` in `src/worker.js`, send_email binding `ALERT`, from `ALERT_FROM`), also when the D1 save fails. It does nothing until the owner verifies the inbox as a destination in Cloudflare Email Routing and adds the Worker secret `ALERT_TO` with that address (kept out of this public repo). Untested against live Cloudflare.
+- DONE (Dec 2026): the Worker emails the owner each lead (`alertOwner` in `src/worker.js`, send_email binding `ALERT`, from `ALERT_FROM`), also when the D1 save fails. It needs the inbox verified as a destination in Cloudflare Email Routing and the Worker secret `ALERT_TO` with that address (kept out of this public repo). Set up and tested live on 2026-12-21: a test application arrived in the owner's inbox (not spam). Delete the test row "TEST from Claude (delete me)" from D1 `leads` if it is still there.
 - Follow-up email and text sequence copy for form submitters.
