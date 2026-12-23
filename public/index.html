@@ -368,9 +368,11 @@
   .cmp .good li::before{content:"";position:absolute;left:4px;top:4px;width:8px;height:15px;border:solid var(--amber);border-width:0 3px 3px 0;transform:rotate(45deg)}
   @media (max-width:760px){.cmp{grid-template-columns:minmax(0,1fr)}}
   .story{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--amber);border-radius:20px;padding:30px 28px;margin-bottom:16px}
-  .story .k{color:var(--amber);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:14px;margin:0 0 18px}
+  .story .k{color:var(--amber);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:14px;margin:0 0 8px}
   .st2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 36px}
   .story h4{font-size:24px;margin:0 0 6px}
+  .story .hd{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:clamp(32px,4vw,44px);line-height:1.05;margin:0 0 8px}
+  .story .pb{color:var(--muted);font-size:18px;margin:0 0 24px}
   .story .st2 p{color:var(--muted);font-size:18px;margin:0}
   .story .win h4{color:var(--amber)}
   .story .win p{color:var(--text)}
@@ -560,10 +562,12 @@
         <p>I'm not a developer. I'm a technical business analyst: I work out what needs building, then use AI to build it. That planning is the part most people skip, and it's why they burn money on AI credits. I've built one from scratch for a gutter and Christmas lights company, so I know what's involved.</p>
       </div>
       <div class="story">
-        <p class="k">What that looks like on a real job</p>
+        <p class="k">A real job</p>
+        <h4 class="hd">Two people. Same problem. Two different answers.</h4>
+        <p class="pb">The office needed to know what the crew found on each job.</p>
         <div class="st2">
-          <div><h4>The first idea</h4><p>A form for the crew to fill in on their phones after every job.</p></div>
-          <div class="win"><h4>What I built instead</h4><p>The crew already fill in a paper card. So they take a photo of it, and the system reads it.</p></div>
+          <div><h4>One answer</h4><p>Build a form for the crew to fill in on their phones after every job.</p></div>
+          <div class="win"><h4>My answer</h4><p>The crew already fill in a paper card. So they take a photo of it, and the system reads it.</p></div>
         </div>
         <p class="end">Same information. No new form, and nothing new for the crew to learn. That's the difference between building something and knowing what to build.</p>
       </div>
