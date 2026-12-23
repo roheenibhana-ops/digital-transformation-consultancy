@@ -516,6 +516,121 @@
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marq .t,.live .dot{animation:none}.btn{transition:none}}
   .hero .lede b{color:var(--text)}
+  /* ---- visual sections ---- */
+  .ic{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .arr{width:40px;height:24px;flex:none;fill:none;stroke:var(--amber);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+  .swap .sr p,.swap .sr:nth-child(2) p{display:flex;align-items:center;gap:14px;padding:13px 22px;font-size:18px;line-height:1.25}
+  .swap .no::before{content:none}
+  .swap .no .ic{color:#FF6B6B}
+  .swap .yes{padding-left:58px!important;font-weight:600}
+  .swap .yes::before{left:28px;top:50%;margin-top:-13px}
+  .knows{margin:72px 0}
+  .kn2{display:grid;grid-template-columns:minmax(0,1.5fr) 40px minmax(0,1fr);gap:28px;align-items:center;margin:36px 0 24px}
+  .hub{width:100%;height:auto;display:block}
+  .hub rect{fill:var(--panel);stroke:var(--line2);stroke-width:1.5}
+  .hub text{fill:var(--text);font:600 18px Inter,sans-serif;text-anchor:middle}
+  .hub .you rect{stroke:var(--amber);stroke-dasharray:5 5;fill:none}.hub .you text{fill:var(--amber)}
+  .hub .wire{fill:none;stroke:var(--blue);stroke-width:2.5;stroke-dasharray:7 9;animation:wire 1.4s linear infinite}
+  @keyframes wire{to{stroke-dashoffset:-32}}
+  .hub .hb{fill:var(--amber)}.hub .ht{fill:var(--ink);font:400 34px "Bebas Neue",sans-serif}
+  .kcard.mk{text-align:left;width:100%;max-width:none}.jobs .stack{margin-top:14px}.stk-head p{max-width:none}
+  .knows .kcard ul{display:grid;grid-template-columns:minmax(0,1fr);justify-content:stretch;gap:0;margin:8px 0 0}
+  .knows .kcard li{display:flex;align-items:center;gap:12px;background:none;border:0;border-top:1px solid #E4DFD3;border-radius:0;padding:11px 0;font-size:16px;color:#16181D}
+  .kcard .ic{color:#2563EB}
+  .fork{display:flex;align-items:center;gap:10px;margin:10px 0 12px}
+  .fork>div{display:grid;gap:8px}.fork i{font-style:normal;font-size:24px;font-weight:700}
+  .deal .gu .fk{display:block;padding:9px 14px;border-radius:10px;background:rgba(18,16,6,.1);font-weight:700;font-size:16px;line-height:1.25}
+  .deal .gu .fk.y{background:var(--ink);color:#fff}
+  .deal .gu .fk.n{background:none;box-shadow:inset 0 0 0 2px var(--ink)}
+  .deal .gu .fs{font-size:15px}
+  .tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  .tiles li{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:20px 18px;display:flex;flex-direction:column;gap:12px;font-size:17px;line-height:1.25}
+  .tiles .ic,.path .ic,.base3 .ic{width:32px;height:32px;color:var(--amber)}
+  .more{margin-top:20px}.more summary{cursor:pointer;color:var(--amber);font-weight:600;padding:12px 0}.more .inc{margin-top:8px}
+  .duel{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:16px;margin-top:22px}
+  .duel>div{border-radius:18px;padding:24px;border:2px solid rgba(255,107,107,.4);background:var(--bg);display:flex;flex-direction:column}
+  .duel .d-yes{border-color:rgba(74,222,128,.5)}
+  .duel p{margin:18px 0 0;font-weight:700;font-size:18px;line-height:1.3;text-align:center}
+  .duel .d-no p{color:#FF8A8A}.duel .d-yes p{color:#4ADE80}
+  .art{flex:1;min-height:200px;display:flex;align-items:center;justify-content:center;gap:20px}
+  .fone{width:120px;border:3px solid #4A4E59;border-radius:18px;padding:14px 11px;display:grid;gap:8px;opacity:.75}
+  .fone span{font-size:11px;color:var(--muted)}.fone em{height:19px;border:1.5px solid #5A5E69;border-radius:5px}.fone em.b{background:#5A5E69}
+  .paper{background:#FFFDF4;color:#23324f;padding:18px 18px 20px;width:168px;transform:rotate(-4deg);box-shadow:0 14px 30px rgba(0,0,0,.5);display:grid;gap:9px;border-radius:3px}
+  .paper span{font:700 13px Inter,sans-serif;color:#7a7362}.paper u{font:italic 600 17px "Segoe Print","Bradley Hand","Comic Sans MS",cursive;text-decoration:none;border-bottom:1px solid #C9D6EA}
+  .mini{background:#F7F4EC;color:#16181D;border-radius:14px;padding:16px;width:180px;display:grid;gap:8px;font-size:15px}
+  .mini span{display:flex;justify-content:space-between;align-items:center}.mini i{font-style:normal;font-weight:800;background:#BBF7D0;border-radius:7px;padding:2px 10px}.mini i.c{background:#FDE68A}
+  .lanes{display:grid;gap:14px;margin-top:22px}
+  .lane{border-radius:18px;padding:20px 22px;background:var(--bg);border:2px solid rgba(255,107,107,.4)}.lane.good{border-color:rgba(74,222,128,.5)}
+  .lane h5{font:700 18px Inter,sans-serif;margin:0 0 14px;color:#FF8A8A}.lane.good h5{color:#4ADE80}
+  .lane ol{list-style:none;margin:0;padding:0;display:flex;align-items:stretch;gap:30px}
+  .lane li{position:relative;flex:1 1 0;display:flex;align-items:center;gap:10px;background:var(--panel2);border-radius:12px;padding:14px;font-size:16px;font-weight:600;line-height:1.25}
+  .lane li:not(:last-child)::after{content:"\2192";position:absolute;right:-24px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:20px}
+  .lane .hot{flex-grow:1.6;background:rgba(255,107,107,.16)}.lane.good .hot{background:rgba(74,222,128,.15)}
+  .bill2 .hd span{color:#4ADE80}
+  .bars2{display:grid;gap:16px;margin:20px 0 34px}
+  .br p{margin:0 0 6px;font-weight:600}.br em{font-style:normal;color:var(--muted);font-weight:400;margin-left:8px}
+  .tr{display:flex;align-items:center;gap:14px;padding-right:150px;position:relative}
+  .tr i{display:block;height:44px;width:var(--w);min-width:8px;border-radius:8px;background:#4ADE80;flex:none;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+  .tr i.old{background:#FF6B6B}.tr b{font:400 38px/1 "Bebas Neue",sans-serif;white-space:nowrap}
+  .fun{display:grid;grid-template-columns:minmax(0,1.2fr) auto minmax(0,1fr);gap:0;align-items:stretch}
+  .fin,.fout{display:grid;gap:8px;align-content:center}
+  .fin span,.fout span{background:var(--bg);border-radius:12px;padding:10px 16px;color:var(--muted);font-size:16px;display:flex;align-items:baseline;gap:10px}
+  .fin b,.fout b{font:400 34px/1 "Bebas Neue",sans-serif;color:var(--text)}
+  .fout span{flex-direction:column;gap:2px;padding:14px 18px}.fout b{font-size:44px}.fout .g b{color:#4ADE80}
+  .fmid{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;width:210px;margin:0 14px;padding:20px 30px 20px 24px;text-align:center;background:var(--amber);color:var(--ink);clip-path:polygon(0 0,100% 22%,100% 78%,0 100%);line-height:1.2}
+  .story .cap{color:var(--text);font-weight:600;margin:0 0 12px;font-size:16px}
+  .b2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;margin:34px 0 18px}
+  .b2 img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+  .gauge p{margin:0}.gt{height:28px;border-radius:999px;background:var(--bg);border:1px solid var(--line2);overflow:hidden;margin:16px 0 8px}
+  .gt i{display:block;height:100%;width:var(--w);background:#4ADE80;border-radius:999px;transition:width 1.2s .2s cubic-bezier(.2,.8,.2,1)}
+  .gl{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--muted)}
+  .gauge .fit{font:400 40px/1 "Bebas Neue",sans-serif;color:#4ADE80;margin-top:12px}
+  .bill2 .fn{font-size:14px;color:var(--muted);margin:0}
+  .botcheck li i{background:none;color:var(--amber);width:28px;height:28px}
+  .botcheck li b{margin:0;line-height:1.5}
+  .ptiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+  .pt{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:28px 24px;text-align:center;display:grid;grid-template-rows:136px auto 1fr;justify-items:center}
+  .pt h3{font-size:30px;line-height:1.05;margin:14px 0 6px;color:var(--amber)}.pt p{color:var(--soft);font-size:16px;line-height:1.4;margin:0}
+  .donut{width:132px;height:132px}.donut circle{fill:none;stroke:var(--panel2);stroke-width:16}.donut .v{stroke:var(--blue);transform:rotate(-90deg);transform-origin:60px 60px;transition:stroke-dasharray 1.2s ease}
+  .donut text{fill:var(--text);font:400 32px "Bebas Neue",sans-serif;text-anchor:middle}
+  .bn{font:400 88px/1 "Bebas Neue",sans-serif;align-self:center}.bn.g,.hop .g{color:#4ADE80}
+  .hopw{align-self:center}
+  .hop,.hopl{display:grid;grid-template-columns:1fr 24px 1fr 24px 1fr;width:100%;text-align:center;align-items:center}
+  .hop b{font:400 60px/1 "Bebas Neue",sans-serif}.hop i{font-style:normal;color:var(--muted)}
+  .hopl{font-size:14px;color:var(--muted);line-height:1.2;align-items:start}.hopl span:nth-child(2){grid-column:3}.hopl span:nth-child(3){grid-column:5}
+  .path{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px}
+  .path li{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;font-size:16px;line-height:1.2}
+  .path .ic{width:64px;height:64px;padding:16px;border-radius:50%;background:var(--bg);border:2px solid var(--amber)}
+  .path li:not(:last-child)::after{content:"";position:absolute;top:32px;left:calc(50% + 36px);width:calc(100% - 50px);height:2px;background:var(--line2)}
+  .st .card .ic{width:56px;height:56px;color:var(--amber)}.st .card.hot .ic{color:var(--ink)}
+  .boards .lk,.boards .ph{align-items:center}.boards .ph{padding:15px 0 15px 16px;border-top:1px solid var(--line)}.boards .ph:first-of-type{border-top:0}
+  .base3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .base3 div{display:grid;justify-items:center;align-content:start;gap:8px;text-align:center;padding:24px;border:1px solid var(--line);border-radius:18px;font-size:18px;line-height:1.3}.base3 span{font-size:15px;color:var(--muted)}
+  .js-vz .vz:not(.in) .tr i,.js-vz .vz:not(.in) .gt i{width:0}
+  .js-vz .vz:not(.in) .donut .v{stroke-dasharray:0 100}
+  @media(max-width:900px){
+    .kn2{grid-template-columns:minmax(0,1fr);justify-items:center;gap:22px}.kn2 .arr{transform:rotate(90deg)}.kcard{width:100%}
+    .tiles,.ptiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .duel,.b2{grid-template-columns:minmax(0,1fr)}
+    .fun{grid-template-columns:minmax(0,1fr);gap:0}.fmid{width:auto;margin:12px 0;padding:18px 20px 26px;clip-path:polygon(0 0,100% 0,78% 100%,22% 100%)}
+    .lane ol{flex-direction:column;gap:26px}.lane li:not(:last-child)::after{content:"\2193";right:auto;left:50%;top:auto;bottom:-25px;transform:translateX(-50%)}
+  }
+  @media(max-width:640px){
+    .swap .sh{display:grid}.swap .sh span{font-size:25px;padding:16px 14px}
+    .swap .sr{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .swap .sr p,.swap .sr:nth-child(2) p{padding:12px 10px 12px 14px;font-size:15.5px;gap:10px}.swap .no .ic{width:20px;height:20px}
+    .swap .yes{padding-left:36px!important}.swap .yes::before{left:14px;top:50%;width:7px;height:13px;margin-top:-10px}
+    .story{padding:24px 18px}
+    .tiles li{padding:16px 14px;font-size:16px}
+    .art{gap:10px}.paper{width:118px;padding:14px 11px}.paper u{font-size:12.5px}.art .arr{width:24px}.mini{width:128px;padding:11px;font-size:12px}.duel>div{padding:18px 10px}
+    .tr{padding-right:134px}.tr b{font-size:30px}
+    .pt{padding:22px 12px;grid-template-rows:112px auto 1fr}.pt h3{font-size:25px}.pt p{font-size:15px}.donut{width:108px;height:108px}.bn{font-size:64px}.hop b{font-size:42px}.hop,.hopl{grid-template-columns:1fr 12px 1fr 12px 1fr}.hop i{font-size:13px}.hopl{font-size:12px}
+    .path{grid-template-columns:minmax(0,1fr);gap:18px}.path li{flex-direction:row;text-align:left;font-size:18px;gap:16px}.path .ic{width:52px;height:52px;padding:13px}
+    .path li:not(:last-child)::after{top:52px;left:25px;width:2px;height:18px}
+    .base3{grid-template-columns:minmax(0,1fr)}
+    .fork{gap:6px}.deal .gu .fk{font-size:15px;padding:9px 10px}
+  }
+  @media(prefers-reduced-motion:reduce){.hub .wire{animation:none}.tr i,.gt i,.donut .v{transition:none}}
 </style>
 </head>
 <body>
@@ -536,13 +651,12 @@
     <div class="l">
       <p class="eyebrow blue">For high-ticket home service owners doing $500k+</p>
       <h1>Your busywork, <span>automated.</span><br>$5,000 fixed.</h1>
-      <p class="lede">I'm a technical business analyst, not a bot seller. I work out how your business really runs, then build one app that does the jobs nobody wants. <b>Get a full handle on your business in one app, built around how you work.</b></p>
-      <p class="sub">Answering leads. Chasing quotes. Booking jobs. Texting customers. Retyping the same job into three apps.</p>
+      <p class="lede"><b>Get a full handle on your business in one app,</b> built around how you work. From a technical business analyst, not a bot seller.</p>
       <div class="ctas">
         <a class="btn" href="#apply">Get it built</a>
         <a class="btn ghost" href="#offer">See what I get</a>
       </div>
-      <p class="sub nextstep">Starts with a free 30-minute fit call. Don't like the plan? Pay nothing.</p>
+      <p class="sub nextstep">Free 30-minute fit call first.</p>
       <div class="live"><span class="dot" aria-hidden="true"></span><div><div class="lk">A $500k-a-year leak, since you opened this page</div><div class="lv" id="leakNow">$0.00</div></div></div>
     </div>
     <div class="report" aria-label="Real findings">
@@ -561,31 +675,43 @@
 <section class="offer" id="offer">
   <div class="wrap">
     <p class="eyebrow">The offer</p>
-    <h2 class="big">Pick the job you hate most. I'll build the system that does it.</h2>
+    <h2 class="big">Pick the job you hate most. I'll build the app that does it.</h2>
     <div class="swap">
-      <div class="sh" aria-hidden="true"><span>Stuff you're sick of doing</span><span>What the app does instead</span></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span>Writing quotes at 9 at night</p><p class="yes"><span class="vh">With the app: </span>Drafts the quote from your price book. You check it and send it.</p></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span>Chasing quotes that went quiet</p><p class="yes"><span class="vh">With the app: </span>Follows up for you, and stops when they answer.</p></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span>Missing leads while you're on a roof</p><p class="yes"><span class="vh">With the app: </span>Answers in minutes and asks the right questions.</p></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span>Juggling the schedule</p><p class="yes"><span class="vh">With the app: </span>Books jobs by route and weather, around your crew.</p></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span>Texting every customer their day</p><p class="yes"><span class="vh">With the app: </span>Tells them their day, and tells them if it moves.</p></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span>Chasing the crew for paperwork</p><p class="yes"><span class="vh">With the app: </span>Reads their photos and paper cards, then writes the report.</p></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span>Typing the same job into three apps</p><p class="yes"><span class="vh">With the app: </span>Type it once. It goes where it needs to.</p></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span>Thinking up social media posts</p><p class="yes"><span class="vh">With the app: </span>Writes them from your finished job photos. You say yes or no.</p></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span>Hearing about an unhappy customer too late</p><p class="yes"><span class="vh">With the app: </span>Flags the message so you can call them first.</p></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span>Guessing where to spend your marketing dollars</p><p class="yes"><span class="vh">With the app: </span><b>Shows which channels bring in the most revenue,</b> so you know where to spend and what to cut.</p></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span>Hiring more office staff to keep up</p><p class="yes"><span class="vh">With the app: </span><b>Save money on staff.</b> It does the admin, so the team you have can handle more jobs.</p></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span>Burning money on AI credits</p><p class="yes"><span class="vh">With the app: </span><b>Set up right from the start,</b> so it costs less to run and stops at the limit you set.</p></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span>AI getting it wrong with your customers</p><p class="yes"><span class="vh">With the app: </span><b>Your rules are locked in.</b> Prices, days and who gets a text follow set rules, so there's less for AI to get wrong.</p></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span>Waiting till month end to see how you're doing</p><p class="yes"><span class="vh">With the app: </span>Leads, quotes, jobs won and money in, live on one screen.</p></div>
+      <div class="sh" aria-hidden="true"><span>Sick of this</span><span>The app does it</span></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19z"/></svg>Quotes at 9 at night</p><p class="yes"><span class="vh">With the app: </span>Drafted from your price book</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4z"/></svg>Chasing quiet quotes</p><p class="yes"><span class="vh">With the app: </span>Followed up for you</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-3 2a12 12 0 005 5l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 6a2 2 0 012-2z"/></svg>Leads missed on the roof</p><p class="yes"><span class="vh">With the app: </span>Answered in minutes</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>Juggling the schedule</p><p class="yes"><span class="vh">With the app: </span>Booked by route and weather</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17V11a6 6 0 0112 0v6l2 2H4zM10 21h4"/></svg>Texting every customer</p><p class="yes"><span class="vh">With the app: </span>Told their day for you</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.500"/></svg>Chasing crew paperwork</p><p class="yes"><span class="vh">With the app: </span>Read from their photos</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8h12v12H8zM4 16V4h12"/></svg>Typing it in three apps</p><p class="yes"><span class="vh">With the app: </span>Typed once</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9a4 4 0 018-1.500A4 4 0 0120 9c0 6-8 11-8 11z"/></svg>Thinking up posts</p><p class="yes"><span class="vh">With the app: </span>Written from job photos</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.500"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M16 5a3.500 3.500 0 010 6.500M18 14c2 1 3 3 3 6"/></svg>Unhappy, and you hear too late</p><p class="yes"><span class="vh">With the app: </span>Flagged so you call first</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-7M12 20V5M19 20V10"/></svg>Guessing where ads pay</p><p class="yes"><span class="vh">With the app: </span>See what brings in revenue</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6a4 4 0 015-1l-3 3 1 2 2 0 2-3a5 5 0 01-7 6l-7 7-3-3 7-7a4 4 0 013-4z"/></svg>Hiring more office staff</p><p class="yes"><span class="vh">With the app: </span>Save money on staff</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M15 9c-1-1.500-6-1.500-6 .8S15 11.500 15 14s-5 2.200-6 .5M12 6v12"/></svg>Burning AI credits</p><p class="yes"><span class="vh">With the app: </span>Stops at your limit</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V8a4 4 0 018 0v3"/></svg>AI making things up</p><p class="yes"><span class="vh">With the app: </span>Your rules locked in</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v12H3zM9 21h6M7 13l3-3 3 2 4-4"/></svg>Waiting for month end</p><p class="yes"><span class="vh">With the app: </span>Your numbers, live</p></div>
     </div>
-    <div class="cta-row pk"><a class="btn" href="#apply">Take this off my plate</a><span class="hint">Pick one to start. Add the rest when you're ready.</span></div>
-    <div class="knows">
+    <div class="cta-row pk"><a class="btn" href="#apply">Take this off my plate</a><span class="hint">Start with one. Add the rest later.</span></div>
+    <div class="knows vz">
       <h3>This app will know more about your customers than you do.</h3>
-      <p>Every call, text, quote, job and photo in one place, so it knows who they are before it answers.</p>
-      <p class="k">Apps it can hook up to</p>
-      <ul><li>Jobber</li><li>GoHighLevel</li><li>CompanyCam</li><li>Quo</li><li>Zapier</li><li>Facebook</li><li>Instagram</li><li>Google Business</li><li>QuickBooks</li><li>Xero</li><li>Payroll</li></ul>
-      <p class="sm">Finance, payroll, whatever you need. If it can connect, I can hook it up.</p>
+      <div class="kn2">
+        <svg class="hub" viewBox="0 0 560 420" role="img" aria-label="Jobber, GoHighLevel, CompanyCam, Quo, Zapier, Google Business, Facebook, Instagram, QuickBooks, Xero, payroll and your other apps all connect into one app"><path class="wire" d="M170 35 C 196 35, 196 210, 222 210"/><path class="wire" d="M170 105 C 196 105, 196 210, 222 210"/><path class="wire" d="M170 175 C 196 175, 196 210, 222 210"/><path class="wire" d="M170 245 C 196 245, 196 210, 222 210"/><path class="wire" d="M170 315 C 196 315, 196 210, 222 210"/><path class="wire" d="M170 385 C 196 385, 196 210, 222 210"/><path class="wire" d="M390 35 C 364 35, 364 210, 338 210"/><path class="wire" d="M390 105 C 364 105, 364 210, 338 210"/><path class="wire" d="M390 175 C 364 175, 364 210, 338 210"/><path class="wire" d="M390 245 C 364 245, 364 210, 338 210"/><path class="wire" d="M390 315 C 364 315, 364 210, 338 210"/><path class="wire" d="M390 385 C 364 385, 364 210, 338 210"/><g><rect x="1" y="12" width="170" height="46" rx="23"/><text x="86.0" y="42">Jobber</text></g><g><rect x="1" y="82" width="170" height="46" rx="23"/><text x="86.0" y="112">GoHighLevel</text></g><g><rect x="1" y="152" width="170" height="46" rx="23"/><text x="86.0" y="182">CompanyCam</text></g><g><rect x="1" y="222" width="170" height="46" rx="23"/><text x="86.0" y="252">Quo</text></g><g><rect x="1" y="292" width="170" height="46" rx="23"/><text x="86.0" y="322">Zapier</text></g><g><rect x="1" y="362" width="170" height="46" rx="23"/><text x="86.0" y="392">Google Business</text></g><g><rect x="389" y="12" width="170" height="46" rx="23"/><text x="474.0" y="42">Facebook</text></g><g><rect x="389" y="82" width="170" height="46" rx="23"/><text x="474.0" y="112">Instagram</text></g><g><rect x="389" y="152" width="170" height="46" rx="23"/><text x="474.0" y="182">QuickBooks</text></g><g><rect x="389" y="222" width="170" height="46" rx="23"/><text x="474.0" y="252">Xero</text></g><g><rect x="389" y="292" width="170" height="46" rx="23"/><text x="474.0" y="322">Payroll</text></g><g class="you"><rect x="389" y="362" width="170" height="46" rx="23"/><text x="474.0" y="392">Yours?</text></g><circle class="hb" cx="280" cy="210" r="64"/><text class="ht" x="280" y="206">Your</text><text class="ht" x="280" y="238">app</text></svg>
+        <svg class="arr" viewBox="0 0 40 24" aria-hidden="true"><path d="M2 12h34M27 3l9 9-9 9"/></svg>
+        <div class="mk kcard">
+          <div class="mk-h"><b>Mike R.</b><span>Example</span></div>
+          <ul>
+            <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-3 2a12 12 0 005 5l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 6a2 2 0 012-2z"/></svg><b>Called Tuesday</b></li>
+            <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7"/></svg><b>Quote open, $489</b></li>
+            <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg><b>Last clean, February</b></li>
+            <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.500"/></svg><b>14 job photos</b></li>
+            <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M15 9c-1-1.500-6-1.500-6 .8S15 11.500 15 14s-5 2.200-6 .5M12 6v12"/></svg><b>Paid up</b></li>
+            <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17V11a6 6 0 0112 0v6l2 2H4zM10 21h4"/></svg><b>Dog in the yard</b></li>
+          </ul>
+        </div>
+      </div>
+      <p class="sm">Finance, payroll, whatever. If it can connect, I can hook it up.</p>
       <div class="cta-row c"><a class="btn ghost" href="#apply">Hook up my apps</a></div>
     </div>
     <div class="deal">
@@ -593,13 +719,16 @@
         <p class="k">The whole setup, plus your first job</p>
         <div class="amt">$5,000</div>
         <p class="fx">Fixed. Agreed in writing before I start.</p>
-        <div class="gu"><b>Don't like the plan? Pay nothing.</b><span>I talk to your crew, check your tools and walk you through the plan. Not right for you? Tell me before I start building and you owe me nothing. Want to keep the plan and build it yourself? It's $2,500.</span></div>
+        <div class="gu"><b>Don't like the plan? Pay nothing.</b>
+          <div class="fork"><span class="fk">You see the plan</span><i aria-hidden="true">&rarr;</i><div><span class="fk y">Like it? I build it. $5,000</span><span class="fk n">Don't? You owe $0</span></div></div>
+          <span class="fs">Say so before I start building. Want to keep the plan and skip the build? $2,500.</span></div>
         <a class="btn dark" href="#apply">Get it built</a>
-        <p class="fine">The foundation is done once. Each job you add after that is a new build at the same fixed price. </p>
-        <p class="fine"><b>When it's done, it's your call.</b> Take over and run it yourself, or I'll look after it from $1,500 a month.</p>
+        <p class="fine"><b>When it's done, it's your call.</b> Run it yourself, or I'll look after it from $1,500 a month.</p>
       </div>
       <div class="incw">
         <h3>Everything you get</h3>
+        <ul class="tiles"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><b>Full setup</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6a4 4 0 015-1l-3 3 1 2 2 0 2-3a5 5 0 01-7 6l-7 7-3-3 7-7a4 4 0 013-4z"/></svg><b>Custom built</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v12H3zM9 21h6M7 13l3-3 3 2 4-4"/></svg><b>One app</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19z"/></svg><b>First job automated</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4z"/></svg><b>Your choice of AI</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 01-12 0zM12 17v4"/></svg><b>Your apps hooked up</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6l5-2 6 2 5-2v14l-5 2-6-2-5 2zM9 4v14M15 6v14"/></svg><b>Written plan</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17V11a6 6 0 0112 0v6l2 2H4zM10 21h4"/></svg><b>Checks before every text</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.500"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M16 5a3.500 3.500 0 010 6.500M18 14c2 1 3 3 3 6"/></svg><b>You approve</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M15 9c-1-1.500-6-1.500-6 .8S15 11.500 15 14s-5 2.200-6 .5M12 6v12"/></svg><b>Spending limit</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.500"/></svg><b>Tested on real jobs</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V8a4 4 0 018 0v3"/></svg><b>No lock-in</b></li></ul>
+        <details class="more"><summary>See the full list</summary>
         <ul class="inc">
           <li><b>The full setup, built to keep your AI costs down.</b> Every account, login and connection, in your name. Set up from day one so you don't overspend on AI. You don't touch the tech.</li>
           <li><b>Custom built around your business.</b> It works around you, not the other way round. No changing how you work to suit some standard software.</li>
@@ -617,7 +746,9 @@
           <li><b>Tested on your real jobs</b> before it goes live.</li>
           <li><b>Your accounts, your data.</b> You see every part of it, and nothing is locked to me.</li>
         </ul>
-        <p class="not">Not included: your AI and software fees. You pay those direct, at cost, with no markup from me.</p>
+        <p class="not">Each job you add later is a new build at the same fixed price.</p>
+        </details>
+        <p class="not">Not included: your AI and software fees. You pay those direct, no markup.</p>
         <div class="cta-row"><a class="btn" href="#apply">Get all of this for $5,000</a></div>
       </div>
     </div>
@@ -625,58 +756,45 @@
       <div class="rt">
         <p class="eyebrow">Why me</p>
         <h3>You know your trade. I know how to get this built.</h3>
-        <p>I'm not a developer. I'm a technical business analyst: I work out what needs building, then use AI to build it. That planning is the part most people skip, and it's why they burn money on AI credits. I've built one from scratch for a gutter and Christmas lights company, so I know what's involved.</p>
-        <p style="margin-top:16px;color:var(--text)"><b>I'll help your business adapt to all this AI madness, so you don't get left behind.</b></p>
+        <p>Not a developer. A technical business analyst who works out what's worth building first.</p>
       </div>
-      <div class="story">
+      <div class="story vz">
         <p class="k">A real job</p>
-        <h4 class="hd">Two people. Same problem. Two different answers.</h4>
-        <p class="pb">The office needed to know what the crew found on each job.</p>
-        <div class="st2">
-          <div><h4>One answer</h4><p>Build a form for the crew to fill in on their phones after every job.</p></div>
-          <div class="win"><h4>My answer</h4><p>The crew already fill in a paper card. So they take a photo of it, and the system reads it.</p></div>
+        <h4 class="hd">Same problem. Two answers.</h4>
+        <div class="duel">
+          <div class="d-no"><div class="art"><div class="fone"><span>After job form</span><em></em><em></em><em></em><em></em><em class="b"></em></div></div><p>One more form for the crew</p></div>
+          <div class="d-yes"><div class="art"><div class="paper"><span>Job card</span><u>Gutters&nbsp; A</u><u>Downspouts&nbsp; A</u><u>Roof&nbsp; C, moss</u></div><svg class="arr" viewBox="0 0 40 24" aria-hidden="true"><path d="M2 12h34M27 3l9 9-9 9"/></svg><div class="mini"><b>Report card</b><span>Gutters<i>A</i></span><span>Downspouts<i>A</i></span><span>Roof<i class="c">C</i></span></div></div><p>My answer: snap the card they already fill in</p></div>
         </div>
-        <p class="end">Same information. No new form, and nothing new for the crew to learn. That's the difference between building something and knowing what to build.</p>
       </div>
-      <div class="story rules">
+      <div class="story vz">
         <p class="k">The two big gripes with AI</p>
         <h4 class="hd">It costs too much. It gets things wrong.</h4>
-        <p class="pb">Both usually come from the same mistake: asking AI to decide everything.</p>
-        <div class="st2">
-          <div><h4>AI decides everything</h4><p>It works out your prices, your days and your rules again on every message. You pay each time, and any one of them can be a wrong guess.</p></div>
-          <div class="win"><h4>Your rules decide. AI helps.</h4><p>Your prices, days and limits are set once and followed every time. AI only does what it's good at: reading messages and photos, and writing replies.</p></div>
+        <div class="lanes">
+          <div class="lane bad"><h5>AI decides everything</h5><ol><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4z"/></svg>Text</li><li class="hot"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg>AI guesses the price, the day, the rules</li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M15 9c-1-1.500-6-1.500-6 .8S15 11.500 15 14s-5 2.200-6 .5M12 6v12"/></svg>You pay every time</li></ol></div>
+          <div class="lane good"><h5>Your rules decide. AI helps.</h5><ol><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4z"/></svg>Text</li><li class="hot"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V8a4 4 0 018 0v3"/></svg>Your prices, days and limits</li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19z"/></svg>AI writes the reply</li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.500"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M16 5a3.500 3.500 0 010 6.500M18 14c2 1 3 3 3 6"/></svg>You approve</li></ol></div>
         </div>
-        <p class="end">Less for AI to do means a smaller bill and fewer mistakes. And you approve what it writes until you trust it.</p>
+        <p class="end">Less for AI to do. Smaller bill, fewer mistakes.</p>
       </div>
-      <div class="bill">
-        <div class="bt">
-          <p class="k">A real bill</p>
-          <h4 class="hd">23 days of AI. <span>$43.90.</span></h4>
-          <p>That's the whole AI cost of running one client's app, from November 24 to December 16. Under $2 a day. Before that, the AI built into their texting tool charged about <b>$750 in 5 days</b>.</p>
-          <p>One job went through <b>69,294 texts, 18,908 call records and 6,079 customer chats</b> to find customers who needed a call. It took 76 minutes and cost about $6.50.</p>
-          <p>How? Set rules sorted the pile first. AI only read the 1,985 conversations that mattered.</p>
-          <p>Another day, for about $10, it read 20,650 old texts to learn how the team talks to customers and what customers ask, so it can suggest posts worth writing.</p>
-          <p class="max"><b>Already pay for Claude Max?</b> It comes with $100 of this kind of AI credit every month. At this pace the app uses about $57 a month. <b>All of it fits.</b></p>
-          <p class="fn">AI cost only. Building it and your other software are separate. The old tool and the new app do different jobs, and your bill depends on how busy you are. Claude Max credit as of December 2026; you have to claim it, and Claude can change it.</p>
+      <div class="story bill2 vz">
+        <p class="k">A real bill</p>
+        <h4 class="hd">23 days of AI. <span>$43.90.</span></h4>
+        <div class="bars2">
+          <div class="br"><p>Old texting tool's AI <em>5 days</em></p><div class="tr"><i class="old" style="--w:100%"></i><b>About $750</b></div></div>
+          <div class="br"><p>The new app's AI <em>23 days</em></p><div class="tr"><i class="new" style="--w:5.9%"></i><b>$43.90</b></div></div>
         </div>
-        <a href="img/ai-bill.jpg" target="_blank" rel="noopener"><img src="img/ai-bill.jpg" width="1500" height="794" loading="lazy" alt="AI provider cost page showing a total cost of $43.90, with a daily cost chart from November 24 to December 16"></a>
+        <p class="cap">One job from that bill: finding customers who needed a call.</p>
+        <div class="fun">
+          <div class="fin"><span><b>69,294</b>texts</span><span><b>18,908</b>call records</span><span><b>6,079</b>chats</span></div>
+          <div class="fmid"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V8a4 4 0 018 0v3"/></svg><b>Set rules sort the pile</b></div>
+          <div class="fout"><span><b>1,985</b>conversations AI read</span><span class="g"><b>$6.50</b>about, in 76 minutes</span></div>
+        </div>
+        <div class="b2">
+          <div class="gauge"><p><b>Already pay for Claude Max?</b> It comes with $100 of this AI credit a month.</p><div class="gt"><i style="--w:57%"></i></div><p class="gl"><span>This app, about $57 a month</span><span>$100</span></p><p class="fit">All of it fits.</p></div>
+          <a href="img/ai-bill.jpg" target="_blank" rel="noopener"><img src="img/ai-bill.jpg" width="1500" height="794" loading="lazy" alt="AI provider cost page showing a total cost of $43.90, with a daily cost chart from November 24 to December 16"></a>
+        </div>
+        <p class="fn">AI cost only, November 24 to December 16. The build and other software are separate. The old tool and the new app do different jobs, and your bill depends on how busy you are. Claude Max credit as of December 2026: you have to claim it, and it can change.</p>
       </div>
-      <div class="cmp">
-        <div class="bad"><h4>Doing it yourself</h4><ul>
-          <li>It rereads everything, every time, and you pay every time</li>
-          <li>It uses the most expensive AI for the smallest job</li>
-          <li>It runs all day, even when nothing's happened</li>
-          <li>It guesses dates and prices, and tells your customer</li>
-          <li>You find out what it cost when the bill lands</li>
-        </ul></div>
-        <div class="good"><h4>Built right</h4><ul>
-          <li>It reads what's new and remembers the rest</li>
-          <li>Cheap AI for small jobs, the good one only when it's needed</li>
-          <li>It works when there's work, and sits quiet when there isn't</li>
-          <li>Dates and prices come from your job app and price book, not a guess</li>
-          <li>You set the spending limit on day one</li>
-        </ul></div>
-      </div>
+      <div class="cta-row c"><a class="btn" href="#apply">Build mine right</a></div>
     </div>
   </div>
 </section>
@@ -688,9 +806,9 @@
       <p id="apP">Apply, then pick a time for a 30-minute fit call straight away.</p>
       <p class="s" id="apS">Only 10 fit calls each month. High-ticket home service businesses doing $500k+ only.</p>
       <ol class="next">
-        <li><div><b id="ap1b">Pick a time for your fit call.</b><span id="ap1">Thirty minutes, booked as soon as you apply.</span></div></li>
-        <li><div><b id="ap2b">I read your application before we talk.</b><span id="ap2">If it's not a fit, I'll tell you by email so nobody's time is wasted.</span></div></li>
-        <li><div><b id="ap3b">One fixed price.</b><span id="ap3">$5,000 for a build, with the scope agreed in writing first. When it's done, take over and run it yourself, or I'll look after it from $1,500 a month.</span></div></li>
+        <li><div><b id="ap1b">Pick a time for your fit call.</b><span id="ap1">Thirty minutes, on video.</span></div></li>
+        <li><div><b id="ap2b">I read your application before we talk.</b><span id="ap2">Not a fit? I'll tell you by email.</span></div></li>
+        <li><div><b id="ap3b">One fixed price.</b><span id="ap3">$5,000, agreed in writing first.</span></div></li>
       </ol>
       <p class="modesw" id="modeSw"><a href="#apply" data-mode="bot" id="modeLink">Built your own bot? Book a free bot check instead.</a></p>
     </div>
@@ -723,12 +841,11 @@
 <section class="jobs" id="jobs">
   <div class="wrap">
     <p class="eyebrow">See it work</p>
-    <h2 class="big">What it does on a real job.</h2>
-    <p class="p fit" style="margin-top:12px;max-width:640px;color:var(--muted)">For roofers, concreters, builders and remodelers, and gutter, lighting, HVAC and solar companies, where one lost estimate costs thousands.</p>
+    <h2 class="big" id="flow-h">From one text to a finished job.</h2>
     <section class="stack" id="flow" aria-labelledby="flow-h">
-      <div class="stk-head"><h3 id="flow-h">From one text to a finished job.</h3><p>Each card shows what the app does, in the order a job runs. All of it runs today for a Sacramento gutter and Christmas lights company, on GoHighLevel, Jobber, CompanyCam and Quo. Already on ServiceTitan or Housecall Pro? Same idea, as long as it can connect. Customers and jobs shown are examples.</p></div>
+      <div class="stk-head"><p>All of it runs today for a Sacramento gutter and Christmas lights company. Names and jobs shown are examples.</p></div>
       <article class="stk c1" style="--i:0">
-        <div class="stk-t"><p class="stk-k"><span>1</span>Quote request</p><h4>Answered in 5 minutes when the team is busy.</h4><p>It checks who they are first, then asks one question at a time.</p></div>
+        <div class="stk-t"><p class="stk-k"><span>1</span>Quote request</p><h4>Answered in 5 minutes when the team is busy.</h4></div>
         <div class="stk-m"><div class="mk mk-thread">
   <div class="mk-h"><b>Mike R.</b><span>Text · example</span></div>
   <div class="bub b-in rv" style="--d:0">Hi, how much for a gutter clean? It's a two story.<i>7:12pm</i></div>
@@ -740,7 +857,7 @@
 </div></div>
       </article>
       <article class="stk c2" style="--i:1">
-        <div class="stk-t"><p class="stk-k"><span>2</span>Draft quote</p><h4>The quote builds itself from your price book.</h4><p>In your job app, as a draft. A person checks it and sends it.</p></div>
+        <div class="stk-t"><p class="stk-k"><span>2</span>Draft quote</p><h4>The quote builds itself from your price book.</h4></div>
         <div class="stk-m"><div class="mk mk-quote">
   <div class="mk-h"><b>Quote #1042</b><span class="tag tag-dr">Draft</span></div>
   <p class="mk-sub">Mike R. · Elk Grove · example</p>
@@ -753,7 +870,7 @@
 </div></div>
       </article>
       <article class="stk c3" style="--i:2">
-        <div class="stk-t"><p class="stk-k"><span>3</span>Scheduling</p><h4>Booked by route, around the weather.</h4><p>Installs first, nearest jobs next, roof washes only in good weather or held for a person to OK. The crew is never split.</p></div>
+        <div class="stk-t"><p class="stk-k"><span>3</span>Scheduling</p><h4>Booked by route, around the weather.</h4></div>
         <div class="stk-m"><div class="mk mk-day">
   <div class="mk-h"><b>Tue 12 Jan</b><span>One crew · example</span></div>
   <svg class="map" viewBox="0 0 400 170" role="img" aria-label="Example route map: the shop, then an install in Rancho Cordova, then two jobs in Folsom">
@@ -776,7 +893,7 @@
 </div></div>
       </article>
       <article class="stk c4" style="--i:3">
-        <div class="stk-t"><p class="stk-k"><span>4</span>Crew card</p><h4>The crew knows what to bring.</h4><p>Read from the quote, the notes, texts and calls. Not sure? It says check on site. At 5pm the crew lead gets every new card by text.</p></div>
+        <div class="stk-t"><p class="stk-k"><span>4</span>Crew card</p><h4>The crew knows what to bring.</h4></div>
         <div class="stk-m"><div class="mk mk-crew">
   <div class="mk-h"><b>Crew card</b><span>#1188 · example</span></div>
   <p class="mk-k">What to bring</p>
@@ -791,7 +908,7 @@
 </div></div>
       </article>
       <article class="stk c5" style="--i:4">
-        <div class="stk-t"><p class="stk-k"><span>5</span>Report card</p><h4>Photos and a few words become a report card.</h4><p>The crew snaps photos and talks. It checks the card against the job, and holds anything off for a person. Work that needs doing becomes a draft quote.</p></div>
+        <div class="stk-t"><p class="stk-k"><span>5</span>Report card</p><h4>Photos and a few words become a report card.</h4></div>
         <div class="stk-m"><div class="mk mk-report">
   <div class="mk-h"><b>Health Report Card</b><span>Mike R. · example</span></div>
   <div class="ph2 rv" style="--d:0"><img src="img/trades/gutters.jpg" alt="" loading="lazy"><img src="img/trades/roofing.jpg" alt="" loading="lazy"></div>
@@ -804,7 +921,7 @@
 </div></div>
       </article>
       <article class="stk c6" style="--i:5">
-        <div class="stk-t"><p class="stk-k"><span>6</span>Follow up</p><h4>Nobody goes cold.</h4><p>Open quotes get followed up, and the work a report card finds becomes the next draft.</p><div class="stk-proof"><p class="pk">From the first build, its first three weeks</p><div class="pn"><span><b>47</b>report cards</span><span><b>33</b>draft quotes from them</span><span><b>4</b>approved so far, $3,130</span></div><p class="pf">Counted from the app's own records. Each quote is for work the crew spotted on the visit.</p></div></div>
+        <div class="stk-t"><p class="stk-k"><span>6</span>Follow up</p><h4>Nobody goes cold.</h4><div class="stk-proof"><p class="pk">From the first build, its first three weeks</p><div class="pn"><span><b>47</b>report cards</span><span><b>33</b>draft quotes from them</span><span><b>4</b>approved so far, $3,130</span></div><p class="pf">Counted from the app's own records. Each quote is for work the crew spotted on the visit.</p></div></div>
         <div class="stk-m"><div class="mk mk-tl">
   <div class="mk-h"><b>Mike R.</b><span>After the visit · example</span></div>
   <div class="tl rv" style="--d:0"><i></i><div><b>Report card sent</b><span>Tue</span></div></div>
@@ -815,7 +932,7 @@
 </div></div>
       </article>
       <article class="stk c7" style="--i:6">
-        <div class="stk-t"><p class="stk-k"><span>7</span>Christmas lights</p><h4>Every takedown planned before New Year.</h4><p>HOA deadlines, dates customers asked for in texts and calls, and area by area so the crew never goes back. Recut every evening, and next season's quote goes out after.</p><div class="stk-proof"><p class="pk">Santa's Lights, this season</p><p class="pq">Three weeks of takedown stress, off the owner's plate.</p><p class="pf">Every home planned in one go, then kept right every evening as new installs and customer requests come in.</p></div></div>
+        <div class="stk-t"><p class="stk-k"><span>7</span>Christmas lights</p><h4>Every takedown planned before New Year.</h4><div class="stk-proof"><p class="pk">Santa's Lights, this season</p><p class="pq">Three weeks of takedown stress, off the owner's plate.</p><p class="pf">Every home planned in one go, then kept right every evening as new installs and customer requests come in.</p></div></div>
         <div class="stk-m"><div class="mk mk-td">
   <div class="mk-h"><b>Takedown plan</b><span>24 days · Jan 2 to 29</span></div>
   <div class="dr rv" style="--d:0"><i>Jan 2</i><div><b>Serrano</b><span>El Dorado Hills · HOA</span></div><em class="tag tag-am">HOA: down by Jan 15</em></div>
@@ -838,7 +955,7 @@
     <div class="l">
       <p class="eyebrow">Just one example</p>
       <h2 class="big">How much are quote requests costing you?</h2>
-      <p class="hint">Move the sliders. Be honest.</p>
+      <p class="hint">Move the sliders.</p>
       <div class="sl"><label for="leads"><span>New quote requests a month</span><b id="v-leads">200</b></label><input id="leads" type="range" min="10" max="1000" step="10" value="200"></div>
       <div class="sl"><label for="value"><span>Average job value</span><b id="v-value">$2,500</b></label><input id="value" type="range" min="200" max="20000" step="100" value="2500"></div>
       <div class="sl"><label for="close"><span>How many you win when you answer fast and chase them</span><b id="v-close">30%</b></label><input id="close" type="range" min="5" max="60" step="1" value="30"></div>
@@ -862,7 +979,7 @@
       <div class="tx">
         <p class="k">Not ready for a call?</p>
         <h2>Take the free 3-minute check.</h2>
-        <p>See where you're losing jobs. 11 questions, 3 minutes. You get a score out of 100 and your top three leaks.</p>
+        <p>Your score out of 100, and your top three leaks.</p>
       </div>
       <a class="btn dark" href="scorecard.html">Get my score</a>
     </div>
@@ -875,14 +992,14 @@
       <div class="tx">
         <p class="k">Built your own bot?</p>
         <h2>Get a free 30-minute bot check.</h2>
-        <p>Plenty of trade owners have built a bot with ChatGPT, Grok or something similar. Show me yours on a call and I'll go through it with you.</p>
+        <p>ChatGPT, Grok, whatever you used. Show me on a call.</p>
         <a class="btn" href="#apply" data-mode="bot">Book my free bot check</a>
-        <p class="fine">Free, no obligation, and you keep what you built. If it's worth fixing properly, I'll tell you what that would take.</p>
+        <p class="fine">No obligation. You keep what you built.</p>
       </div>
       <ul>
-        <li><i>1</i><b>Why the bill is what it is</b><span>Rereading every conversation, the biggest AI for every small job, running when nothing changed.</span></li>
-        <li><i>2</i><b>Where it could text a customer the wrong thing</b><span>A booked day that moved, someone who replied STOP, a complaint from yesterday.</span></li>
-        <li><i>3</i><b>What it can't see</b><span>Your job app, phones and CRM, and what's missing between them.</span></li>
+        <li><i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M15 9c-1-1.500-6-1.500-6 .8S15 11.500 15 14s-5 2.200-6 .5M12 6v12"/></svg></i><b>Why the bill is what it is</b></li>
+        <li><i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4z"/></svg></i><b>Where it could text a customer the wrong thing</b></li>
+        <li><i><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 01-12 0zM12 17v4"/></svg></i><b>What it can't see</b></li>
       </ul>
     </div>
   </div>
@@ -896,22 +1013,18 @@
 
 <section class="proof" id="proof">
   <div class="wrap">
-    <h2 class="big">Real home service businesses. Real leaks found.</h2>
-    <div class="grid3b" style="margin-top:40px">
-      <div class="case"><p class="k">Holiday lighting · Sacramento, CA</p><h3>Santa's Lights</h3><p><strong>Found:</strong> paid ads closing at 1% while past customers brought in 55% of the money.</p><p><strong>Built:</strong> one app that ties every lead to a sold job: a live scoreboard, follow-up texts that chase quotes and pass the customer to a real person when it matters, and a plan to cut the middleman fees.</p></div>
-      <div class="case"><p class="k">Gutters · Sacramento, CA</p><h3>Dunzo Gutters</h3><p><strong>Found:</strong> photos, calls and jobs scattered across four apps, with a fee every time they connected.</p><p><strong>Built:</strong> a fast new website, and one app that ties the calls, photos and jobs together.</p></div>
-      <div class="case"><p class="k">Home renovation &middot; Lindon, UT</p><h3>Pro-Worx Construction</h3><p><strong>Built:</strong> a new website with a 7-question project quiz that sends every answer straight into the sales pipeline, plus automatic follow-up.</p><p><strong>Result:</strong> 180 organic leads in 12 months, and none of them go unanswered.</p></div>
+    <h2 class="big">Real businesses. Real numbers.</h2>
+    <div class="ptiles vz">
+      <div class="pt"><svg class="donut" viewBox="0 0 120 120" role="img" aria-label="55%"><circle cx="60" cy="60" r="48"/><circle class="v" cx="60" cy="60" r="48" pathLength="100" stroke-dasharray="55 100"/><text x="60" y="71">55%</text></svg><h3>Santa's Lights</h3><p>of the money came from past customers nobody was calling</p></div>
+      <div class="pt"><div class="hop"><b>50</b><i>&rarr;</i><b>1</b><i>&rarr;</i><b class="g">2</b></div><div class="hopl"><span>texts</span><span>reply</span><span>cleans sold</span></div><h3>Dunzo Gutters</h3><p>Quoted, approved and deposit paid. Nobody touched it.</p></div>
+      <div class="pt"><div class="bn">180</div><h3>Pro-Worx Construction</h3><p>organic leads in 12 months, none left unanswered</p></div>
+      <div class="pt"><div class="bn g">$433</div><h3>A bill, switched off</h3><p>a month, gone. The apps now connect inside the business's own app.</p></div>
     </div>
-    <p class="jlead">Two more results from these builds.</p>
-    <div class="jgrid two">
-      <div class="jcard"><p class="jk">Dunzo Gutters · A quote request, answered</p><h3>A text sold two gutter cleans.</h3><p>A promo text went to 50 past customers. One replied. The quote was built and sent, and the customer approved it and paid the deposit. Nobody touched it.</p></div>
-      <div class="jcard"><p class="jk">A bill, switched off</p><h3>$433 a month, gone.</h3><p>The owner was about to pay $733 a month to connect the apps. The same job now runs inside the business's own app, and it's live.</p></div>
-    </div>
-        <figure class="tmn">
-      <blockquote>&ldquo;What gives me a lot of value, so it's no more work, is the messages that get sent when a form gets filled out and when the job gets approved. Automations and having one place to store all leads. That's the biggest difference that has helped the business.&rdquo;</blockquote>
+    <figure class="tmn">
+      <blockquote>&ldquo;Automations and having one place to store all leads. That's the biggest difference that has helped the business.&rdquo;</blockquote>
       <figcaption><b>Clark Partridge</b><span>Owner and CEO, Dunzo Gutters and Santa's Lights, Sacramento, CA</span></figcaption>
     </figure>
-    <figure class="shot"><a href="img/quote-simulator.jpg" target="_blank" rel="noopener"><img src="img/quote-simulator.jpg" alt="Quote simulator showing a live estimated price range that updates as the visitor chooses options, with a step 4 of 5 progress bar" loading="lazy" width="1500" height="697"></a><figcaption>The customer side: a Sacramento gutter company shows a live price range as visitors choose options.</figcaption></figure>
+    <figure class="shot"><a href="img/quote-simulator.jpg" target="_blank" rel="noopener"><img src="img/quote-simulator.jpg" alt="Quote simulator showing a live estimated price range that updates as the visitor chooses options, with a step 4 of 5 progress bar" loading="lazy" width="1500" height="697"></a><figcaption>A live price range for customers, on a Sacramento gutter company's site.</figcaption></figure>
     <div class="cta-row c"><a class="btn" href="#apply">I want one of these</a></div>
   </div>
 </section>
@@ -925,17 +1038,8 @@
         <figure class="me"><img src="img/roh.jpg" alt="Roheeni Bhana, the business analyst behind Plan First Studio" loading="lazy" width="720" height="720"><figcaption><b>Roheeni Bhana</b><span>Technical business analyst, nine years</span></figcaption></figure>
       </div>
       <div class="r">
-        <p class="first">I'm a technical business analyst, with nine years in the job. My job is to work out how your business really runs: video calls with the people doing the work, watching how they spend their day, listening to your calls and going through your numbers. I find what's really broken, not what looks broken from the owner's chair.</p>
-        <p>Then I plan the fix and build it into one app on your own accounts, using modern tools to do in weeks what used to take a dev team months. Everything in one place, so you can trace any quote request from the first message to the signed job. Agencies sell you tactics. I work out what's worth building, then build it.</p>
         <p class="quote">I'll tell you when your idea won't work.<br><span>Then I'll show you what will.</span></p>
-        <div class="grid3b who-case"><div class="case"><p class="k">Home services owner</p><h3>"We need a marketing director."</h3><p><strong>I said:</strong> no. A business your size isn't ready to carry one. You don't need a marketing director. You need a better system.</p></div></div>
-        <ol class="flow">
-          <li><i>1</i><b>Talk to your crew</b><span>Crew, office and sales: whoever touches a job.</span></li>
-          <li><i>2</i><b>Map the job flow</b><span>See how a job really moves, from first call to final invoice.</span></li>
-          <li><i>3</i><b>What it must do</b><span>Write down what must be true.</span></li>
-          <li><i>4</i><b>Plan the fix</b><span>In writing, before I build.</span></li>
-          <li><i>5</i><b>Build it</b><span>Once you've signed off the plan.</span></li>
-        </ol>
+        <ol class="path"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4z"/></svg><b>Talk to your crew</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6l5-2 6 2 5-2v14l-5 2-6-2-5 2zM9 4v14M15 6v14"/></svg><b>Map the job flow</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7"/></svg><b>What it must do</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19z"/></svg><b>Plan the fix</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6a4 4 0 015-1l-3 3 1 2 2 0 2-3a5 5 0 01-7 6l-7 7-3-3 7-7a4 4 0 013-4z"/></svg><b>Build it</b></li></ol>
       </div>
     </div>
     <div class="cta-row c"><a class="btn" href="#apply">Get it built</a></div>
@@ -944,41 +1048,38 @@
 <section class="steps3" id="packages">
   <div class="wrap">
     <h2 class="big">Three steps. No surprises.</h2>
-    <div class="grid3">
-      <div class="card"><div class="no">01</div><h3>Fit call</h3><p>Thirty minutes on video. You tell me how the business runs and where it hurts. We agree the one problem worth fixing first, and I tell you straight if I'm not the right person.</p><div class="price">Free · 30 minutes</div></div>
-      <div class="card hot"><div class="no">02</div><h3>Build</h3><p>I talk to your crew and office, audit your tools and numbers, then build the fix and put it live on your own accounts. Custom to how your business works.</p><p>The scope is agreed in writing before I start. A bigger job is split into builds, each at the same fixed price.</p><div class="price">$5,000 fixed</div></div>
-      <div class="card"><div class="no">03</div><h3>Take over, or I'll maintain it</h3><p>Want to run it yourself? I'll show you and your team how. Rather leave it to me? I keep your app, follow-ups and scoreboard running, fix what breaks and keep improving it, and coach your team every month.</p><p>If I look after it, what I do each month is set out in writing.</p><div class="price">From $1,500 a month, if you want me to</div></div>
+    <div class="grid3 st">
+      <div class="card"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-3 2a12 12 0 005 5l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 6a2 2 0 012-2z"/></svg><h3>Fit call</h3><p>We pick the one problem worth fixing first.</p><div class="price">Free · 30 minutes</div></div>
+      <div class="card hot"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6a4 4 0 015-1l-3 3 1 2 2 0 2-3a5 5 0 01-7 6l-7 7-3-3 7-7a4 4 0 013-4z"/></svg><h3>Build</h3><p>You sign off the plan. I build it and put it live. Bigger job? It's split into builds at the same price.</p><div class="price">$5,000 fixed</div></div>
+      <div class="card"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.500"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M16 5a3.500 3.500 0 010 6.500M18 14c2 1 3 3 3 6"/></svg><h3>Take over, or I'll maintain it</h3><p>I'll show you how to run it, or keep it running for you.</p><div class="price">From $1,500 a month, if you want me to</div></div>
     </div>
     <div class="plan-keep">
     <p class="eyebrow">What you get</p>
     <h3 class="big2">A written plan first.</h3>
-    <p class="p">Here's the shape of a real one, from Santa's Lights. Every build starts with one, and it's part of the $5,000. You sign it off before I build. Don't like it? Pay nothing. Want to keep it without the build? It's $2,500.</p>
+    <p class="p">A real one, from Santa's Lights.</p>
     <div class="boards">
       <div class="board" aria-label="Leak map from a real plan">
         <div class="bh"><h4>What's leaking</h4><span>From a real plan</span></div>
-        <div class="lk"><div class="r">1</div><div><b>Paid ads: 205 leads → 3 jobs</b><em>Money spent on leads that never turned into work</em></div></div>
-        <div class="lk"><div class="r">2</div><div><b>146 open quotes going cold</b><em>No follow-up after the quote went out</em></div></div>
-        <div class="lk"><div class="r">3</div><div><b>About $750 in 5 days in software fees</b><em>The texting tool's built-in robots, billed every time they run</em></div></div>
-        <div class="lk"><div class="r">4</div><div><b>Paying a middleman to connect two apps</b><em>Every time a job moved between your customer app and your job app, you paid a fee</em></div></div>
-        <div class="lk"><div class="r">5</div><div><b>A slow website that's hard to change</b><em>Hard to update, hard to measure</em></div></div>
+        <div class="lk"><div class="r">1</div><div><b>Paid ads: 205 leads → 3 jobs</b></div></div>
+        <div class="lk"><div class="r">2</div><div><b>146 open quotes going cold</b></div></div>
+        <div class="lk"><div class="r">3</div><div><b>About $750 in 5 days in software fees</b></div></div>
+        <div class="lk"><div class="r">4</div><div><b>Paying a middleman to connect two apps</b></div></div>
+        <div class="lk"><div class="r">5</div><div><b>A slow website that's hard to change</b></div></div>
       </div>
       <div class="board" aria-label="Build plan from a real plan">
         <div class="bh"><h4>The build plan</h4><span>In order, one step at a time</span></div>
-        <div class="ph"><div class="t">1 · Move the website off the old platform</div><ul><li>Same web addresses, nothing lost</li></ul></div>
-        <div class="ph"><div class="t">2 · Stop paying the middleman</div><ul><li>Our own connection between the customer app and the job app</li></ul></div>
-        <div class="ph"><div class="t">3 · Live scoreboard</div><ul><li>Which ads actually make money</li></ul></div>
-        <div class="ph"><div class="t">4 · Automatic replies back on</div><ul><li>Instant replies for cents, not $750</li></ul></div>
-        <div class="ph"><div class="t">5 · Marketing helpers</div><ul><li>Social, Google, neighbors, partners</li></ul></div>
+        <div class="ph"><div class="t">1 · Move the website off the old platform</div></div>
+        <div class="ph"><div class="t">2 · Stop paying the middleman</div></div>
+        <div class="ph"><div class="t">3 · Live scoreboard: which ads make money</div></div>
+        <div class="ph"><div class="t">4 · Automatic replies, for cents</div></div>
+        <div class="ph"><div class="t">5 · Marketing helpers</div></div>
       </div>
     </div>
     </div>
-    <div class="base">
-      <h3>Built just for you.</h3>
-      <ul>
-        <li><b>Works with what you use.</b> Different software? I set it up around the tools you already have, or the ones that suit you better.</li>
-        <li><b>Your accounts, your data.</b> It runs on your own accounts, you can see every part of it, and nothing is locked to me. The system underneath and my methods stay mine, licensed to you for your business, so I can keep improving them.</li>
-        <li><b>No markup, no runaway bill.</b> I don't resell software or usage. You pay the providers directly, at cost, with your own spending limit. It only runs the AI when something changed, and uses a small model for small jobs.</li>
-      </ul>
+    <div class="base3">
+      <div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6a4 4 0 015-1l-3 3 1 2 2 0 2-3a5 5 0 01-7 6l-7 7-3-3 7-7a4 4 0 013-4z"/></svg><b>Works with what you use</b></div>
+      <div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V8a4 4 0 018 0v3"/></svg><b>Your accounts, your data</b><span>The system underneath is licensed to you.</span></div>
+      <div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M15 9c-1-1.500-6-1.500-6 .8S15 11.500 15 14s-5 2.200-6 .5M12 6v12"/></svg><b>No markup on AI or software</b></div>
     </div>
     <div class="cta-row c"><a class="btn" href="#apply">Get it built</a></div>
   </div>
@@ -988,7 +1089,7 @@
   <div class="wrap">
     <h2 class="big">Straight answers</h2>
     <div class="faqg">
-      <details open><summary>Couldn't we just hire a developer?</summary><p>Sure. A developer builds what you tell them. I find what's worth building.</p></details>
+      <details><summary>Couldn't we just hire a developer?</summary><p>Sure. A developer builds what you tell them. I find what's worth building.</p></details>
       <details><summary>We already tried software that was meant to fix this.</summary><p>Most of it fails because nobody worked out the real problem first. That's the step I do. And sometimes the fix isn't software at all.</p></details>
       <details id="diy"><summary>Can't I just build a bot with ChatGPT or Grok?</summary><p>You can, and plenty of trade owners are. I keep seeing them in Facebook groups asking why the AI bill is so high. A bot without a plan answers fast and gets it wrong. I start with where your quotes go cold. Then I build something that checks your job app, phones and texts before it messages a customer, and only spends when something has changed. It runs on your own accounts, so you see every bill. Already built one? <a href="#botcheck">Get a free 30-minute bot check</a>.</p></details>
       <details><summary>What if it texts a customer something wrong?</summary><p>Each part can run in preview (it shows you and sends nothing), approve (your team signs off each text) or live. It checks your job app, texts and calls again right before it sends, honours STOP, and if it can't read something it holds the text for a person instead of guessing.</p></details>
@@ -1003,8 +1104,7 @@
 <section class="lastcall">
   <div class="wrap">
     <h2 class="big">AI is moving fast.<br>Don't get left behind.</h2>
-    <p>I'll help your business adapt to all this AI madness, one job at a time. You run the business. I'll keep up with the AI.</p>
-    <p>One free 30-minute call. Then you see the plan before you pay for anything.</p>
+    <p>You run the business. I'll keep up with the AI madness.</p>
     <div class="cta-row c"><a class="btn dark" href="#apply">Get it built</a></div>
   </div>
 </section>
@@ -1096,7 +1196,7 @@
     var form = document.getElementById('applyForm');
     var T = {
       apply: { apH:'Get it built.', apP:'Apply, then pick a time for a 30-minute fit call straight away.', apS:'Only 10 fit calls each month. High-ticket home service businesses doing $500k+ only.',
-        ap1b:'Pick a time for your fit call.', ap1:'Thirty minutes, booked as soon as you apply.', ap2b:'I read your application before we talk.', ap2:"If it's not a fit, I'll tell you by email so nobody's time is wasted.", ap3b:'One fixed price.', ap3:"$5,000 for a build, with the scope agreed in writing first. When it's done, take over and run it yourself, or I'll look after it from $1,500 a month.",
+        ap1b:'Pick a time for your fit call.', ap1:'Thirty minutes, on video.', ap2b:'I read your application before we talk.', ap2:"Not a fit? I'll tell you by email.", ap3b:'One fixed price.', ap3:"$5,000, agreed in writing first.",
         painL:"What's your biggest headache right now?", phoneWhat:'fit call', sentLink:'Pick a time for your fit call', href:'thanks.html#book', btn:'Apply and pick a time', link:'Built your own bot? Book a free bot check instead.', ph:'' },
       bot: { apH:'Book your free bot check.', apP:'Tell me a little about your business and your bot, then pick a time for a 30-minute call straight away.', apS:'Free, no obligation. For home service businesses doing $500k+.',
         ap1b:'Pick a time for your bot check.', ap1:'Thirty minutes, booked as soon as you send this.', ap2b:'I read what you sent before we talk.', ap2:"Screenshots or a rough list of what it does help. You can bring them to the call.", ap3b:'You decide what happens next.', ap3:"Keep running it as it is, fix it yourself, or have me build it properly. If you want that, a build is $5,000 fixed, with the scope agreed in writing before I start.",
@@ -1214,5 +1314,14 @@
 })();
 </script>
 <script>(function(){function o(){if(location.hash==='#diy'){var d=document.getElementById('diy');if(d)d.open=true;}}o();addEventListener('hashchange',o);})();</script>
+<script>
+(function(){
+  var v=document.querySelectorAll('.vz'); if(!('IntersectionObserver' in window)) return;
+  if(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('js-vz');
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); },{threshold:.15});
+  v.forEach(function(c){ io.observe(c); });
+})();
+</script>
 </body>
 </html>
