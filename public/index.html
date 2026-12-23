@@ -1323,5 +1323,15 @@
   v.forEach(function(c){ io.observe(c); });
 })();
 </script>
+<script>
+// Ad links land on #bill or #botcheck: line it up again once fonts have settled, unless the visitor has already moved.
+(function(){
+  var h=location.hash; if(h!=='#bill'&&h!=='#botcheck') return;
+  var moved=false; ['wheel','touchstart','keydown','mousedown'].forEach(function(e){ addEventListener(e,function(){ moved=true; },{once:true,passive:true}); });
+  function go(){ if(!moved) document.querySelector(h).scrollIntoView({behavior:'instant',block:'start'}); }
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(go);
+  addEventListener('load',function(){ setTimeout(go,150); });
+})();
+</script>
 </body>
 </html>
