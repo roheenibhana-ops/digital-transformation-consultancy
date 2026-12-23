@@ -1,4 +1,4 @@
-# Discovery funnel: deploy guide
+# Plan First Studio funnel: deploy guide
 
 Static site on Cloudflare (Workers with static assets), deployed from this repo. No build step.
 

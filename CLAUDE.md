@@ -1,10 +1,10 @@
-# Project: discovery funnel
+# Project: Plan First Studio funnel
 
-Static two-page funnel for a business analyst who builds. It sells a paid discovery to established service businesses (home services first, then clinics and professional firms). Hosted on Cloudflare (Workers with static assets) from this GitHub repo. No build step, no framework.
+Static two-page funnel for a business analyst who builds. It sells a fixed price build and a monthly retainer to established home service businesses. Hosted on Cloudflare (Workers with static assets) from this GitHub repo. No build step, no framework.
 
 ## Files
 
-- `public/index.html`: landing page: leak calculator, "Apply for discovery" form (self-contained: inline CSS and JS)
+- `public/index.html`: landing page: leak calculator, "Get it built" application form (self-contained: inline CSS and JS)
 - `public/scorecard.html`: the 11-question Leak Scorecard; collects name and email, then shows a score out of 100 and the top three leaks
 - `public/privacy.html` and `public/terms.html`: plain-English privacy policy and terms, linked from the footers. Contact email info@planfirststudio.com; governing law is worded generically
 - `public/robots.txt`, `public/sitemap.xml`, `public/img/og.png`: crawl hints and the social share image (LinkedIn link previews). Canonical and Open Graph tags point at planfirststudio.com
@@ -19,29 +19,29 @@ Static two-page funnel for a business analyst who builds. It sells a paid discov
 
 ## The offer (keep copy consistent with this)
 
-Positioning: "I find where quote requests go cold and jobs slip away, then build the app that fixes it." Everything lives in one app on the client's own accounts, so any quote request can be traced from first message to signed job. (Older wording: "I find where your business leaks time and money, then build the system that fixes it.") The owner is a business analyst who builds: not a marketing agency, not a prompt engineer. Every build is custom.
+Positioning (owner, 2026-12-24: "it's not about quotes, it's about building a fully functional AI system to automate all your tasks, from a BA not just an idiot"): "I work out how your business really runs, then build one AI system that does the busywork." Everything lives in one app on the client's own accounts. Lost quotes are one example (the calculator, the scorecard and the live counter stay as that example), not the whole pitch. (Older wording: "I find where quote requests go cold and jobs slip away, then build the app that fixes it.") The owner is a business analyst who builds: not a marketing agency, not a prompt engineer. Every build is custom.
 
 Who it's for: high-ticket home service companies (roofers, concreters, builders and remodelers, plus gutters, exterior and lighting, HVAC and solar), roughly $500k+ a year, 5 to 50 staff, owner close to the work. Jobs are quoted and the quote follow-up is where money leaks. This is the only market for now (decision Nov 2026): do not broaden copy to clinics, firms or "any service business" without being asked.
 
-Hook (Nov 2026): "Are you losing money on quote requests?" Lead with losing jobs after a quote is requested (slow replies, no follow-up). Underneath, the owner can automate and fix any other issue, but the hook stays this one. Ads are hand-drawn style statics that link to /scorecard.
+Hook (2026-12-24, replaces "Are you losing money on quote requests?"): the hero reads "Your busywork, automated. $5,000 fixed." and the `#offer` section right below it (pick the job you hate most, then the $5,000 panel with everything included) is the whole pitch. The owner left the headline to Claude ("whatever angle is going to sell"). Ads are hand-drawn style statics that link to /scorecard, which is still the quote leak scorecard.
 
-Funnel: landing page (calculator, scorecard, application) -> fit call (30 min) -> paid discovery -> build -> run + coach.
+Funnel (owner's decision, 2026-12-24: one simple offer, "5k fixed, get it built, with a monthly retainer", each client custom): landing page (calculator, scorecard, application) -> free fit call (30 min) -> fixed price build -> monthly retainer. There is no separate paid discovery any more: do not bring back "discovery", "$2,500" or "credited to your build" in copy.
 
-1. Discovery: $2,500, credited to the build, two weeks, about four hours of the client's team time. Owner kickoff, stakeholder interviews, tool and data audit, leak map, phased system plan with costs, handover call. The client keeps the plan either way.
-2. Build: from $5,000 per phase, 2 to 6 weeks per phase, quoted from discovery. Each phase goes live on its own.
-3. Run + coach: from $1,500 a month. Agents and scoreboard kept running and improved, plus monthly team coaching.
+1. Fit call: free, 30 minutes. Agree the one problem worth fixing first.
+2. Build: $5,000 fixed per build. Starts with the owner kickoff, crew and office interviews and a tool and data audit (about four hours of the client's team time), then a written plan, then the build goes live on the client's accounts. The scope is agreed in writing before work starts; a bigger job is split into builds, each at the same fixed price. The client keeps the written plan.
+3. Monthly retainer: from $1,500 a month (the owner left the figure to Claude; each client is quoted for their own scope). The app, follow ups and scoreboard kept running, fixed and improved, plus monthly team coaching. Agreed with the build, so a build never ends with no retainer discussed.
 
 Everything runs on the client's own accounts. Their data, their accounts and their setup are theirs, and nothing is locked to the owner. The underlying system and methods stay Plan First Studio's, licensed to the client for their business, so the base can be reused for other clients (owner's decision, Dec 2026). The client agreement must say the same. Admin access stays with the owner until the final invoice is paid.
 
 Platform-agnostic: works with the client's own CRM and field software as long as there is a usable API.
 
-Free bot check (Dec 2026, owner's decision): for owners who built their own bot (ChatGPT, Grok and the like). A free 30-minute call, no written report; it covers why the bill is what it is, where the bot could text a customer the wrong thing, and what it can't see. The next step is paid discovery as usual. On the site: the `#botcheck` band below the scorecard box (the hero is unchanged), a link in the DIY FAQ answer, and a bot mode on the application form (`data-mode="bot"`, switched by any `#apply` link with `data-mode="bot"`). Bot mode prefixes `biggest_leak` with "Free bot check: ", sends people to `thanks.html?from=botcheck#book`, the owner's alert email subject starts "Free bot check: " and the MailerLite source is `botcheck` (any future applied group automation should branch on source). Same Calendly link as the fit call.
+Free bot check (Dec 2026, owner's decision): for owners who built their own bot (ChatGPT, Grok and the like). A free 30-minute call, no written report; it covers why the bill is what it is, where the bot could text a customer the wrong thing, and what it can't see. The next step is the fixed price build. On the site: the `#botcheck` band below the scorecard box (the hero does not mention it), a link in the DIY FAQ answer, and a bot mode on the application form (`data-mode="bot"`, switched by any `#apply` link with `data-mode="bot"`). Bot mode prefixes `biggest_leak` with "Free bot check: ", sends people to `thanks.html?from=botcheck#book`, the owner's alert email subject starts "Free bot check: " and the MailerLite source is `botcheck` (any future applied group automation should branch on source). Same Calendly link as the fit call.
 
 ## Hard rules
 
 - Never promise leads, rankings, traffic or specific revenue. The line is: "I don't sell leads. I stop you losing the ones you have."
 - Do not use the words "snapshot", "template" or "plug-and-play" to describe the service.
-- Owner's instruction (Nov 2026): the homepage and scorecard follow the owner's mockup exactly, including the named client findings (Santa's Lights, Dunzo Gutters), the live counter built on the real $500k-a-year leak figure, and the scorecard's rough yearly cost. Do not change these without being asked.
+- Owner's instruction (Nov 2026; the hero headline and the offer were changed on the owner's say on 2026-12-24): the homepage and scorecard follow the owner's mockup exactly, including the named client findings (Santa's Lights, Dunzo Gutters), the live counter built on the real $500k-a-year leak figure, and the scorecard's rough yearly cost. Do not change these without being asked.
 - Do not mention any real client by name (including Clark, Santa's Lights, Dunzo Gutters) and do not publish real screenshots or numbers without the owner confirming the client's permission.
 - Never invent statistics. Unknown numbers stay as `[X]` inside `<span class="todo">`.
 - SEO and blogging are intentionally NOT part of the offer. Do not add them.
@@ -81,7 +81,7 @@ Three bot check carousel drafts ("Built your own bot?", "It texted the wrong thi
 3. DONE: the owner confirmed all clients (Clark, Bryant at Pro-Worx and the realtors and clinics in the logo strip) are fine with being named, and with the screenshots and testimonial. Do not raise client permission again.
 4. Add base pixel/tag code to the `<head>` of all three pages when ads start.
 6. DONE (2026-12-21): test submissions sent from the live site (application form and scorecard), both returned 200 and reached the booking and score pages; the owner deleted the test rows from D1 `leads`.
-7. Write down what a build phase and the monthly run + coach include, so scope stays fixed.
+7. Write down what one $5,000 build and the monthly retainer include, so scope stays fixed. Also still to decide with the owner: when the $5,000 is paid (the site does not say), and whether the retainer is required with every build (the site says both are agreed before the build starts).
 
 ## Possible next work
 

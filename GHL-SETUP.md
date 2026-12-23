@@ -1,6 +1,6 @@
 # GHL build sheet: Lead Leak Audit funnel
 
-> **Superseded:** this sheet was written for the earlier free "Lead Leak Audit" funnel. The offer is now paid discovery (see CLAUDE.md). Kept for reference only.
+> **Superseded:** this sheet was written for the earlier free "Lead Leak Audit" funnel. The offer is now a free fit call, a $5,000 fixed build and a monthly retainer (see CLAUDE.md). Kept for reference only.
 >
 > **Status:** deferred. GoHighLevel is not being used until there are paying customers. This sheet is kept for when it is adopted.
 

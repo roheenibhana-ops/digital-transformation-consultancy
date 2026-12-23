@@ -84,7 +84,7 @@
       var steps = [
         ["I read what you sent before we talk", "So the 30 minutes go on your bot, not on background."],
         ["We go through your bot together", "Thirty minutes, free. Why the bill is what it is, where it could text a customer the wrong thing, and what it can't see. No pitch deck, no obligation."],
-        ["You decide what's next", "Keep running it as it is, fix it yourself, or have me build it properly. If you want that, the next step is discovery: $2,500, credited in full to your build."]
+        ["You decide what's next", "Keep running it as it is, fix it yourself, or have me build it properly. If you want that, a build is $5,000 fixed, with the scope agreed in writing before I start."]
       ];
       var ol = document.querySelector('.steps');
       if (ol) { ol.innerHTML = ''; steps.forEach(function(s){ var li = document.createElement('li'), d = document.createElement('div'), h3 = document.createElement('h3'), p = document.createElement('p'); h3.textContent = s[0]; p.textContent = s[1]; d.appendChild(h3); d.appendChild(p); li.appendChild(d); ol.appendChild(li); }); }
@@ -144,9 +144,9 @@
     <h2>Here's how it goes.</h2>
     <ol class="steps">
       <li><div><h3>I read your application before we talk</h3><p>If it's not a fit, I'll tell you by email so nobody's time is wasted.</p></div></li>
-      <li><div><h3>We have the fit call</h3><p>Thirty minutes. I ask how your business runs and where it hurts, and we confirm there's a real problem worth solving. No pitch deck, no obligation.</p></div></li>
-      <li><div><h3>Discovery, if it's a fit</h3><p>Two weeks, about four hours of your team's time: interviews, a tool and data audit, a leak map and a phased system plan with costs. The $2,500 fee is credited to the build if you go ahead, and the plan is yours either way.</p></div></li>
-      <li><div><h3>You decide what's next</h3><p>I quote the build from the plan. You choose whether and when to go ahead.</p></div></li>
+      <li><div><h3>We have the fit call</h3><p>Thirty minutes, free. I ask how your business runs and where it hurts, and we agree the one problem worth fixing first. No pitch deck, no obligation.</p></div></li>
+      <li><div><h3>One fixed price, if it's a fit</h3><p>$5,000 fixed for a build. I write down the scope and you decide whether and when to go ahead. Then I need about four hours of your team's time at the start: interviews and a tool and data audit.</p></div></li>
+      <li><div><h3>Monthly retainer</h3><p>From $1,500 a month to keep it running, fixed and improving. We agree it with the build.</p></div></li>
     </ol>
     <div class="ready">
       <h3>Helpful to have ready</h3>

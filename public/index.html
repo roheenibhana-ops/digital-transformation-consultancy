@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Are You Losing Money on Quote Requests? | Plan First Studio</title>
+<title>Get Your Busywork Automated. $5,000 Fixed. | Plan First Studio</title>
 <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
-<meta name="description" content="I'm a business analyst who builds for roofers, builders and other high-ticket home service companies. I find where quote requests go cold and jobs slip away, then build the fix.">
+<meta name="description" content="I'm a business analyst who builds for roofers, builders and other high-ticket home service companies. I work out how your business really runs, then build one AI system that does the busywork. $5,000 fixed.">
 <link rel="canonical" href="https://planfirststudio.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plan First Studio">
-<meta property="og:title" content="Are you losing money on quote requests? | Plan First Studio">
-<meta property="og:description" content="I'm a business analyst who builds for roofers, builders and other high-ticket home service companies. I find where quote requests go cold and jobs slip away, then build the fix.">
+<meta property="og:title" content="Get your busywork automated. $5,000 fixed. | Plan First Studio">
+<meta property="og:description" content="I'm a business analyst who builds for roofers, builders and other high-ticket home service companies. I work out how your business really runs, then build one AI system that does the busywork. $5,000 fixed.">
 <meta property="og:url" content="https://planfirststudio.com/">
 <meta property="og:image" content="https://planfirststudio.com/img/og.png">
 <meta property="og:image:width" content="1200">
@@ -51,6 +51,7 @@
   .brand{display:inline-flex;align-items:center;gap:10px}.brand .logo{width:36px;height:36px;flex:none}
   .pill{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;background:var(--text);color:var(--bg);border-radius:999px;text-decoration:none;font-weight:600;font-size:16px}
   .pill:hover{background:#fff;color:var(--bg)}
+.pill .short{display:none}
 
   .cta-row{margin-top:40px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
   .cta-row.c{justify-content:center}
@@ -328,6 +329,26 @@
   .lgt span{font-size:13px;font-weight:600;color:#5b6472}
   @media(max-width:560px){.logos{padding-top:36px}.lg{height:72px;padding:0 20px}.lg img{height:44px}.lgt b{font-size:24px}}
   .shot{margin:40px auto 0;max-width:880px}
+  .offer{padding:96px 0 40px}
+  .offer h2{max-width:900px;margin-bottom:36px}
+  .picks{list-style:none;margin:0 0 28px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .picks li{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+  .picks b{display:block;font-size:19px;margin-bottom:4px}
+  .picks span{color:var(--muted);font-size:16px}
+  .deal{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:2px solid var(--amber);border-radius:24px;overflow:hidden;background:var(--panel)}
+  .deal .pr{background:var(--amber);color:var(--ink);padding:44px 40px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+  .deal .pr p{color:var(--ink);margin:0}
+  .deal .k{font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:14px}
+  .deal .amt{font-family:"Bebas Neue",sans-serif;font-size:clamp(96px,11vw,150px);line-height:.95;margin:6px 0}
+  .deal .fx{font-weight:700;font-size:19px}
+  .deal .btn{margin:24px 0 16px}
+  .deal .pr .fine{font-size:16px}
+  .deal .inc{list-style:none;margin:0;padding:36px 40px;display:grid;gap:16px;align-content:center}
+  .deal .inc li{position:relative;padding-left:34px;color:var(--muted);font-size:17px}
+  .deal .inc b{color:var(--text)}
+  .deal .inc li::before{content:"";position:absolute;left:4px;top:4px;width:8px;height:15px;border:solid var(--amber);border-width:0 3px 3px 0;transform:rotate(45deg)}
+  @media (max-width:900px){.offer{padding:64px 0 24px}.picks{grid-template-columns:1fr 1fr}.deal{grid-template-columns:1fr}.deal .pr,.deal .inc{padding:30px 24px}}
+  @media (max-width:560px){.picks{grid-template-columns:1fr;gap:10px}.picks li{padding:16px 18px}}
   .steps3{padding:96px 0}
   .steps3 h2{margin-bottom:40px}
   .steps3 .base ul{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -401,7 +422,7 @@
   @media(max-width:900px){.foot-grid{grid-template-columns:1fr 1fr}.foot-brand{grid-column:1/-1}}
   @media(max-width:560px){.foot-grid{grid-template-columns:1fr}footer.foot{padding-bottom:100px}}
 
-  @media (max-width:520px){.pill .long{display:none}.brand{font-size:26px}.brand .logo{width:32px;height:32px}}
+  @media (max-width:520px){.pill .long{display:none}.pill .short{display:inline}.brand{font-size:26px}.brand .logo{width:32px;height:32px}}
   @media (max-width:900px){
     .grid3,.grid3b{grid-template-columns:1fr}
   }
@@ -427,12 +448,12 @@
 </head>
 <body>
 
-<div class="spots">Only 10 discovery spots open each month. <a href="#apply">Apply now</a></div>
+<div class="spots">Only 10 fit calls open each month. <a href="#apply">Apply now</a></div>
 
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#FFB020"/><path d="M16 38V10.5h9.5a8.5 8.5 0 0 1 0 17H16" fill="none" stroke="#121006" stroke-width="5.5"/><circle cx="25" cy="19" r="2.6" fill="#3B82F6"/></svg><span>Plan First Studio</span></a>
-    <a class="pill" href="#apply"><span>Apply<span class="long"> for discovery</span></span></a>
+    <a class="pill" href="#apply"><span class="short">Apply</span><span class="long">Get it built</span></a>
   </div>
 </header>
 
@@ -442,14 +463,14 @@
   <div class="wrap">
     <div class="l">
       <p class="eyebrow blue">For high-ticket home service owners doing $500k+</p>
-      <h1>Are you <span>losing money</span> on quote requests?</h1>
-      <p class="lede">I'm a business analyst. I find where quote requests go cold and jobs slip away. Then I build the fix for you, around how your business works, on your own accounts.</p>
-      <p class="sub">Quote requests nobody answers. Estimates nobody follows up on. Your office copying the same job between apps. When every job is worth thousands, one dead quote hurts.</p>
+      <h1>Your busywork, <span>automated.</span><br>$5,000 fixed.</h1>
+      <p class="lede">I'm a business analyst, not a bot seller. I work out how your business really runs, then build one AI system that does the jobs nobody wants.</p>
+      <p class="sub">Answering leads. Chasing quotes. Booking jobs. Texting customers. Retyping the same job into three apps.</p>
       <div class="ctas">
-        <a class="btn" href="#calc">Work out what I'm losing</a>
-        <a class="btn ghost" href="#apply">Apply for discovery</a>
+        <a class="btn" href="#apply">Get it built</a>
+        <a class="btn ghost" href="#offer">See what I get</a>
       </div>
-      <p class="sub nextstep">Next step: a 30-minute fit call. No pitch, no obligation. Discovery ($2,500, credited to your build) only if it's a fit.</p>
+      <p class="sub nextstep">Starts with a free 30-minute fit call. No pitch, no obligation.</p>
       <div class="live"><span class="dot" aria-hidden="true"></span><div><div class="lk">A $500k-a-year leak, since you opened this page</div><div class="lv" id="leakNow">$0.00</div></div></div>
     </div>
     <div class="report" aria-label="Real findings">
@@ -465,55 +486,33 @@
 
 <div class="marq" aria-hidden="true"><div class="t"><span>Quote requests nobody answered • Estimates gone cold • Leads nobody called back • Jobs retyped between apps • Ads you can't tie to a job • Middleman fees •</span><span>Quote requests nobody answered • Estimates gone cold • Leads nobody called back • Jobs retyped between apps • Ads you can't tie to a job • Middleman fees •</span></div></div>
 
-<section class="calc" id="calc">
+<section class="offer" id="offer">
   <div class="wrap">
-    <div class="l">
-      <h2 class="big">How much are quote requests costing you?</h2>
-      <p class="hint">Move the sliders. Be honest.</p>
-      <div class="sl"><label for="leads"><span>New quote requests a month</span><b id="v-leads">200</b></label><input id="leads" type="range" min="10" max="1000" step="10" value="200"></div>
-      <div class="sl"><label for="value"><span>Average job value</span><b id="v-value">$2,500</b></label><input id="value" type="range" min="200" max="20000" step="100" value="2500"></div>
-      <div class="sl"><label for="close"><span>How many you win when you answer fast and chase them</span><b id="v-close">30%</b></label><input id="close" type="range" min="5" max="60" step="1" value="30"></div>
-      <div class="sl"><label for="missed"><span>Quote requests that go cold, no follow-up</span><b id="v-missed">25%</b></label><input id="missed" type="range" min="0" max="60" step="1" value="25"></div>
-      <div class="sl"><label for="hours"><span>Office hours a week lost retyping and on paperwork</span><b id="v-hours">15 hrs</b></label><input id="hours" type="range" min="0" max="80" step="1" value="15"></div>
-    </div>
-    <div class="out">
-      <p class="k">Estimated yearly loss</p>
-      <div class="big" id="o-total">$0</div>
-      <div class="ln"><span>Lost sales</span><strong id="o-lost">$0</strong></div>
-      <div class="ln"><span>Wasted office time</span><strong id="o-time">$0</strong></div>
-      <p class="note">A rough estimate using $40 an hour for staff time. Discovery finds the real number.</p>
-      <a class="btn" href="#apply">Find out where I'm losing them</a>
-    </div>
-  </div>
-</section>
-
-<section class="scorecta">
-  <div class="wrap">
-    <div class="box">
-      <div class="tx">
-        <p class="k">Not ready for a call?</p>
-        <h2>Take the free 3-minute check.</h2>
-        <p>See where you're losing jobs. 11 questions, 3 minutes. You get a score out of 100 and your top three leaks.</p>
+    <p class="eyebrow">The offer</p>
+    <h2 class="big">Pick the job you hate most. I'll build the system that does it.</h2>
+    <ul class="picks">
+      <li><b>Answer new leads</b><span>A reply in minutes when your team is busy, asking the right questions.</span></li>
+      <li><b>Draft and chase quotes</b><span>Drafted from your price book, then followed up so they don't go cold.</span></li>
+      <li><b>Book the work</b><span>By route and weather, around your crew.</span></li>
+      <li><b>Keep customers told</b><span>Their day, and a heads up if it moves.</span></li>
+      <li><b>Turn crew photos into reports</b><span>Photos in. Report card and draft quote out.</span></li>
+      <li><b>Show you the numbers</b><span>One live scoreboard for leads, quotes and jobs.</span></li>
+    </ul>
+    <div class="deal">
+      <div class="pr">
+        <p class="k">One build</p>
+        <div class="amt">$5,000</div>
+        <p class="fx">Fixed. Agreed in writing before I start.</p>
+        <a class="btn dark" href="#apply">Get it built</a>
+        <p class="fine">Want the next job done too? Same fixed price. From $1,500 a month keeps it all running.</p>
       </div>
-      <a class="btn dark" href="scorecard.html">Get my score</a>
-    </div>
-  </div>
-</section>
-
-<section class="botcheck" id="botcheck">
-  <div class="wrap">
-    <div class="box">
-      <div class="tx">
-        <p class="k">Built your own bot?</p>
-        <h2>Get a free 30-minute bot check.</h2>
-        <p>Plenty of trade owners have built a bot with ChatGPT, Grok or something similar. Show me yours on a call and I'll go through it with you.</p>
-        <a class="btn" href="#apply" data-mode="bot">Book my free bot check</a>
-        <p class="fine">Free, no obligation, and you keep what you built. If it's worth fixing properly, I'll tell you what that would take.</p>
-      </div>
-      <ul>
-        <li><i>1</i><b>Why the bill is what it is</b><span>Rereading every conversation, the biggest AI for every small job, running when nothing changed.</span></li>
-        <li><i>2</i><b>Where it could text a customer the wrong thing</b><span>A booked day that moved, someone who replied STOP, a complaint from yesterday.</span></li>
-        <li><i>3</i><b>What it can't see</b><span>Your job app, phones and CRM, and what's missing between them.</span></li>
+      <ul class="inc">
+        <li><b>I talk to your crew and office</b> and find out how the work really gets done.</li>
+        <li><b>A full check of your tools and numbers,</b> so I fix the real problem.</li>
+        <li><b>A written plan you sign off</b> before I build. Yours to keep.</li>
+        <li><b>The build itself,</b> made for how you work and connected to the apps you already use.</li>
+        <li><b>Nothing sends without your say.</b> Watch it first, then approve each text, then let it run.</li>
+        <li><b>Your accounts, your data.</b> No markup on software, and your own spending limit on the AI.</li>
       </ul>
     </div>
   </div>
@@ -632,6 +631,62 @@
   </div>
 </section>
 
+<section class="calc" id="calc">
+  <div class="wrap">
+    <div class="l">
+      <p class="eyebrow">Just one example</p>
+      <h2 class="big">How much are quote requests costing you?</h2>
+      <p class="hint">Move the sliders. Be honest.</p>
+      <div class="sl"><label for="leads"><span>New quote requests a month</span><b id="v-leads">200</b></label><input id="leads" type="range" min="10" max="1000" step="10" value="200"></div>
+      <div class="sl"><label for="value"><span>Average job value</span><b id="v-value">$2,500</b></label><input id="value" type="range" min="200" max="20000" step="100" value="2500"></div>
+      <div class="sl"><label for="close"><span>How many you win when you answer fast and chase them</span><b id="v-close">30%</b></label><input id="close" type="range" min="5" max="60" step="1" value="30"></div>
+      <div class="sl"><label for="missed"><span>Quote requests that go cold, no follow-up</span><b id="v-missed">25%</b></label><input id="missed" type="range" min="0" max="60" step="1" value="25"></div>
+      <div class="sl"><label for="hours"><span>Office hours a week lost retyping and on paperwork</span><b id="v-hours">15 hrs</b></label><input id="hours" type="range" min="0" max="80" step="1" value="15"></div>
+    </div>
+    <div class="out">
+      <p class="k">Estimated yearly loss</p>
+      <div class="big" id="o-total">$0</div>
+      <div class="ln"><span>Lost sales</span><strong id="o-lost">$0</strong></div>
+      <div class="ln"><span>Wasted office time</span><strong id="o-time">$0</strong></div>
+      <p class="note">A rough estimate using $40 an hour for staff time. Your build starts by finding the real number.</p>
+      <a class="btn" href="#apply">Find out where I'm losing them</a>
+    </div>
+  </div>
+</section>
+
+<section class="scorecta">
+  <div class="wrap">
+    <div class="box">
+      <div class="tx">
+        <p class="k">Not ready for a call?</p>
+        <h2>Take the free 3-minute check.</h2>
+        <p>See where you're losing jobs. 11 questions, 3 minutes. You get a score out of 100 and your top three leaks.</p>
+      </div>
+      <a class="btn dark" href="scorecard.html">Get my score</a>
+    </div>
+  </div>
+</section>
+
+<section class="botcheck" id="botcheck">
+  <div class="wrap">
+    <div class="box">
+      <div class="tx">
+        <p class="k">Built your own bot?</p>
+        <h2>Get a free 30-minute bot check.</h2>
+        <p>Plenty of trade owners have built a bot with ChatGPT, Grok or something similar. Show me yours on a call and I'll go through it with you.</p>
+        <a class="btn" href="#apply" data-mode="bot">Book my free bot check</a>
+        <p class="fine">Free, no obligation, and you keep what you built. If it's worth fixing properly, I'll tell you what that would take.</p>
+      </div>
+      <ul>
+        <li><i>1</i><b>Why the bill is what it is</b><span>Rereading every conversation, the biggest AI for every small job, running when nothing changed.</span></li>
+        <li><i>2</i><b>Where it could text a customer the wrong thing</b><span>A booked day that moved, someone who replied STOP, a complaint from yesterday.</span></li>
+        <li><i>3</i><b>What it can't see</b><span>Your job app, phones and CRM, and what's missing between them.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
 <section class="logos" aria-label="Businesses I have built for">
   <div class="wrap"><p class="lg-k">Businesses I've built for</p></div>
   <div class="lg-view"><ul class="lg-track" id="lgTrack"><li class="lg"><img src="img/clients/santas-lights.png" alt="Santa's Lights" style="height:52px"></li><li class="lg"><img src="img/clients/dunzo-gutters.png" alt="Dunzo Gutters" style="height:52px"></li><li class="lg"><img src="img/clients/pro-worx.png" alt="Pro-Worx Construction" style="height:52px"></li><li class="lg"><img src="img/clients/alex-yu-team.png" alt="Alex Yu Team" style="height:58px"></li><li class="lg"><img src="img/clients/form-function.png" alt="Form + Function" style="height:56px"></li><li class="lg"><img src="img/clients/legacy.png" alt="Legacy Real Estate Team" style="height:56px"></li><li class="lg lgd"><img src="img/clients/peninsula-osteopaths.png" alt="Peninsula Osteopaths" style="height:50px"></li><li class="lg"><img src="img/clients/jana-adams.png" alt="Jana Adams &amp; Associates" style="height:66px"></li><li class="lg"><img src="img/clients/abw-realty.png" alt="A Better Way Realty" style="height:64px"></li></ul></div>
@@ -675,8 +730,8 @@
           <li><i>1</i><b>Talk to your crew</b><span>Crew, office and sales: whoever touches a job.</span></li>
           <li><i>2</i><b>Map the job flow</b><span>See how a job really moves, from first call to final invoice.</span></li>
           <li><i>3</i><b>What it must do</b><span>Write down what must be true.</span></li>
-          <li><i>4</i><b>Plan the fix</b><span>Phase by phase, with costs.</span></li>
-          <li><i>5</i><b>Build it</b><span>If it's worth it.</span></li>
+          <li><i>4</i><b>Plan the fix</b><span>In writing, before I build.</span></li>
+          <li><i>5</i><b>Build it</b><span>Once you've signed off the plan.</span></li>
         </ol>
       </div>
     </div>
@@ -684,16 +739,16 @@
 </section>
 <section class="steps3" id="packages">
   <div class="wrap">
-    <h2 class="big">Three steps. Start with one.</h2>
+    <h2 class="big">Three steps. No surprises.</h2>
     <div class="grid3">
-      <div class="card hot"><div class="no">01</div><h3>Discovery</h3><p>I talk to your crew and office over video, audit your tools and numbers, find every leak and hand you a step-by-step plan with costs.</p><div class="price">$2,500 · 2 weeks</div><p>Credited in full to your build</p></div>
-      <div class="card"><div class="no">02</div><h3>Build</h3><p>Your plan, built one phase at a time. Each phase goes live on its own, so you see results early.</p><p>Each phase has a fixed scope and price, agreed before it starts. Only if the plan calls for it.</p><div class="price">From $5,000 a phase</div></div>
-      <div class="card"><div class="no">03</div><h3>Run + coach</h3><p>I keep your app, follow-ups and scoreboard running, and coach your team every month so you keep getting better.</p><p>A defined scope each month, set out in writing. Only if you want it kept running.</p><div class="price">From $1,500 a month</div></div>
+      <div class="card"><div class="no">01</div><h3>Fit call</h3><p>Thirty minutes on video. You tell me how the business runs and where it hurts. We agree the one problem worth fixing first, and I tell you straight if I'm not the right person.</p><div class="price">Free · 30 minutes</div></div>
+      <div class="card hot"><div class="no">02</div><h3>Build</h3><p>I talk to your crew and office, audit your tools and numbers, then build the fix and put it live on your own accounts. Custom to how your business works.</p><p>The scope is agreed in writing before I start. A bigger job is split into builds, each at the same fixed price.</p><div class="price">$5,000 fixed</div></div>
+      <div class="card"><div class="no">03</div><h3>Monthly retainer</h3><p>I keep your app, follow-ups and scoreboard running, fix what breaks and keep improving it, and coach your team every month.</p><p>A defined scope each month, set out in writing and agreed with the build.</p><div class="price">From $1,500 a month</div></div>
     </div>
     <div class="plan-keep">
     <p class="eyebrow">What you get</p>
-    <h3 class="big2">A plan you keep.</h3>
-    <p class="p">Here's the shape of a real one, from Santa's Lights. Yours is specific to your business, and it's yours whether or not you hire me to build it.</p>
+    <h3 class="big2">A written plan first.</h3>
+    <p class="p">Here's the shape of a real one, from Santa's Lights. Every build starts with one, and it's part of the $5,000. You sign it off before I build, and it's yours to keep.</p>
     <div class="boards">
       <div class="board" aria-label="Leak map from a real plan">
         <div class="bh"><h4>What's leaking</h4><span>From a real plan</span></div>
@@ -704,7 +759,7 @@
         <div class="lk"><div class="r">5</div><div><b>A slow website that's hard to change</b><em>Hard to update, hard to measure</em></div></div>
       </div>
       <div class="board" aria-label="Build plan from a real plan">
-        <div class="bh"><h4>The build plan</h4><span>One phase at a time</span></div>
+        <div class="bh"><h4>The build plan</h4><span>In order, one step at a time</span></div>
         <div class="ph"><div class="t">1 · Move the website off the old platform</div><ul><li>Same web addresses, nothing lost</li></ul></div>
         <div class="ph"><div class="t">2 · Stop paying the middleman</div><ul><li>Our own connection between the customer app and the job app</li></ul></div>
         <div class="ph"><div class="t">3 · Live scoreboard</div><ul><li>Which ads actually make money</li></ul></div>
@@ -721,7 +776,7 @@
         <li><b>No markup, no runaway bill.</b> I don't resell software or usage. You pay the providers directly, at cost, with your own spending limit. It only runs the AI when something changed, and uses a small model for small jobs.</li>
       </ul>
     </div>
-    <div class="cta-row c"><a class="btn" href="#apply">Start with discovery</a></div>
+    <div class="cta-row c"><a class="btn" href="#apply">Get it built</a></div>
   </div>
 </section>
 
@@ -733,24 +788,24 @@
       <details><summary>We already tried software that was meant to fix this.</summary><p>Most of it fails because nobody worked out the real problem first. That's the step I do. And sometimes the fix isn't software at all.</p></details>
       <details id="diy"><summary>Can't I just build a bot with ChatGPT or Grok?</summary><p>You can, and plenty of trade owners are. I keep seeing them in Facebook groups asking why the AI bill is so high. A bot without a plan answers fast and gets it wrong. I start with where your quotes go cold. Then I build something that checks your job app, phones and texts before it messages a customer, and only spends when something has changed. It runs on your own accounts, so you see every bill. Already built one? <a href="#botcheck">Get a free 30-minute bot check</a>.</p></details>
       <details><summary>What if it texts a customer something wrong?</summary><p>Each part can run in preview (it shows you and sends nothing), approve (your team signs off each text) or live. It checks your job app, texts and calls again right before it sends, honours STOP, and if it can't read something it holds the text for a person instead of guessing.</p></details>
-      <details><summary>We're swamped.</summary><p>Discovery takes about four hours of your team's time over two weeks.</p></details>
-      <details><summary>$2,500 for a plan?</summary><p>It's credited in full to your build, and the plan is yours either way.</p></details>
-      <details><summary>What will the AI cost to run?</summary><p>It depends on how busy you are, and discovery puts a number on it for your business. You pay the AI provider directly, at cost, on your own account, with a spending limit you set.</p></details>
+      <details><summary>We're swamped.</summary><p>I need about four hours of your team's time at the start of the build. After that I build and you carry on.</p></details>
+      <details><summary>What does the $5,000 cover?</summary><p>One build with a written scope, agreed before I start: I work out where the time and the jobs are lost in the problem we picked, build the fix and put it live on your own accounts. If the interviews and audit show the job is bigger than that scope, I tell you before I build. The extra work is a separate build at the same fixed price, and nothing is added without your OK.</p></details>
+      <details><summary>What will the AI cost to run?</summary><p>It depends on how busy you are. The written plan at the start of your build gives an estimate for your business, before anything is switched on. You pay the AI provider directly, at cost, on your own account, with a spending limit you set.</p></details>
     </div>
-    <div class="cta-row"><a class="btn" href="#apply">Apply for discovery</a><span class="hint">Questions? Put them in the form and I'll answer them.</span></div>
+    <div class="cta-row"><a class="btn" href="#apply">Get it built</a><span class="hint">Questions? Put them in the form and I'll answer them.</span></div>
   </div>
 </section>
 
 <section class="apply" id="apply">
   <div class="wrap">
     <div class="l">
-      <h2 id="apH" tabindex="-1">Stop losing jobs.</h2>
-      <p id="apP">Apply for discovery, then pick a time for a 30-minute fit call straight away.</p>
-      <p class="s" id="apS">Only 10 spots each month. High-ticket home service businesses doing $500k+ only.</p>
+      <h2 id="apH" tabindex="-1">Get it built.</h2>
+      <p id="apP">Apply, then pick a time for a 30-minute fit call straight away.</p>
+      <p class="s" id="apS">Only 10 fit calls each month. High-ticket home service businesses doing $500k+ only.</p>
       <ol class="next">
         <li><div><b id="ap1b">Pick a time for your fit call.</b><span id="ap1">Thirty minutes, booked as soon as you apply.</span></div></li>
         <li><div><b id="ap2b">I read your application before we talk.</b><span id="ap2">If it's not a fit, I'll tell you by email so nobody's time is wasted.</span></div></li>
-        <li><div><b id="ap3b">Paid discovery.</b><span id="ap3">$2,500, credited in full to your build. You keep the plan either way.</span></div></li>
+        <li><div><b id="ap3b">One fixed price.</b><span id="ap3">$5,000 for a build, with the scope agreed in writing first. Then a monthly retainer, from $1,500 a month, to keep it running. We agree both before I start.</span></div></li>
       </ol>
       <p class="modesw" id="modeSw"><a href="#apply" data-mode="bot" id="modeLink">Built your own bot? Book a free bot check instead.</a></p>
     </div>
@@ -787,23 +842,23 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="brand" href="#top"><svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="11" fill="#FFB020"/><path d="M16 38V10.5h9.5a8.5 8.5 0 0 1 0 17H16" fill="none" stroke="#121006" stroke-width="5.5"/><circle cx="25" cy="19" r="2.6" fill="#3B82F6"/></svg><span>Plan First Studio</span></a>
-        <p>I find where quote requests go cold and jobs slip away, then build the app that fixes it.</p>
+        <p>I work out where your business loses time and jobs, then build the AI system that fixes it.</p>
         <p class="foot-line">I don't sell leads. I stop you losing the ones you have.</p>
-        <a class="btn" href="#apply">Apply for discovery</a>
+        <a class="btn" href="#apply">Get it built</a>
       </div>
       <nav aria-label="The work">
         <h4>The work</h4>
         <a href="#jobs">See it work</a>
         <a href="#proof">Real findings</a>
         <a href="#who">Who you're working with</a>
-        <a href="#packages">What it costs</a>
+        <a href="#offer">What you get and what it costs</a>
         <a href="#faq">Questions</a>
       </nav>
       <nav aria-label="Try it">
         <h4>Try it</h4>
         <a href="#calc">Leak calculator</a>
         <a href="scorecard.html">Leak Scorecard</a>
-        <a href="#apply">Apply for discovery</a>
+        <a href="#apply">Get it built</a>
       </nav>
       <div class="foot-contact">
         <h4>Contact</h4>
@@ -818,7 +873,7 @@
   </div>
 </footer>
 
-<div class="sticky" id="sticky"><a class="btn" href="#apply">Apply for discovery</a></div>
+<div class="sticky" id="sticky"><a class="btn" href="#apply">Get it built</a></div>
 
 <script>
   // ---- CONFIG ----
@@ -866,12 +921,12 @@
   (function(){
     var form = document.getElementById('applyForm');
     var T = {
-      apply: { apH:'Stop losing jobs.', apP:'Apply for discovery, then pick a time for a 30-minute fit call straight away.', apS:'Only 10 spots each month. High-ticket home service businesses doing $500k+ only.',
-        ap1b:'Pick a time for your fit call.', ap1:'Thirty minutes, booked as soon as you apply.', ap2b:'I read your application before we talk.', ap2:"If it's not a fit, I'll tell you by email so nobody's time is wasted.", ap3b:'Paid discovery.', ap3:'$2,500, credited in full to your build. You keep the plan either way.',
+      apply: { apH:'Get it built.', apP:'Apply, then pick a time for a 30-minute fit call straight away.', apS:'Only 10 fit calls each month. High-ticket home service businesses doing $500k+ only.',
+        ap1b:'Pick a time for your fit call.', ap1:'Thirty minutes, booked as soon as you apply.', ap2b:'I read your application before we talk.', ap2:"If it's not a fit, I'll tell you by email so nobody's time is wasted.", ap3b:'One fixed price.', ap3:'$5,000 for a build, with the scope agreed in writing first. Then a monthly retainer, from $1,500 a month, to keep it running. We agree both before I start.',
         painL:"What's your biggest headache right now?", phoneWhat:'fit call', sentLink:'Pick a time for your fit call', href:'thanks.html#book', btn:'Apply and pick a time', link:'Built your own bot? Book a free bot check instead.', ph:'' },
       bot: { apH:'Book your free bot check.', apP:'Tell me a little about your business and your bot, then pick a time for a 30-minute call straight away.', apS:'Free, no obligation. For home service businesses doing $500k+.',
-        ap1b:'Pick a time for your bot check.', ap1:'Thirty minutes, booked as soon as you send this.', ap2b:'I read what you sent before we talk.', ap2:"Screenshots or a rough list of what it does help. You can bring them to the call.", ap3b:'You decide what happens next.', ap3:"Keep running it as it is, fix it yourself, or have me build it properly. If you want that, discovery is $2,500, credited in full to your build.",
-        painL:"What did you build, and what's going wrong?", phoneWhat:'bot check', sentLink:'Pick a time for your bot check', href:'thanks.html?from=botcheck#book', btn:'Send and pick a time', link:'Applying for discovery instead? Switch back.', ph:'For example: a ChatGPT bot that answers our website leads. The bill keeps going up.' }
+        ap1b:'Pick a time for your bot check.', ap1:'Thirty minutes, booked as soon as you send this.', ap2b:'I read what you sent before we talk.', ap2:"Screenshots or a rough list of what it does help. You can bring them to the call.", ap3b:'You decide what happens next.', ap3:"Keep running it as it is, fix it yourself, or have me build it properly. If you want that, a build is $5,000 fixed, with the scope agreed in writing before I start.",
+        painL:"What did you build, and what's going wrong?", phoneWhat:'bot check', sentLink:'Pick a time for your bot check', href:'thanks.html?from=botcheck#book', btn:'Send and pick a time', link:'Want it built instead? Switch back.', ph:'For example: a ChatGPT bot that answers our website leads. The bill keeps going up.' }
     };
     function setMode(m){
       var t = T[m];
