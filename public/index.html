@@ -331,10 +331,6 @@
   .shot{margin:40px auto 0;max-width:880px}
   .offer{padding:96px 0 40px}
   .offer h2{max-width:900px;margin-bottom:36px}
-  .picks{list-style:none;margin:0 0 28px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-  .picks li{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
-  .picks b{display:block;font-size:19px;margin-bottom:4px}
-  .picks span{color:var(--muted);font-size:16px}
   .deal{display:grid;grid-template-columns:minmax(0,1fr);border:2px solid var(--amber);border-radius:24px;overflow:hidden;background:var(--panel)}
   .deal .pr{background:var(--amber);color:var(--ink);padding:44px 40px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
   .deal .pr p{color:var(--ink);margin:0}
@@ -353,8 +349,8 @@
   .deal .inc li{position:relative;padding-left:34px;color:var(--muted);font-size:17px}
   .deal .inc b{color:var(--text)}
   .deal .inc li::before{content:"";position:absolute;left:4px;top:4px;width:8px;height:15px;border:solid var(--amber);border-width:0 3px 3px 0;transform:rotate(45deg)}
-  @media (max-width:900px){.offer{padding:64px 0 24px}.picks{grid-template-columns:1fr 1fr}.deal .inc{grid-template-columns:minmax(0,1fr)}.deal .pr,.deal .incw{padding:30px 24px}}
-  @media (max-width:560px){.picks{grid-template-columns:1fr;gap:10px}.picks li{padding:16px 18px}}
+  @media (max-width:900px){.offer{padding:64px 0 24px}.deal .inc{grid-template-columns:minmax(0,1fr)}.deal .pr,.deal .incw{padding:30px 24px}}
+
   .right{margin-top:64px}
   .right .rt{max-width:760px;margin-bottom:28px}
   .right h3{font-size:clamp(38px,5vw,60px);line-height:1;margin:0 0 14px}
@@ -367,8 +363,8 @@
   .cmp ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
   .cmp li{position:relative;padding-left:32px;font-size:17px}
   .cmp .bad li{color:var(--muted)}
-  .cmp .bad li::before{content:"\00d7";position:absolute;left:4px;top:-5px;font-size:26px;color:var(--muted)}
-  .cmp .good li::before{content:"";position:absolute;left:4px;top:4px;width:8px;height:15px;border:solid var(--amber);border-width:0 3px 3px 0;transform:rotate(45deg)}
+  .cmp .bad li::before{content:"\00d7";position:absolute;left:4px;top:-5px;font-size:26px;font-weight:700;color:#FF6B6B}
+  .cmp .good li::before{content:"";position:absolute;left:4px;top:4px;width:8px;height:15px;border:solid #4ADE80;border-width:0 3px 3px 0;transform:rotate(45deg)}
   @media (max-width:760px){.cmp{grid-template-columns:minmax(0,1fr)}}
   .story{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--amber);border-radius:20px;padding:30px 28px;margin-bottom:16px}
   .story .k{color:var(--amber);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:14px;margin:0 0 8px}
@@ -381,6 +377,27 @@
   .story .win p{color:var(--text)}
   .story .end{margin:20px 0 0;padding-top:18px;border-top:1px solid var(--line);font-size:18px;font-weight:600}
   @media (max-width:760px){.st2{grid-template-columns:minmax(0,1fr)}}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .swap{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--panel)}
+  .swap .sh,.swap .sr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .swap .sh span{font-family:"Bebas Neue",sans-serif;font-size:32px;line-height:1.05;padding:22px 26px}
+  .swap .sh span:first-child{color:#FF6B6B}
+  .swap .sh span:last-child{color:#4ADE80;background:rgba(74,222,128,.07)}
+  .swap .sr{border-top:1px solid var(--line)}
+  .swap .sr p{margin:0;position:relative;padding:16px 26px 16px 62px;font-size:18px;line-height:1.45}
+  .swap .no{color:var(--muted)}
+  .swap .yes{color:var(--text);background:rgba(74,222,128,.07)}
+  .swap .no::before{content:"\00d7";position:absolute;left:26px;top:7px;font-size:32px;line-height:1.2;font-weight:700;color:#FF6B6B}
+  .swap .yes::before{content:"";position:absolute;left:31px;top:18px;width:9px;height:17px;border:solid #4ADE80;border-width:0 3px 3px 0;transform:rotate(45deg)}
+  .pick1{margin:18px 0 0;font-size:20px;font-weight:700}
+  .knows{margin:56px 0;text-align:center}
+  .knows h3{font-size:clamp(38px,5vw,60px);line-height:1;max-width:820px;margin:0 auto 14px}
+  .knows p{color:var(--muted);font-size:18px;max-width:640px;margin:0 auto}
+  .knows .k{color:var(--amber);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:14px;margin:28px auto 14px}
+  .knows ul{list-style:none;margin:0 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+  .knows li{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:10px 20px;font-weight:700;font-size:17px}
+  .knows .sm{font-size:16px}
+  @media (max-width:640px){.swap .sh{display:none}.swap .sr{grid-template-columns:minmax(0,1fr)}.swap .sr:nth-child(2){border-top:0}.swap .sr p{padding:14px 18px 14px 52px;font-size:17px}.swap .no::before{left:18px;top:5px}.swap .yes::before{left:23px;top:16px}}
   .steps3{padding:96px 0}
   .steps3 h2{margin-bottom:40px}
   .steps3 .base ul{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -522,14 +539,27 @@
   <div class="wrap">
     <p class="eyebrow">The offer</p>
     <h2 class="big">Pick the job you hate most. I'll build the system that does it.</h2>
-    <ul class="picks">
-      <li><b>Answer new leads</b><span>A reply in minutes when your team is busy, asking the right questions.</span></li>
-      <li><b>Draft and chase quotes</b><span>Drafted from your price book, then followed up so they don't go cold.</span></li>
-      <li><b>Book the work</b><span>By route and weather, around your crew.</span></li>
-      <li><b>Keep customers told</b><span>Their day, and a heads up if it moves.</span></li>
-      <li><b>Turn crew photos into reports</b><span>Photos in. Report card and draft quote out.</span></li>
-      <li><b>Show you the numbers</b><span>One live scoreboard for leads, quotes and jobs.</span></li>
-    </ul>
+    <div class="swap">
+      <div class="sh" aria-hidden="true"><span>Stuff you're sick of doing</span><span>What the app does instead</span></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span>Writing quotes at 9 at night</p><p class="yes"><span class="vh">With the app: </span>Drafts the quote from your price book. You check it and send it.</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span>Chasing quotes that went quiet</p><p class="yes"><span class="vh">With the app: </span>Follows up for you, and stops when they answer.</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span>Missing leads while you're on a roof</p><p class="yes"><span class="vh">With the app: </span>Answers in minutes and asks the right questions.</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span>Juggling the schedule</p><p class="yes"><span class="vh">With the app: </span>Books jobs by route and weather, around your crew.</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span>Texting every customer their day</p><p class="yes"><span class="vh">With the app: </span>Tells them their day, and tells them if it moves.</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span>Chasing the crew for paperwork</p><p class="yes"><span class="vh">With the app: </span>Reads their photos and paper cards, then writes the report.</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span>Typing the same job into three apps</p><p class="yes"><span class="vh">With the app: </span>Type it once. It goes where it needs to.</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span>Thinking up social media posts</p><p class="yes"><span class="vh">With the app: </span>Writes them from your finished job photos. You say yes or no.</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span>Hearing about an unhappy customer too late</p><p class="yes"><span class="vh">With the app: </span>Flags the message so you can call them first.</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span>Guessing which ads make money</p><p class="yes"><span class="vh">With the app: </span>One live scoreboard for leads, quotes and jobs.</p></div>
+    </div>
+    <p class="pick1">Pick one to start. Add the rest when you're ready.</p>
+    <div class="knows">
+      <h3>This app will know more about your customers than you do.</h3>
+      <p>Every call, text, quote, job and photo in one place, so it knows who they are before it answers.</p>
+      <p class="k">Apps it can hook up to</p>
+      <ul><li>Jobber</li><li>GoHighLevel</li><li>CompanyCam</li><li>Quo</li><li>Zapier</li><li>Facebook</li><li>Instagram</li><li>Google Business</li></ul>
+      <p class="sm">Use something else? If it can connect, I can hook it up.</p>
+    </div>
     <div class="deal">
       <div class="pr">
         <p class="k">The whole setup, plus your first job</p>
@@ -549,7 +579,7 @@
           <li><b>Time with your crew and office.</b> I find out how the work really gets done.</li>
           <li><b>A full check of your tools and numbers,</b> so I fix the real problem.</li>
           <li><b>A written plan you sign off</b> before I build. Included when you go ahead.</li>
-          <li><b>Hooked up to the apps you already use,</b> like Jobber, GoHighLevel or your phones, as long as they can connect.</li>
+          <li><b>Hooked up to the apps you already use,</b> like Jobber, CompanyCam, Quo and your social media, as long as they can connect.</li>
           <li><b>Safety checks before every text.</b> It looks again before it sends, honours STOP, and asks a person when it isn't sure.</li>
           <li><b>You stay in control.</b> Watch it first, then approve each text, then let it run.</li>
           <li><b>No runaway AI bill.</b> You set the limit, and it only spends when there's work to do.</li>
