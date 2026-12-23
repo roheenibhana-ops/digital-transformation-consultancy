@@ -79,6 +79,10 @@ Claude runs the Plan First Studio Instagram through Buffer (organization "My Org
 
 Three bot check carousel drafts ("Built your own bot?", "It texted the wrong thing.", "It works fine. For now.") wait in Buffer for approval, suggested for Jan 20, 21 and 22 at 14:00 UTC.
 
+## Paid ads (Dec 2026)
+
+Three static ads around the real AI bill are drafted for January (two bills, who needed a call, free bot check). They link to `/?utm_...#bill` and `#botcheck`, so keep both ids on the page. The lead alert email shows the campaign and the ad from the utm tags. In ads, always say the $5,000 is the full setup plus the first job, never several jobs, and keep "the two do different jobs" next to the $750 figure. No spend or launch without the owner's yes.
+
 ## Open TODOs
 
 1. Name the state or country in the terms' governing-law line once the business is formed (it currently says "where Plan First Studio is established"). Contact email is info@planfirststudio.com (forwarding is set up in Cloudflare Email Routing).
