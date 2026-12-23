@@ -410,6 +410,15 @@
     .sticky .btn{min-height:46px;padding:10px 26px}
   }
   @media (max-width:700px){.sticky p{display:none}}
+  .bill{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:36px;align-items:center;margin-top:24px;padding:36px;border-radius:20px;background:var(--panel,#15161B);border:1px solid var(--line)}
+  .bill .k{color:var(--amber);font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin:0 0 6px}
+  .bill .hd{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(40px,5vw,60px);line-height:1;margin:0 0 14px}
+  .bill .hd span{color:#4ADE80}
+  .bill .bt p{margin:0 0 12px}
+  .bill .bt p.k{margin:0 0 6px}
+  .bill .bt .fn{font-size:14px;color:var(--muted);margin:0}
+  .bill img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+  @media (max-width:900px){.bill{grid-template-columns:minmax(0,1fr);padding:26px 22px;gap:22px}}
   .steps3{padding:96px 0}
   .steps3 h2{margin-bottom:40px}
   .steps3 .base ul{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -637,6 +646,18 @@
           <div class="win"><h4>Your rules decide. AI helps.</h4><p>Your prices, days and limits are set once and followed every time. AI only does what it's good at: reading messages and photos, and writing replies.</p></div>
         </div>
         <p class="end">Less for AI to do means a smaller bill and fewer mistakes. And you approve what it writes until you trust it.</p>
+      </div>
+      <div class="bill">
+        <div class="bt">
+          <p class="k">A real bill</p>
+          <h4 class="hd">23 days of AI. <span>$43.90.</span></h4>
+          <p>That's the whole AI cost of running one client's app, from November 24 to December 16. Under $2 a day.</p>
+          <p>One job went through <b>69,294 texts, 18,908 call records and 6,079 customer chats</b> to find customers who needed a call. It took 76 minutes and cost about $6.50.</p>
+          <p>How? Set rules sorted the pile first. AI only read the 1,985 conversations that mattered.</p>
+          <p>Another day, for about $10, it read 20,650 old texts to learn how the team talks to customers and what customers ask, so it can suggest posts worth writing.</p>
+          <p class="fn">AI cost only. Building it and your other software are separate. Your bill depends on how busy you are.</p>
+        </div>
+        <a href="img/ai-bill.jpg" target="_blank" rel="noopener"><img src="img/ai-bill.jpg" width="1500" height="794" loading="lazy" alt="AI provider cost page showing a total cost of $43.90, with a daily cost chart from November 24 to December 16"></a>
       </div>
       <div class="cmp">
         <div class="bad"><h4>Doing it yourself</h4><ul>
