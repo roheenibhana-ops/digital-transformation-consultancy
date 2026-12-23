@@ -398,6 +398,18 @@
   .knows li{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:10px 20px;font-weight:700;font-size:17px}
   .knows .sm{font-size:16px}
   @media (max-width:640px){.swap .sh{display:none}.swap .sr{grid-template-columns:minmax(0,1fr)}.swap .sr:nth-child(2){border-top:0}.swap .sr p{padding:14px 18px 14px 52px;font-size:17px}.swap .no::before{left:18px;top:5px}.swap .yes::before{left:23px;top:16px}}
+  .lastcall{background:var(--amber);color:var(--ink);padding:88px 0;text-align:center}
+  .lastcall p{font-size:20px;margin:14px 0 0}
+  .deal .incw .cta-row .btn{margin:26px 0 0}
+  .deal .incw .cta-row{margin-top:0}
+  @media (min-width:701px){
+    footer{padding-bottom:90px}
+    .sticky{display:flex;align-items:center;justify-content:center;gap:28px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 24px;background:rgba(11,12,15,.96);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s}
+    .sticky.show{transform:none}
+    .sticky p{margin:0;font-size:18px}
+    .sticky .btn{min-height:46px;padding:10px 26px}
+  }
+  @media (max-width:700px){.sticky p{display:none}}
   .steps3{padding:96px 0}
   .steps3 h2{margin-bottom:40px}
   .steps3 .base ul{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -550,15 +562,17 @@
       <div class="sr"><p class="no"><span class="vh">Now: </span>Typing the same job into three apps</p><p class="yes"><span class="vh">With the app: </span>Type it once. It goes where it needs to.</p></div>
       <div class="sr"><p class="no"><span class="vh">Now: </span>Thinking up social media posts</p><p class="yes"><span class="vh">With the app: </span>Writes them from your finished job photos. You say yes or no.</p></div>
       <div class="sr"><p class="no"><span class="vh">Now: </span>Hearing about an unhappy customer too late</p><p class="yes"><span class="vh">With the app: </span>Flags the message so you can call them first.</p></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span>Guessing which ads make money</p><p class="yes"><span class="vh">With the app: </span>One live scoreboard for leads, quotes and jobs.</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span>Guessing which marketing works</p><p class="yes"><span class="vh">With the app: </span><b>Shows which channels bring in the most revenue:</b> ads, Google, referrals, repeat customers.</p></div>
+      <div class="sr"><p class="no"><span class="vh">Now: </span>Waiting till month end to see how you're doing</p><p class="yes"><span class="vh">With the app: </span>Leads, quotes, jobs won and money in, live on one screen.</p></div>
     </div>
-    <p class="pick1">Pick one to start. Add the rest when you're ready.</p>
+    <div class="cta-row pk"><a class="btn" href="#apply">Take this off my plate</a><span class="hint">Pick one to start. Add the rest when you're ready.</span></div>
     <div class="knows">
       <h3>This app will know more about your customers than you do.</h3>
       <p>Every call, text, quote, job and photo in one place, so it knows who they are before it answers.</p>
       <p class="k">Apps it can hook up to</p>
       <ul><li>Jobber</li><li>GoHighLevel</li><li>CompanyCam</li><li>Quo</li><li>Zapier</li><li>Facebook</li><li>Instagram</li><li>Google Business</li></ul>
       <p class="sm">Use something else? If it can connect, I can hook it up.</p>
+      <div class="cta-row c"><a class="btn ghost" href="#apply">Hook up my apps</a></div>
     </div>
     <div class="deal">
       <div class="pr">
@@ -587,6 +601,7 @@
           <li><b>Your accounts, your data.</b> You see every part of it, and nothing is locked to me.</li>
         </ul>
         <p class="not">Not included: your AI and software fees. You pay those direct, at cost, with no markup from me.</p>
+        <div class="cta-row"><a class="btn" href="#apply">Get all of this for $5,000</a></div>
       </div>
     </div>
     <div class="right">
@@ -621,6 +636,45 @@
           <li>You set the spending limit on day one</li>
         </ul></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="apply" id="apply">
+  <div class="wrap">
+    <div class="l">
+      <h2 id="apH" tabindex="-1">Get it built.</h2>
+      <p id="apP">Apply, then pick a time for a 30-minute fit call straight away.</p>
+      <p class="s" id="apS">Only 10 fit calls each month. High-ticket home service businesses doing $500k+ only.</p>
+      <ol class="next">
+        <li><div><b id="ap1b">Pick a time for your fit call.</b><span id="ap1">Thirty minutes, booked as soon as you apply.</span></div></li>
+        <li><div><b id="ap2b">I read your application before we talk.</b><span id="ap2">If it's not a fit, I'll tell you by email so nobody's time is wasted.</span></div></li>
+        <li><div><b id="ap3b">One fixed price.</b><span id="ap3">$5,000 for a build, with the scope agreed in writing first. Then a monthly retainer, from $1,500 a month, to keep it running. We agree both before I start.</span></div></li>
+      </ol>
+      <p class="modesw" id="modeSw"><a href="#apply" data-mode="bot" id="modeLink">Built your own bot? Book a free bot check instead.</a></p>
+    </div>
+    <div class="formbox">
+      <div id="sentBox" hidden style="padding:40px 0;text-align:center"><div style="font-family:'Bebas Neue',sans-serif;font-size:56px;line-height:1;color:var(--amber)">Got it.</div><p style="margin:12px 0 0;color:var(--muted)">Taking you to the booking page now.</p><p style="margin:22px 0 0"><a class="btn" href="thanks.html#book" id="sentLink">Pick a time for your fit call</a></p></div>
+      <form id="applyForm" novalidate>
+        <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>
+        <div class="frow">
+        <div class="f"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+        <div class="f"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        </div>
+        <div class="f"><label for="f-phone">Mobile <span style="font-weight:400;color:var(--dim)">(optional, so I can reach you about the <span id="phoneWhat">fit call</span>)</span></label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"></div>
+        <div class="frow">
+        <div class="f"><label for="f-biz">Business name</label><input id="f-biz" name="company" type="text" autocomplete="organization" required></div>
+        <div class="f"><label for="f-web">Website <span style="font-weight:400;color:var(--dim)">(optional)</span></label><input id="f-web" name="website" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.com"></div>
+        </div>
+        <div class="frow">
+        <div class="f"><label for="f-trade">Your trade</label><select id="f-trade" name="trade" required><option value="">Select…</option><option>Roofing</option><option>Concrete</option><option>Builder, remodeler or basement finishing</option><option>Gutters</option><option>Exterior or lighting</option><option>HVAC or plumbing</option><option>Landscaping</option><option>Solar</option><option>Other home service</option></select></div>
+        <div class="f"><label for="f-rev">Yearly revenue</label><select id="f-rev" name="leads_per_month" required><option value="">Select…</option><option>$500k to $1M</option><option>$1M to $3M</option><option>$3M to $10M</option><option>$10M+</option></select></div>
+        </div>
+        <div class="f"><label for="f-pain" id="painL">What's your biggest headache right now?</label><textarea id="f-pain" name="biggest_leak" rows="3"></textarea></div>
+        <div class="f" id="checkRow" hidden><label for="f-check" id="checkQ">Quick check</label><input id="f-check" name="check" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
+        <button class="btn" type="submit" id="submitBtn">Apply and pick a time</button>
+        <p class="msg" id="formMsg" role="alert">Something went wrong sending that. Please try again in a minute.</p>
+      </form>
     </div>
   </div>
 </section>
@@ -817,6 +871,7 @@
       <figcaption><b>Clark Partridge</b><span>Owner and CEO, Dunzo Gutters and Santa's Lights, Sacramento, CA</span></figcaption>
     </figure>
     <figure class="shot"><a href="img/quote-simulator.jpg" target="_blank" rel="noopener"><img src="img/quote-simulator.jpg" alt="Quote simulator showing a live estimated price range that updates as the visitor chooses options, with a step 4 of 5 progress bar" loading="lazy" width="1500" height="697"></a><figcaption>The customer side: a Sacramento gutter company shows a live price range as visitors choose options.</figcaption></figure>
+    <div class="cta-row c"><a class="btn" href="#apply">I want one of these</a></div>
   </div>
 </section>
 
@@ -842,6 +897,7 @@
         </ol>
       </div>
     </div>
+    <div class="cta-row c"><a class="btn" href="#apply">Get it built</a></div>
   </div>
 </section>
 <section class="steps3" id="packages">
@@ -903,42 +959,11 @@
   </div>
 </section>
 
-<section class="apply" id="apply">
+<section class="lastcall">
   <div class="wrap">
-    <div class="l">
-      <h2 id="apH" tabindex="-1">Get it built.</h2>
-      <p id="apP">Apply, then pick a time for a 30-minute fit call straight away.</p>
-      <p class="s" id="apS">Only 10 fit calls each month. High-ticket home service businesses doing $500k+ only.</p>
-      <ol class="next">
-        <li><div><b id="ap1b">Pick a time for your fit call.</b><span id="ap1">Thirty minutes, booked as soon as you apply.</span></div></li>
-        <li><div><b id="ap2b">I read your application before we talk.</b><span id="ap2">If it's not a fit, I'll tell you by email so nobody's time is wasted.</span></div></li>
-        <li><div><b id="ap3b">One fixed price.</b><span id="ap3">$5,000 for a build, with the scope agreed in writing first. Then a monthly retainer, from $1,500 a month, to keep it running. We agree both before I start.</span></div></li>
-      </ol>
-      <p class="modesw" id="modeSw"><a href="#apply" data-mode="bot" id="modeLink">Built your own bot? Book a free bot check instead.</a></p>
-    </div>
-    <div class="formbox">
-      <div id="sentBox" hidden style="padding:40px 0;text-align:center"><div style="font-family:'Bebas Neue',sans-serif;font-size:56px;line-height:1;color:var(--amber)">Got it.</div><p style="margin:12px 0 0;color:var(--muted)">Taking you to the booking page now.</p><p style="margin:22px 0 0"><a class="btn" href="thanks.html#book" id="sentLink">Pick a time for your fit call</a></p></div>
-      <form id="applyForm" novalidate>
-        <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="company_website" tabindex="-1" autocomplete="off"></label></div>
-        <div class="frow">
-        <div class="f"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
-        <div class="f"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-        </div>
-        <div class="f"><label for="f-phone">Mobile <span style="font-weight:400;color:var(--dim)">(optional, so I can reach you about the <span id="phoneWhat">fit call</span>)</span></label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"></div>
-        <div class="frow">
-        <div class="f"><label for="f-biz">Business name</label><input id="f-biz" name="company" type="text" autocomplete="organization" required></div>
-        <div class="f"><label for="f-web">Website <span style="font-weight:400;color:var(--dim)">(optional)</span></label><input id="f-web" name="website" type="text" inputmode="url" autocomplete="url" placeholder="yourbusiness.com"></div>
-        </div>
-        <div class="frow">
-        <div class="f"><label for="f-trade">Your trade</label><select id="f-trade" name="trade" required><option value="">Select…</option><option>Roofing</option><option>Concrete</option><option>Builder, remodeler or basement finishing</option><option>Gutters</option><option>Exterior or lighting</option><option>HVAC or plumbing</option><option>Landscaping</option><option>Solar</option><option>Other home service</option></select></div>
-        <div class="f"><label for="f-rev">Yearly revenue</label><select id="f-rev" name="leads_per_month" required><option value="">Select…</option><option>$500k to $1M</option><option>$1M to $3M</option><option>$3M to $10M</option><option>$10M+</option></select></div>
-        </div>
-        <div class="f"><label for="f-pain" id="painL">What's your biggest headache right now?</label><textarea id="f-pain" name="biggest_leak" rows="3"></textarea></div>
-        <div class="f" id="checkRow" hidden><label for="f-check" id="checkQ">Quick check</label><input id="f-check" name="check" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
-        <button class="btn" type="submit" id="submitBtn">Apply and pick a time</button>
-        <p class="msg" id="formMsg" role="alert">Something went wrong sending that. Please try again in a minute.</p>
-      </form>
-    </div>
+    <h2 class="big">Still doing it all yourself?</h2>
+    <p>One free 30-minute call. Then you see the plan before you pay for anything.</p>
+    <div class="cta-row c"><a class="btn dark" href="#apply">Get it built</a></div>
   </div>
 </section>
 
@@ -980,7 +1005,7 @@
   </div>
 </footer>
 
-<div class="sticky" id="sticky"><a class="btn" href="#apply">Get it built</a></div>
+<div class="sticky" id="sticky"><p><b>$5,000 fixed.</b> Don't like the plan? Pay nothing.</p><a class="btn" href="#apply">Get it built</a></div>
 
 <script>
   // ---- CONFIG ----
