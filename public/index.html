@@ -352,6 +352,21 @@
   .deal .inc li::before{content:"";position:absolute;left:4px;top:4px;width:8px;height:15px;border:solid var(--amber);border-width:0 3px 3px 0;transform:rotate(45deg)}
   @media (max-width:900px){.offer{padding:64px 0 24px}.picks{grid-template-columns:1fr 1fr}.deal .inc{grid-template-columns:minmax(0,1fr)}.deal .pr,.deal .incw{padding:30px 24px}}
   @media (max-width:560px){.picks{grid-template-columns:1fr;gap:10px}.picks li{padding:16px 18px}}
+  .right{margin-top:64px}
+  .right .rt{max-width:760px;margin-bottom:28px}
+  .right h3{font-size:clamp(38px,5vw,60px);line-height:1;margin:0 0 14px}
+  .right .rt p:last-child{color:var(--muted);font-size:18px}
+  .cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .cmp>div{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:28px}
+  .cmp .good{border:2px solid var(--amber)}
+  .cmp h4{font-size:28px;margin:0 0 14px}
+  .cmp .good h4{color:var(--amber)}
+  .cmp ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  .cmp li{position:relative;padding-left:32px;font-size:17px}
+  .cmp .bad li{color:var(--muted)}
+  .cmp .bad li::before{content:"\00d7";position:absolute;left:4px;top:-5px;font-size:26px;color:var(--muted)}
+  .cmp .good li::before{content:"";position:absolute;left:4px;top:4px;width:8px;height:15px;border:solid var(--amber);border-width:0 3px 3px 0;transform:rotate(45deg)}
+  @media (max-width:760px){.cmp{grid-template-columns:minmax(0,1fr)}}
   .steps3{padding:96px 0}
   .steps3 h2{margin-bottom:40px}
   .steps3 .base ul{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -467,7 +482,7 @@
     <div class="l">
       <p class="eyebrow blue">For high-ticket home service owners doing $500k+</p>
       <h1>Your busywork, <span>automated.</span><br>$5,000 fixed.</h1>
-      <p class="lede">I'm a business analyst, not a bot seller. I work out how your business really runs, then build one AI system that does the jobs nobody wants.</p>
+      <p class="lede">I'm a technical business analyst, not a bot seller. I work out how your business really runs, then build one AI system that does the jobs nobody wants.</p>
       <p class="sub">Answering leads. Chasing quotes. Booking jobs. Texting customers. Retyping the same job into three apps.</p>
       <div class="ctas">
         <a class="btn" href="#apply">Get it built</a>
@@ -512,21 +527,44 @@
       <div class="incw">
         <h3>Everything you get</h3>
         <ul class="inc">
-          <li><b>The entire infrastructure, set up for you.</b> Accounts, database, hosting, AI and connections, all in your name.</li>
-          <li><b>Your own app, built out.</b> One dashboard where you see it work, approve things and switch parts on or off.</li>
-          <li><b>Your choice of AI.</b> Claude, ChatGPT, Grok or another. I'll tell you which one suits the job and the budget.</li>
+          <li><b>Everything set up for you, from scratch.</b> Every account, every login, every connection, in your name. You don't touch the tech.</li>
+          <li><b>Your own app.</b> One screen on your phone or computer to see what it's doing, say yes or no, and switch things off.</li>
+          <li><b>Your choice of AI.</b> Claude, ChatGPT, Grok or another. Not sure? I'll pick the one that suits the job and the budget.</li>
           <li><b>Your first job automated, start to finish.</b> The one you picked, built for how you work.</li>
           <li><b>Time with your crew and office.</b> I find out how the work really gets done.</li>
           <li><b>A full check of your tools and numbers,</b> so I fix the real problem.</li>
           <li><b>A written plan you sign off</b> before I build. Yours to keep.</li>
-          <li><b>Connected to the apps you already use,</b> like your CRM, job app and phones, as long as they can connect.</li>
+          <li><b>Hooked up to the apps you already use,</b> like Jobber, GoHighLevel or your phones, as long as they can connect.</li>
           <li><b>Safety checks before every text.</b> It looks again before it sends, honours STOP, and asks a person when it isn't sure.</li>
           <li><b>You stay in control.</b> Watch it first, then approve each text, then let it run.</li>
-          <li><b>No runaway AI bill.</b> Your own spending limit, and a small AI for small jobs.</li>
+          <li><b>No runaway AI bill.</b> You set the limit, and it only spends when there's work to do.</li>
           <li><b>Tested on your real jobs</b> before it goes live.</li>
           <li><b>Your accounts, your data.</b> You see every part of it, and nothing is locked to me.</li>
         </ul>
         <p class="not">Not included: your AI and software fees. You pay those direct, at cost, with no markup from me.</p>
+      </div>
+    </div>
+    <div class="right">
+      <div class="rt">
+        <p class="eyebrow">Why me</p>
+        <h3>You know your trade. I know how to get this built.</h3>
+        <p>I'm not a developer. I'm a technical business analyst: I work out what needs building, then use AI to build it. That planning is the part most people skip, and it's why they burn money on AI credits. I've built one from scratch for a gutter and Christmas lights company, so I know what's involved.</p>
+      </div>
+      <div class="cmp">
+        <div class="bad"><h4>Doing it yourself</h4><ul>
+          <li>It rereads everything, every time, and you pay every time</li>
+          <li>It uses the most expensive AI for the smallest job</li>
+          <li>It runs all day, even when nothing's happened</li>
+          <li>It guesses dates and prices, and tells your customer</li>
+          <li>You find out what it cost when the bill lands</li>
+        </ul></div>
+        <div class="good"><h4>Built right</h4><ul>
+          <li>It reads what's new and remembers the rest</li>
+          <li>Cheap AI for small jobs, the good one only when it's needed</li>
+          <li>It works when there's work, and sits quiet when there isn't</li>
+          <li>Dates and prices come from your job app and price book, not a guess</li>
+          <li>You set the spending limit on day one</li>
+        </ul></div>
       </div>
     </div>
   </div>
@@ -733,10 +771,10 @@
       <div class="l">
         <p class="eyebrow">Who you're working with</p>
         <h2>Analyze before<br>automating.</h2>
-        <figure class="me"><img src="img/roh.jpg" alt="Roheeni Bhana, the business analyst behind Plan First Studio" loading="lazy" width="720" height="720"><figcaption><b>Roheeni Bhana</b><span>Business analyst, nine years</span></figcaption></figure>
+        <figure class="me"><img src="img/roh.jpg" alt="Roheeni Bhana, the business analyst behind Plan First Studio" loading="lazy" width="720" height="720"><figcaption><b>Roheeni Bhana</b><span>Technical business analyst, nine years</span></figcaption></figure>
       </div>
       <div class="r">
-        <p class="first">I'm a business analyst, with nine years in the job. My job is to work out how your business really runs: video calls with the people doing the work, watching how they spend their day, listening to your calls and going through your numbers. I find what's really broken, not what looks broken from the owner's chair.</p>
+        <p class="first">I'm a technical business analyst, with nine years in the job. My job is to work out how your business really runs: video calls with the people doing the work, watching how they spend their day, listening to your calls and going through your numbers. I find what's really broken, not what looks broken from the owner's chair.</p>
         <p>Then I plan the fix and build it into one app on your own accounts, using modern tools to do in weeks what used to take a dev team months. Everything in one place, so you can trace any quote request from the first message to the signed job. Agencies sell you tactics. I work out what's worth building, then build it.</p>
         <p class="quote">I'll tell you when your idea won't work.<br><span>Then I'll show you what will.</span></p>
         <div class="grid3b who-case"><div class="case"><p class="k">Home services owner</p><h3>"We need a marketing director."</h3><p><strong>I said:</strong> no. A business your size isn't ready to carry one. You don't need a marketing director. You need a better system.</p></div></div>
@@ -803,7 +841,7 @@
       <details id="diy"><summary>Can't I just build a bot with ChatGPT or Grok?</summary><p>You can, and plenty of trade owners are. I keep seeing them in Facebook groups asking why the AI bill is so high. A bot without a plan answers fast and gets it wrong. I start with where your quotes go cold. Then I build something that checks your job app, phones and texts before it messages a customer, and only spends when something has changed. It runs on your own accounts, so you see every bill. Already built one? <a href="#botcheck">Get a free 30-minute bot check</a>.</p></details>
       <details><summary>What if it texts a customer something wrong?</summary><p>Each part can run in preview (it shows you and sends nothing), approve (your team signs off each text) or live. It checks your job app, texts and calls again right before it sends, honours STOP, and if it can't read something it holds the text for a person instead of guessing.</p></details>
       <details><summary>We're swamped.</summary><p>I need about four hours of your team's time at the start of the build. After that I build and you carry on.</p></details>
-      <details><summary>What does the $5,000 cover?</summary><p>The entire setup (accounts, database, hosting, AI, connections and your own app) and your first job automated, with a written scope agreed before I start. I work out where the time and the jobs are lost in the problem we picked, build the fix and put it live on your own accounts. If the interviews and audit show the job is bigger than that scope, I tell you before I build. The extra work is a separate build at the same fixed price, and nothing is added without your OK.</p></details>
+      <details><summary>What does the $5,000 cover?</summary><p>The whole setup (every account, every connection, the AI and your own app) and your first job automated, with a written scope agreed before I start. I work out where the time and the jobs are lost in the problem we picked, build the fix and put it live on your own accounts. If the interviews and audit show the job is bigger than that scope, I tell you before I build. The extra work is a separate build at the same fixed price, and nothing is added without your OK.</p></details>
       <details><summary>What will the AI cost to run?</summary><p>It depends on how busy you are. The written plan at the start of your build gives an estimate for your business, before anything is switched on. You pay the AI provider directly, at cost, on your own account, with a spending limit you set.</p></details>
     </div>
     <div class="cta-row"><a class="btn" href="#apply">Get it built</a><span class="hint">Questions? Put them in the form and I'll answer them.</span></div>
