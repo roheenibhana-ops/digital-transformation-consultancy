@@ -335,7 +335,7 @@
   .picks li{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
   .picks b{display:block;font-size:19px;margin-bottom:4px}
   .picks span{color:var(--muted);font-size:16px}
-  .deal{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:2px solid var(--amber);border-radius:24px;overflow:hidden;background:var(--panel)}
+  .deal{display:grid;grid-template-columns:minmax(0,1fr);border:2px solid var(--amber);border-radius:24px;overflow:hidden;background:var(--panel)}
   .deal .pr{background:var(--amber);color:var(--ink);padding:44px 40px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
   .deal .pr p{color:var(--ink);margin:0}
   .deal .k{font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:14px}
@@ -343,11 +343,14 @@
   .deal .fx{font-weight:700;font-size:19px}
   .deal .btn{margin:24px 0 16px}
   .deal .pr .fine{font-size:16px}
-  .deal .inc{list-style:none;margin:0;padding:36px 40px;display:grid;gap:16px;align-content:center}
+  .deal .incw{padding:36px 40px}
+  .deal .incw h3{font-size:34px;margin:0 0 18px}
+  .deal .inc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 36px}
+  .deal .not{margin:20px 0 0;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:16px}
   .deal .inc li{position:relative;padding-left:34px;color:var(--muted);font-size:17px}
   .deal .inc b{color:var(--text)}
   .deal .inc li::before{content:"";position:absolute;left:4px;top:4px;width:8px;height:15px;border:solid var(--amber);border-width:0 3px 3px 0;transform:rotate(45deg)}
-  @media (max-width:900px){.offer{padding:64px 0 24px}.picks{grid-template-columns:1fr 1fr}.deal{grid-template-columns:1fr}.deal .pr,.deal .inc{padding:30px 24px}}
+  @media (max-width:900px){.offer{padding:64px 0 24px}.picks{grid-template-columns:1fr 1fr}.deal .inc{grid-template-columns:minmax(0,1fr)}.deal .pr,.deal .incw{padding:30px 24px}}
   @media (max-width:560px){.picks{grid-template-columns:1fr;gap:10px}.picks li{padding:16px 18px}}
   .steps3{padding:96px 0}
   .steps3 h2{margin-bottom:40px}
@@ -500,20 +503,31 @@
     </ul>
     <div class="deal">
       <div class="pr">
-        <p class="k">One build</p>
+        <p class="k">The whole setup, plus your first job</p>
         <div class="amt">$5,000</div>
         <p class="fx">Fixed. Agreed in writing before I start.</p>
         <a class="btn dark" href="#apply">Get it built</a>
-        <p class="fine">Want the next job done too? Same fixed price. From $1,500 a month keeps it all running.</p>
+        <p class="fine">The foundation is done once. Each job you add after that is a new build at the same fixed price. From $1,500 a month keeps it all running.</p>
       </div>
-      <ul class="inc">
-        <li><b>I talk to your crew and office</b> and find out how the work really gets done.</li>
-        <li><b>A full check of your tools and numbers,</b> so I fix the real problem.</li>
-        <li><b>A written plan you sign off</b> before I build. Yours to keep.</li>
-        <li><b>The build itself,</b> made for how you work and connected to the apps you already use.</li>
-        <li><b>Nothing sends without your say.</b> Watch it first, then approve each text, then let it run.</li>
-        <li><b>Your accounts, your data.</b> No markup on software, and your own spending limit on the AI.</li>
-      </ul>
+      <div class="incw">
+        <h3>Everything you get</h3>
+        <ul class="inc">
+          <li><b>The entire infrastructure, set up for you.</b> Accounts, database, hosting, AI and connections, all in your name.</li>
+          <li><b>Your own app, built out.</b> One dashboard where you see it work, approve things and switch parts on or off.</li>
+          <li><b>Your choice of AI.</b> Claude, ChatGPT, Grok or another. I'll tell you which one suits the job and the budget.</li>
+          <li><b>Your first job automated, start to finish.</b> The one you picked, built for how you work.</li>
+          <li><b>Time with your crew and office.</b> I find out how the work really gets done.</li>
+          <li><b>A full check of your tools and numbers,</b> so I fix the real problem.</li>
+          <li><b>A written plan you sign off</b> before I build. Yours to keep.</li>
+          <li><b>Connected to the apps you already use,</b> like your CRM, job app and phones, as long as they can connect.</li>
+          <li><b>Safety checks before every text.</b> It looks again before it sends, honours STOP, and asks a person when it isn't sure.</li>
+          <li><b>You stay in control.</b> Watch it first, then approve each text, then let it run.</li>
+          <li><b>No runaway AI bill.</b> Your own spending limit, and a small AI for small jobs.</li>
+          <li><b>Tested on your real jobs</b> before it goes live.</li>
+          <li><b>Your accounts, your data.</b> You see every part of it, and nothing is locked to me.</li>
+        </ul>
+        <p class="not">Not included: your AI and software fees. You pay those direct, at cost, with no markup from me.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -789,7 +803,7 @@
       <details id="diy"><summary>Can't I just build a bot with ChatGPT or Grok?</summary><p>You can, and plenty of trade owners are. I keep seeing them in Facebook groups asking why the AI bill is so high. A bot without a plan answers fast and gets it wrong. I start with where your quotes go cold. Then I build something that checks your job app, phones and texts before it messages a customer, and only spends when something has changed. It runs on your own accounts, so you see every bill. Already built one? <a href="#botcheck">Get a free 30-minute bot check</a>.</p></details>
       <details><summary>What if it texts a customer something wrong?</summary><p>Each part can run in preview (it shows you and sends nothing), approve (your team signs off each text) or live. It checks your job app, texts and calls again right before it sends, honours STOP, and if it can't read something it holds the text for a person instead of guessing.</p></details>
       <details><summary>We're swamped.</summary><p>I need about four hours of your team's time at the start of the build. After that I build and you carry on.</p></details>
-      <details><summary>What does the $5,000 cover?</summary><p>One build with a written scope, agreed before I start: I work out where the time and the jobs are lost in the problem we picked, build the fix and put it live on your own accounts. If the interviews and audit show the job is bigger than that scope, I tell you before I build. The extra work is a separate build at the same fixed price, and nothing is added without your OK.</p></details>
+      <details><summary>What does the $5,000 cover?</summary><p>The entire setup (accounts, database, hosting, AI, connections and your own app) and your first job automated, with a written scope agreed before I start. I work out where the time and the jobs are lost in the problem we picked, build the fix and put it live on your own accounts. If the interviews and audit show the job is bigger than that scope, I tell you before I build. The extra work is a separate build at the same fixed price, and nothing is added without your OK.</p></details>
       <details><summary>What will the AI cost to run?</summary><p>It depends on how busy you are. The written plan at the start of your build gives an estimate for your business, before anything is switched on. You pay the AI provider directly, at cost, on your own account, with a spending limit you set.</p></details>
     </div>
     <div class="cta-row"><a class="btn" href="#apply">Get it built</a><span class="hint">Questions? Put them in the form and I'll answer them.</span></div>
