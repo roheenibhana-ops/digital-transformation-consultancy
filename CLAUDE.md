@@ -23,7 +23,7 @@ Static two-page funnel for a digital transformation consultant. It sells a $1,00
 
 ## The offer now (owner, 2026-12-26; wins over anything older below)
 
-The offer is **the plan: $1,000 fixed**. The owner: "before you let a bunch of bots loose", "all these tradies are using Grok, they can feed it my plan", "if they're scared to use Grok or really want to do it well I can build it out later", "AI will only give you what you ask, it's not going to come up with the ideas for you".
+The offer is **the plan: $1,000 fixed**. The owner: "before you let a bunch of bots loose", "all these tradies are using Grok, they can feed it my plan", "I can build it out later", "AI will only give you what you ask, it's not going to come up with the ideas for you".
 
 1. Free 30-minute fit call.
 2. The plan, $1,000: about four hours with the owner and crew, then how a job goes through the business, where time and money are lost, what to fix first, the rules, what the bot checks before it texts, when it asks a person, which apps connect, which AI and its rough monthly cost and limit, the first job written out step by step to paste into Grok, ChatGPT or Claude, what to test, and a call to go through it. Don't like it? Money back within 7 days of getting it (they can't use the plan after a refund). Otherwise it is theirs to use for their own business.
@@ -31,6 +31,8 @@ The offer is **the plan: $1,000 fixed**. The owner: "before you let a bunch of b
 4. Optional upkeep from $1,500 a month.
 
 This replaces "$5,000 fixed", "Don't like the plan? Pay nothing", the $2,500 keep the plan price, and the rule against saying the plan is theirs.
+
+Always name all three: Grok, Claude or ChatGPT. Never say the customer is scared (owner, 2026-12-26: "I don't think they're scared. But if you want a long term sustainable process with the best implementation plan then get me to do the plan, minimum").
 
 Voice (owner, 2026-12-26: "no, you put AI talk in there"): write how the owner talks. Short, plain, a bit blunt. No clever product names (it is just "the plan"), no slogans in threes, no "not X, but Y".
 
