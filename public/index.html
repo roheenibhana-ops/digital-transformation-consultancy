@@ -543,6 +543,19 @@
   .deal .gu .fk.y{background:var(--ink);color:#fff}
   .deal .gu .fk.n{background:none;box-shadow:inset 0 0 0 2px var(--ink)}
   .deal .gu .fs{font-size:15px}
+  .deal .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px 44px;align-items:center}
+  .deal .two .pl .btn{margin:22px 0 14px}
+  .deal .pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-self:stretch;grid-template-rows:auto 1fr}
+  .deal .pick .pickh{grid-column:1/-1;max-width:none;font-family:"Bebas Neue",sans-serif;font-size:34px;line-height:1.05}
+  .deal .pc{background:var(--ink);color:#fff;border-radius:18px;padding:24px 22px;display:flex;flex-direction:column;gap:8px}
+  .deal .pc .ic{width:40px;height:40px;color:var(--amber);margin-bottom:6px}
+  .deal .pc b{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:32px;line-height:1.05}
+  .deal .pc span{color:var(--soft);font-size:17px;line-height:1.4}
+  .deal .pc em{font-style:normal;font-weight:700;font-size:20px;color:var(--amber);margin-top:auto;padding-top:10px}
+  .deal .back{grid-column:1/-1;border-top:2px solid var(--ink);padding-top:20px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}
+  .deal .back b{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:34px;line-height:1.05}
+  @media (max-width:860px){.deal .two{grid-template-columns:minmax(0,1fr)}}
+  @media (max-width:480px){.deal .pc{padding:18px 14px}.deal .pc b{font-size:27px}.deal .pc span{font-size:15px}.deal .pc em{font-size:17px}}
   .tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
   .tiles li{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:20px 18px;display:flex;flex-direction:column;gap:12px;font-size:17px;line-height:1.25}
   .tiles .ic,.path .ic,.base3 .ic{width:32px;height:32px;color:var(--amber)}
@@ -678,19 +691,24 @@
     <h2 class="big" style="margin-bottom:10px">Don't build without a plan.</h2>
     <p style="margin:0 0 28px;color:var(--muted)">Want it to still work next year? Get me to do the plan, minimum.</p>
     <div class="deal">
-      <div class="pr">
-        <p class="k">The plan</p>
-        <div class="amt">$1,000</div>
-        <p class="fx">Fixed. Agreed in writing before I start.</p>
-        <div class="gu"><b>Then you pick.</b>
-          <div class="fork"><span class="fk">You get the plan</span><i aria-hidden="true">&rarr;</i><div><span class="fk y">Give it to Grok, Claude or ChatGPT</span><span class="fk y">Or I build it, now or later. $4,000 more</span></div></div>
-          <span class="fs"><b>Don't like the plan? Get your $1,000 back.</b> Tell me within 7 days of getting it.</span></div>
-        <a class="btn dark" href="#apply">Get my plan</a>
-        <p class="fine">We have a free 30-minute call first. If you don't need a plan I'll tell you.</p>
+      <div class="pr two">
+        <div class="pl">
+          <p class="k">The plan</p>
+          <div class="amt">$1,000</div>
+          <p class="fx">Fixed. Agreed in writing before I start.</p>
+          <a class="btn dark" href="#apply">Get my plan</a>
+          <p class="fine">Free 30-minute call first. If you don't need a plan I'll tell you.</p>
+        </div>
+        <div class="pick">
+          <p class="pickh">You get the plan. Then you pick.</p>
+          <div class="pc"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4zM8 9h8M8 12h5"/></svg><b>Do it yourself</b><span>Give it to Grok, Claude or ChatGPT.</span><em>$0 more</em></div>
+          <div class="pc"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6a4 4 0 015-1l-3 3 1 2 2 0 2-3a5 5 0 01-7 6l-7 7-3-3 7-7a4 4 0 013-4z"/></svg><b>I build it</b><span>Straight away or later on.</span><em>$4,000 more</em></div>
+        </div>
+        <div class="back"><b>Don't like the plan? Get your $1,000 back.</b><span>Tell me within 7 days of getting it.</span></div>
       </div>
       <div class="incw">
         <h3>What's in it</h3>
-        <ul class="tiles"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/></svg><b>How your jobs really run</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 7 6 11a6 6 0 01-12 0c0-4 6-11 6-11z"/></svg><b>Where the money leaks</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8 9h8M8 13h8M8 17h5"/></svg><b>Rules your bot must follow</b></li></ul>
+        <ul class="tiles"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/></svg><b>How your jobs really run</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 7 6 11a6 6 0 01-12 0c0-4 6-11 6-11z"/></svg><b>Where the money leaks</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8 9h8M8 13h8M8 17h5"/></svg><b>Rules your bot must follow</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l2 2 3-4M4 16l2 2 3-4M12 7h8M12 17h8"/></svg><b>Your first job, step by step</b></li></ul>
         <details class="more"><summary>See the full list</summary>
         <ul class="inc">
           <li><b>How a job goes through your business,</b> from the first call to getting paid.</li>
