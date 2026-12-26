@@ -96,7 +96,7 @@ Three bot check carousel drafts ("Built your own bot?", "It texted the wrong thi
 
 ## Paid ads (Dec 2026)
 
-Three static ads around the real AI bill are drafted for January (two bills, who needed a call, free bot check). They link to `/?utm_...#bill` and `#botcheck`, so keep both ids on the page. The lead alert email shows the campaign and the ad from the utm tags. In ads, always say the $5,000 is the full setup plus the first job, never several jobs, and keep "the two do different jobs" next to the $750 figure. No spend or launch without the owner's yes.
+Three static ads around the real AI bill are drafted for January (two bills, who needed a call, free bot check). They link to `/?utm_...#bill` and `#botcheck`, so keep both ids on the page. The lead alert email shows the campaign and the ad from the utm tags. The ads sell the $1,000 plan (owner, 2026-12-26); any $4,000 build is the full setup plus the first job, never several jobs. Keep "the two do different jobs" next to the $750 figure. No spend or launch without the owner's yes.
 
 ## Open TODOs
 
