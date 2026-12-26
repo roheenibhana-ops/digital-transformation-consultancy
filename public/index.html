@@ -590,7 +590,7 @@
   .bill2 .hd span{color:#4ADE80}
   .bars2{display:grid;gap:16px;margin:20px 0 34px}
   .br p{margin:0 0 6px;font-weight:600}.br em{font-style:normal;color:var(--muted);font-weight:400;margin-left:8px}
-  .tr{display:flex;align-items:center;gap:14px;padding-right:150px;position:relative}
+  .tr{display:flex;align-items:center;gap:14px;padding-right:160px;position:relative}
   .tr i{display:block;height:44px;width:var(--w);min-width:8px;border-radius:8px;background:#4ADE80;flex:none;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
   .tr i.old{background:#FF6B6B}.tr b{font:400 38px/1 "Bebas Neue",sans-serif;white-space:nowrap}
   .fun{display:grid;grid-template-columns:minmax(0,1.2fr) auto minmax(0,1fr);gap:0;align-items:stretch}
@@ -600,7 +600,8 @@
   .fout span{flex-direction:column;gap:2px;padding:14px 18px}.fout b{font-size:44px}.fout .g b{color:#4ADE80}
   .fmid{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;width:210px;margin:0 14px;padding:20px 30px 20px 24px;text-align:center;background:var(--amber);color:var(--ink);clip-path:polygon(0 0,100% 22%,100% 78%,0 100%);line-height:1.2}
   .story .cap{color:var(--text);font-weight:600;margin:0 0 12px;font-size:16px}
-  .b2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;margin:34px 0 18px}
+  .b2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center;margin:18px 0 30px}
+  .b2 .bars2{margin:0}.bill2 .fun{margin-bottom:24px}
   .b2 img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
   .gauge p{margin:0}.gt{height:28px;border-radius:999px;background:var(--bg);border:1px solid var(--line2);overflow:hidden;margin:16px 0 8px}
   .gt i{display:block;height:100%;width:var(--w);background:#4ADE80;border-radius:999px;transition:width 1.2s .2s cubic-bezier(.2,.8,.2,1)}
@@ -801,18 +802,18 @@
       <div class="story bill2 vz" id="bill" style="scroll-margin-top:20px">
         <p class="k">A real bill</p>
         <h4 class="hd">23 days of AI. <span>$43.90.</span></h4>
+        <div class="b2">
         <div class="bars2">
           <div class="br"><p>Old texting tool's AI <em>5 days</em></p><div class="tr"><i class="old" style="--w:100%"></i><b>About $750</b></div></div>
           <div class="br"><p>The new app's AI <em>23 days</em></p><div class="tr"><i class="new" style="--w:5.9%"></i><b>$43.90</b></div></div>
+        </div>
+          <a href="img/ai-bill.jpg" target="_blank" rel="noopener"><img src="img/ai-bill.jpg" width="1500" height="794" loading="lazy" alt="AI provider cost page showing a total cost of $43.90, with a daily cost chart from November 24 to December 16"></a>
         </div>
         <p class="cap">One job from that bill: finding customers who needed a call.</p>
         <div class="fun">
           <div class="fin"><span><b>69,294</b>texts</span><span><b>18,908</b>call records</span><span><b>6,079</b>chats</span></div>
           <div class="fmid"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V8a4 4 0 018 0v3"/></svg><b>Set rules sort the pile</b></div>
           <div class="fout"><span><b>1,985</b>conversations AI read</span><span class="g"><b>$6.50</b>about, in 76 minutes</span></div>
-        </div>
-        <div class="b2" style="display:block;max-width:640px">
-          <a href="img/ai-bill.jpg" target="_blank" rel="noopener"><img src="img/ai-bill.jpg" width="1500" height="794" loading="lazy" alt="AI provider cost page showing a total cost of $43.90, with a daily cost chart from November 24 to December 16"></a>
         </div>
         <p class="fn">AI cost only, November 24 to December 16. The build and other software are separate. The old tool and the new app do different jobs, and your bill depends on how busy you are.</p>
       </div>
