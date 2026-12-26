@@ -4,7 +4,7 @@ Static two-page funnel for a digital transformation consultant. It sells a $1,00
 
 ## Files
 
-- `public/index.html`: landing page: leak calculator, "Get it built" application form (self-contained: inline CSS and JS)
+- `public/index.html`: landing page: plan vs no plan video, the $1,000 plan, application form (self-contained: inline CSS and JS)
 - `public/scorecard.html`: the 11-question Leak Scorecard; collects name and email, then shows a score out of 100 and the top three leaks
 - `public/privacy.html` and `public/terms.html`: plain-English privacy policy and terms, linked from the footers. Contact email info@planfirststudio.com; governing law is worded generically
 - `public/robots.txt`, `public/sitemap.xml`, `public/img/og.png`: crawl hints and the social share image (LinkedIn link previews). Canonical and Open Graph tags point at planfirststudio.com
@@ -35,6 +35,10 @@ This replaces "$5,000 fixed", "Don't like the plan? Pay nothing", the $2,500 kee
 Always name all three: Grok, Claude or ChatGPT. Never say the customer is scared (owner, 2026-12-26: "I don't think they're scared. But if you want a long term sustainable process with the best implementation plan then get me to do the plan, minimum").
 
 Voice (owner, 2026-12-26: "no, you put AI talk in there"): write how the owner talks. Short, plain, a bit blunt. No clever product names (it is just "the plan"), no slogans in threes, no "not X, but Y".
+
+Page order (owner, 2026-12-26: "remove some of the unnecessary stuff"): hero, the plan vs no plan video (`#vid`, right under "Don't build without a plan."), the $1,000 panel, what are you sick of, the app hub, why me and the bill, form, a real plan (`#packages`), three demo cards, 3-minute check, bot check, logos, proof, who, FAQ, last call. Cut: the leak calculator, the three steps, four of the seven demo cards (the video shows them), the quote simulator screenshot, the Claude Max note, six of the swap rows. Do not add them back unless asked.
+
+Video: `public/img/plan-wide.mp4` (16:9) and `plan-tall.mp4` (4:5, phones and Instagram), 35 seconds, no sound, made up data labelled "Demo data". Loaded whole as a blob because iPhones will not stream a video from a host that ignores byte ranges.
 
 ## Older notes on the offer (background)
 

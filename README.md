@@ -2,7 +2,7 @@
 
 Static site on Cloudflare (Workers with static assets), deployed from this repo. No build step.
 
-- `public/index.html`: landing page (leak calculator, application form)
+- `public/index.html`: landing page (plan video, offer, application form)
 - `public/scorecard.html`: the Leak Scorecard
 - `public/thanks.html`: thank-you and booking page (placeholder embed)
 - `public/privacy.html`, `public/terms.html`: legal pages linked from the footers

@@ -543,6 +543,14 @@
   .deal .gu .fk.y{background:var(--ink);color:#fff}
   .deal .gu .fk.n{background:none;box-shadow:inset 0 0 0 2px var(--ink)}
   .deal .gu .fs{font-size:15px}
+  .vid{position:relative;aspect-ratio:16/9;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--panel)}
+  .vid video{width:100%;height:100%;display:block;object-fit:cover}
+  .vid button{position:absolute;left:16px;bottom:16px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(11,12,15,.8);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
+  .vid button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+  .vid svg{width:24px;height:24px;fill:currentColor}.vid .pa,.vid.on .pl{display:none}.vid.on .pa{display:block}
+  .vid:not(.on) button{left:50%;bottom:50%;transform:translate(-50%,50%);width:76px;height:76px;background:var(--amber);color:var(--ink)}.vid:not(.on) svg{width:36px;height:36px}
+  .vidn{margin:12px 0 36px;color:var(--dim);font-size:15px}
+  @media (max-width:700px){.vid{aspect-ratio:4/5;border-radius:18px}}
   .deal .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px 44px;align-items:center}
   .deal .two .pl .btn{margin:22px 0 14px}
   .deal .pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-self:stretch;grid-template-rows:auto 1fr}
@@ -690,6 +698,11 @@
     <p class="eyebrow">The offer</p>
     <h2 class="big" style="margin-bottom:10px">Don't build without a plan.</h2>
     <p style="margin:0 0 28px;color:var(--muted)">Want it to still work next year? Get me to do the plan, minimum.</p>
+    <div class="vid" id="vid">
+      <video id="planVid" muted loop playsinline preload="none" aria-label="Demo. No plan: bots text customers the wrong thing and the AI bill climbs. With a plan: agents answer texts, plan the route, read the crew's paper card and show which ads bring in jobs."></video>
+      <button type="button" id="vidBtn" aria-label="Play video"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pl" d="M8 5l11 7-11 7z"/><path class="pa" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+    </div>
+    <p class="vidn">Demo screens, made up data. Yours gets built around your business.</p>
     <div class="deal">
       <div class="pr two">
         <div class="pl">
@@ -702,7 +715,7 @@
         <div class="pick">
           <p class="pickh">You get the plan. Then you pick.</p>
           <div class="pc"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4zM8 9h8M8 12h5"/></svg><b>Do it yourself</b><span>Give it to Grok, Claude or ChatGPT.</span><em>$0 more</em></div>
-          <div class="pc"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6a4 4 0 015-1l-3 3 1 2 2 0 2-3a5 5 0 01-7 6l-7 7-3-3 7-7a4 4 0 013-4z"/></svg><b>I build it</b><span>Straight away or later on.</span><em>$4,000 more</em></div>
+          <div class="pc"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6a4 4 0 015-1l-3 3 1 2 2 0 2-3a5 5 0 01-7 6l-7 7-3-3 7-7a4 4 0 013-4z"/></svg><b>I build it</b><span>Straight away or later on. I can look after it too, from $1,500 a month.</span><em>$4,000 more</em></div>
         </div>
         <div class="back"><b>Don't like the plan? Get your $1,000 back.</b><span>Tell me within 7 days of getting it.</span></div>
       </div>
@@ -723,7 +736,7 @@
           <li><b>What to test</b> before you let it near a customer.</li>
           <li><b>A call to go through it all with you.</b></li>
         </ul>
-        <p class="not">I'll need about four hours with you and your team.</p>
+        <p class="not">I'll need about four hours with you and your team. Use the plan for your own business as long as you like.</p>
         </details>
         <p class="not">Doesn't include building it. You pay for your own AI and apps, and I don't add anything on top.</p>
         <div class="cta-row"><a class="btn" href="#apply">Get my plan for $1,000</a></div>
@@ -736,16 +749,10 @@
       <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4z"/></svg>Chasing quiet quotes</p><p class="yes"><span class="vh">With AI: </span>Followed up for you</p></div>
       <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-3 2a12 12 0 005 5l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 6a2 2 0 012-2z"/></svg>Leads missed on the roof</p><p class="yes"><span class="vh">With AI: </span>Answered in minutes</p></div>
       <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>Juggling the schedule</p><p class="yes"><span class="vh">With AI: </span>Booked by route and weather</p></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17V11a6 6 0 0112 0v6l2 2H4zM10 21h4"/></svg>Texting every customer</p><p class="yes"><span class="vh">With AI: </span>Told their day for you</p></div>
       <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.500"/></svg>Chasing crew paperwork</p><p class="yes"><span class="vh">With AI: </span>Read from their photos</p></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8h12v12H8zM4 16V4h12"/></svg>Typing it in three apps</p><p class="yes"><span class="vh">With AI: </span>Typed once</p></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9a4 4 0 018-1.500A4 4 0 0120 9c0 6-8 11-8 11z"/></svg>Thinking up posts</p><p class="yes"><span class="vh">With AI: </span>Written from job photos</p></div>
       <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.500"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M16 5a3.500 3.500 0 010 6.500M18 14c2 1 3 3 3 6"/></svg>Unhappy, and you hear too late</p><p class="yes"><span class="vh">With AI: </span>Flagged so you call first</p></div>
       <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-7M12 20V5M19 20V10"/></svg>Guessing where ads pay</p><p class="yes"><span class="vh">With AI: </span>See what brings in revenue</p></div>
       <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6a4 4 0 015-1l-3 3 1 2 2 0 2-3a5 5 0 01-7 6l-7 7-3-3 7-7a4 4 0 013-4z"/></svg>Hiring more office staff</p><p class="yes"><span class="vh">With AI: </span>Save money on staff</p></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M15 9c-1-1.500-6-1.500-6 .8S15 11.500 15 14s-5 2.200-6 .5M12 6v12"/></svg>Burning AI credits</p><p class="yes"><span class="vh">With AI: </span>Stops at your limit</p></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V8a4 4 0 018 0v3"/></svg>AI making things up</p><p class="yes"><span class="vh">With AI: </span>Your rules locked in</p></div>
-      <div class="sr"><p class="no"><span class="vh">Now: </span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v12H3zM9 21h6M7 13l3-3 3 2 4-4"/></svg>Waiting for month end</p><p class="yes"><span class="vh">With AI: </span>Your numbers, live</p></div>
     </div>
     <div class="cta-row pk"><a class="btn" href="#apply">Take this off my plate</a><span class="hint">Start with one. Add the rest later.</span></div>
     <div class="knows vz">
@@ -804,11 +811,10 @@
           <div class="fmid"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V8a4 4 0 018 0v3"/></svg><b>Set rules sort the pile</b></div>
           <div class="fout"><span><b>1,985</b>conversations AI read</span><span class="g"><b>$6.50</b>about, in 76 minutes</span></div>
         </div>
-        <div class="b2">
-          <div class="gauge"><p><b>Already pay for Claude Max?</b> It comes with $100 of this AI credit a month.</p><div class="gt"><i style="--w:57%"></i></div><p class="gl"><span>This app, about $57 a month</span><span>$100</span></p><p class="fit">All of it fits.</p></div>
+        <div class="b2" style="display:block;max-width:640px">
           <a href="img/ai-bill.jpg" target="_blank" rel="noopener"><img src="img/ai-bill.jpg" width="1500" height="794" loading="lazy" alt="AI provider cost page showing a total cost of $43.90, with a daily cost chart from November 24 to December 16"></a>
         </div>
-        <p class="fn">AI cost only, November 24 to December 16. The build and other software are separate. The old tool and the new app do different jobs, and your bill depends on how busy you are. Claude Max credit as of December 2026: you have to claim it, and it can change.</p>
+        <p class="fn">AI cost only, November 24 to December 16. The build and other software are separate. The old tool and the new app do different jobs, and your bill depends on how busy you are.</p>
       </div>
       <div class="cta-row c"><a class="btn" href="#apply">Build mine right</a></div>
     </div>
@@ -854,62 +860,42 @@
   </div>
 </section>
 
+<section class="steps3" id="packages">
+  <div class="wrap">
+    <div class="plan-keep">
+    <p class="eyebrow">What a plan looks like</p>
+    <h2 class="big">Here's a real one.</h2>
+    <p class="p">I did this for Santa's Lights.</p>
+    <div class="boards">
+      <div class="board" aria-label="Leak map from a real plan">
+        <div class="bh"><h4>What's leaking</h4><span>From a real plan</span></div>
+        <div class="lk"><div class="r">1</div><div><b>Paid ads: 205 leads → 3 jobs</b></div></div>
+        <div class="lk"><div class="r">2</div><div><b>146 open quotes going cold</b></div></div>
+        <div class="lk"><div class="r">3</div><div><b>About $750 in 5 days in software fees</b></div></div>
+        <div class="lk"><div class="r">4</div><div><b>Paying a middleman to connect two apps</b></div></div>
+        <div class="lk"><div class="r">5</div><div><b>A slow website that's hard to change</b></div></div>
+      </div>
+      <div class="board" aria-label="Build plan from a real plan">
+        <div class="bh"><h4>The build plan</h4><span>In order, one step at a time</span></div>
+        <div class="ph"><div class="t">1 · Move the website off the old platform</div></div>
+        <div class="ph"><div class="t">2 · Stop paying the middleman</div></div>
+        <div class="ph"><div class="t">3 · Live scoreboard: which ads make money</div></div>
+        <div class="ph"><div class="t">4 · Automatic replies, for cents</div></div>
+        <div class="ph"><div class="t">5 · Marketing helpers</div></div>
+      </div>
+    </div>
+    </div>
+    <div class="cta-row c"><a class="btn" href="#apply">Get my plan</a></div>
+  </div>
+</section>
 <section class="jobs" id="jobs">
   <div class="wrap">
     <p class="eyebrow">See it work</p>
-    <h2 class="big" id="flow-h">From one text to a finished job.</h2>
+    <h2 class="big" id="flow-h">More of what it can do.</h2>
     <section class="stack" id="flow" aria-labelledby="flow-h">
-      <div class="stk-head"><p>All of it runs today for a Sacramento gutter and Christmas lights company. Names and jobs shown are examples.</p></div>
-      <article class="stk c1" style="--i:0">
-        <div class="stk-t"><p class="stk-k"><span>1</span>Quote request</p><h4>Answered in 5 minutes when the team is busy.</h4></div>
-        <div class="stk-m"><div class="mk mk-thread">
-  <div class="mk-h"><b>Mike R.</b><span>Text · example</span></div>
-  <div class="bub b-in rv" style="--d:0">Hi, how much for a gutter clean? It's a two story.<i>7:12pm</i></div>
-  <div class="bub b-out rv" style="--d:1">Hi Mike, thanks for getting in touch! Are there gutter guards on at the moment?<i>7:17pm</i></div>
-  <div class="bub b-in rv" style="--d:2">No guards. About 4 downspouts.<i>7:20pm</i></div>
-  <div class="typing rv" style="--d:3"><span></span><span></span><span></span></div>
-  <span class="mchip am p-tr rv" style="--d:4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Answered in 5 min</span>
-  <span class="mchip  p-bl rv" style="--d:5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Checked Jobber, Quo and GoHighLevel</span>
-</div></div>
-      </article>
-      <article class="stk c2" style="--i:1">
-        <div class="stk-t"><p class="stk-k"><span>2</span>Draft quote</p><h4>The quote builds itself from your price book.</h4></div>
-        <div class="stk-m"><div class="mk mk-quote">
-  <div class="mk-h"><b>Quote #1042</b><span class="tag tag-dr">Draft</span></div>
-  <p class="mk-sub">Mike R. · Elk Grove · example</p>
-  <div class="ql rv" style="--d:0"><span>Gutter cleaning</span><b>$249</b></div>
-  <div class="ql rv" style="--d:1"><span>Clog Hog downspout filters × 4</span><b>$240</b></div>
-  <div class="ql opt rv" style="--d:2"><span><i class="box"></i>Option: thorough hand clean</span><b>+$200</b></div>
-  <div class="qt rv" style="--d:3"><span>Total</span><b>$489</b></div>
-  <div class="qbar rv" style="--d:4">Waiting for the office to check and send</div>
-  <span class="mchip am p-tr rv" style="--d:5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>From your price book</span>
-</div></div>
-      </article>
-      <article class="stk c3" style="--i:2">
-        <div class="stk-t"><p class="stk-k"><span>3</span>Scheduling</p><h4>Booked by route, around the weather.</h4></div>
-        <div class="stk-m"><div class="mk mk-day">
-  <div class="mk-h"><b>Tue 12 Jan</b><span>One crew · example</span></div>
-  <svg class="map" viewBox="0 0 400 170" role="img" aria-label="Example route map: the shop, then an install in Rancho Cordova, then two jobs in Folsom">
-    <rect width="400" height="170" rx="12" fill="#E4EBDD"/>
-    <path d="M0 140 C 80 120, 120 150, 200 128 S 330 96, 400 104" fill="none" stroke="#B9D4EA" stroke-width="10" stroke-linecap="round"/>
-    <path d="M0 96 H400 M120 0 V170 M260 0 V170 M0 40 C120 52 240 30 400 44" fill="none" stroke="#fff" stroke-width="6"/>
-    <path d="M0 96 H400 M120 0 V170 M260 0 V170" fill="none" stroke="#F2D58A" stroke-width="2"/>
-    <text x="24" y="160" class="mt">American River</text><text x="148" y="122" class="mt">Rancho Cordova</text><text x="292" y="30" class="mt">Folsom</text>
-    <path class="route" pathLength="1" d="M44 74 C 90 70, 120 96, 172 92 S 262 70, 300 58 S 336 74, 344 82" fill="none" stroke="#3B82F6" stroke-width="4" stroke-linecap="round" stroke-dasharray="1" stroke-dashoffset="0"/>
-    <g class="pin rv" style="--d:0"><rect x="26" y="60" width="36" height="26" rx="7" fill="#16181D"/><text x="44" y="78" class="pt">Shop</text></g>
-    <g class="pin rv" style="--d:2"><circle cx="172" cy="92" r="13" fill="#FFB020" stroke="#fff" stroke-width="3"/><text x="172" y="97" class="pn">1</text></g>
-    <g class="pin rv" style="--d:3"><circle cx="300" cy="58" r="13" fill="#FFB020" stroke="#fff" stroke-width="3"/><text x="300" y="63" class="pn">2</text></g>
-    <g class="pin rv" style="--d:4"><circle cx="344" cy="82" r="13" fill="#FFB020" stroke="#fff" stroke-width="3"/><text x="344" y="87" class="pn">3</text></g>
-  </svg>
-  <div class="dr rv" style="--d:5"><i><em class="rn">1</em>8:00</i><div><b>Gutter install</b><span>Rancho Cordova</span></div><em class="tag tag-am">Installs first</em></div>
-  <div class="dr rv" style="--d:6"><i><em class="rn">2</em>12:30</i><div><b>Gutter clean</b><span>Folsom · 9 min drive</span></div><em class="tag">Next nearest</em></div>
-  <div class="dr rv" style="--d:7"><i><em class="rn">3</em>2:00</i><div><b>Roof wash</b><span>Folsom · 4 min drive</span></div><em class="tag tag-gr">62°F · light wind</em></div>
-  <span class="mchip  p-tr rv" style="--d:8"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Customer texted their day</span>
-  <span class="mchip am p-bl rv" style="--d:9"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span class="c-lg">Rain Thursday? The team gets a heads up</span><span class="c-sh">Rain? The team is told</span></span>
-</div></div>
-      </article>
-      <article class="stk c4" style="--i:3">
-        <div class="stk-t"><p class="stk-k"><span>4</span>Crew card</p><h4>The crew knows what to bring.</h4></div>
+      <div class="stk-head"><p>All of this runs today for a Sacramento gutter and Christmas lights company. Names and jobs shown are examples.</p></div>
+      <article class="stk c4" style="--i:0">
+        <div class="stk-t"><p class="stk-k"><span>1</span>Crew card</p><h4>The crew knows what to bring.</h4></div>
         <div class="stk-m"><div class="mk mk-crew">
   <div class="mk-h"><b>Crew card</b><span>#1188 · example</span></div>
   <p class="mk-k">What to bring</p>
@@ -923,21 +909,8 @@
   <span class="mchip  p-bl rv" style="--d:6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Link on the job in Jobber</span>
 </div></div>
       </article>
-      <article class="stk c5" style="--i:4">
-        <div class="stk-t"><p class="stk-k"><span>5</span>Report card</p><h4>Photos and a few words become a report card.</h4></div>
-        <div class="stk-m"><div class="mk mk-report">
-  <div class="mk-h"><b>Health Report Card</b><span>Mike R. · example</span></div>
-  <div class="ph2 rv" style="--d:0"><img src="img/trades/gutters.jpg" alt="" loading="lazy"><img src="img/trades/roofing.jpg" alt="" loading="lazy"></div>
-  <div class="gr rv" style="--d:1"><span>Gutters</span><b class="g-a">A</b></div>
-  <div class="gr rv" style="--d:2"><span>Downspouts</span><b class="g-a">A</b></div>
-  <div class="gr rv" style="--d:3"><span>Roof · moss on the north side</span><b class="g-c">C</b></div>
-  <p class="mk-p rv" style="--d:4"><b>What we did today:</b> gutter cleaning</p>
-  <span class="mchip  p-tr rv" style="--d:5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Checked against the job</span>
-  <span class="mchip am p-bl rv" style="--d:6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Sent 4:12pm</span>
-</div></div>
-      </article>
-      <article class="stk c6" style="--i:5">
-        <div class="stk-t"><p class="stk-k"><span>6</span>Follow up</p><h4>Nobody goes cold.</h4><div class="stk-proof"><p class="pk">From the first build, its first three weeks</p><div class="pn"><span><b>47</b>report cards</span><span><b>33</b>draft quotes from them</span><span><b>4</b>approved so far, $3,130</span></div><p class="pf">Counted from the app's own records. Each quote is for work the crew spotted on the visit.</p></div></div>
+      <article class="stk c6" style="--i:1">
+        <div class="stk-t"><p class="stk-k"><span>2</span>Follow up</p><h4>Nobody goes cold.</h4><div class="stk-proof"><p class="pk">From the first build, its first three weeks</p><div class="pn"><span><b>47</b>report cards</span><span><b>33</b>draft quotes from them</span><span><b>4</b>approved so far, $3,130</span></div><p class="pf">Counted from the app's own records. Each quote is for work the crew spotted on the visit.</p></div></div>
         <div class="stk-m"><div class="mk mk-tl">
   <div class="mk-h"><b>Mike R.</b><span>After the visit · example</span></div>
   <div class="tl rv" style="--d:0"><i></i><div><b>Report card sent</b><span>Tue</span></div></div>
@@ -947,8 +920,8 @@
   <span class="mchip am p-tr rv" style="--d:4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Nobody goes cold</span>
 </div></div>
       </article>
-      <article class="stk c7" style="--i:6">
-        <div class="stk-t"><p class="stk-k"><span>7</span>Christmas lights</p><h4>Every takedown planned before New Year.</h4><div class="stk-proof"><p class="pk">Santa's Lights, this season</p><p class="pq">Three weeks of takedown stress, off the owner's plate.</p><p class="pf">Every home planned in one go, then kept right every evening as new installs and customer requests come in.</p></div></div>
+      <article class="stk c7" style="--i:2">
+        <div class="stk-t"><p class="stk-k"><span>3</span>Christmas lights</p><h4>Every takedown planned before New Year.</h4><div class="stk-proof"><p class="pk">Santa's Lights, this season</p><p class="pq">Three weeks of takedown stress, off the owner's plate.</p><p class="pf">Every home planned in one go, then kept right every evening as new installs and customer requests come in.</p></div></div>
         <div class="stk-m"><div class="mk mk-td">
   <div class="mk-h"><b>Takedown plan</b><span>24 days · Jan 2 to 29</span></div>
   <div class="dr rv" style="--d:0"><i>Jan 2</i><div><b>Serrano</b><span>El Dorado Hills · HOA</span></div><em class="tag tag-am">HOA: down by Jan 15</em></div>
@@ -966,28 +939,6 @@
   </div>
 </section>
 
-<section class="calc" id="calc">
-  <div class="wrap">
-    <div class="l">
-      <p class="eyebrow">Just one example</p>
-      <h2 class="big">How much are quote requests costing you?</h2>
-      <p class="hint">Move the sliders.</p>
-      <div class="sl"><label for="leads"><span>New quote requests a month</span><b id="v-leads">200</b></label><input id="leads" type="range" min="10" max="1000" step="10" value="200"></div>
-      <div class="sl"><label for="value"><span>Average job value</span><b id="v-value">$2,500</b></label><input id="value" type="range" min="200" max="20000" step="100" value="2500"></div>
-      <div class="sl"><label for="close"><span>How many you win when you answer fast and chase them</span><b id="v-close">30%</b></label><input id="close" type="range" min="5" max="60" step="1" value="30"></div>
-      <div class="sl"><label for="missed"><span>Quote requests that go cold, no follow-up</span><b id="v-missed">25%</b></label><input id="missed" type="range" min="0" max="60" step="1" value="25"></div>
-      <div class="sl"><label for="hours"><span>Office hours a week lost retyping and on paperwork</span><b id="v-hours">15 hrs</b></label><input id="hours" type="range" min="0" max="80" step="1" value="15"></div>
-    </div>
-    <div class="out">
-      <p class="k">Estimated yearly loss</p>
-      <div class="big" id="o-total">$0</div>
-      <div class="ln"><span>Lost sales</span><strong id="o-lost">$0</strong></div>
-      <div class="ln"><span>Wasted office time</span><strong id="o-time">$0</strong></div>
-      <p class="note">A rough estimate using $40 an hour for staff time. Your build starts by finding the real number.</p>
-      <a class="btn" href="#apply">Find out where I'm losing them</a>
-    </div>
-  </div>
-</section>
 
 <section class="scorecta">
   <div class="wrap">
@@ -1040,8 +991,7 @@
       <blockquote>&ldquo;Automations and having one place to store all leads. That's the biggest difference that has helped the business.&rdquo;</blockquote>
       <figcaption><b>Clark Partridge</b><span>Owner and CEO, Dunzo Gutters and Santa's Lights, Sacramento, CA</span></figcaption>
     </figure>
-    <figure class="shot"><a href="img/quote-simulator.jpg" target="_blank" rel="noopener"><img src="img/quote-simulator.jpg" alt="Quote simulator showing a live estimated price range that updates as the visitor chooses options, with a step 4 of 5 progress bar" loading="lazy" width="1500" height="697"></a><figcaption>A live price range for customers, on a Sacramento gutter company's site.</figcaption></figure>
-    <div class="cta-row c"><a class="btn" href="#apply">I want one of these</a></div>
+    <div class="cta-row c"><a class="btn" href="#apply">Get my plan</a></div>
   </div>
 </section>
 
@@ -1057,45 +1007,6 @@
         <p class="quote">I'll tell you when your idea won't work.<br><span>Then I'll show you what will.</span></p>
         <ol class="path"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4z"/></svg><b>Talk to your crew</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6l5-2 6 2 5-2v14l-5 2-6-2-5 2zM9 4v14M15 6v14"/></svg><b>Map the job flow</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7"/></svg><b>What it must do</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L16 4l4 4L9 19z"/></svg><b>Plan the fix</b></li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6a4 4 0 015-1l-3 3 1 2 2 0 2-3a5 5 0 01-7 6l-7 7-3-3 7-7a4 4 0 013-4z"/></svg><b>Give it to you</b></li></ol>
       </div>
-    </div>
-    <div class="cta-row c"><a class="btn" href="#apply">Get my plan</a></div>
-  </div>
-</section>
-<section class="steps3" id="packages">
-  <div class="wrap">
-    <h2 class="big">Three steps. No surprises.</h2>
-    <div class="grid3 st">
-      <div class="card"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-3 2a12 12 0 005 5l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 6a2 2 0 012-2z"/></svg><h3>Fit call</h3><p>You tell me what's driving you mad.</p><div class="price">Free · 30 minutes</div></div>
-      <div class="card hot"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6a4 4 0 015-1l-3 3 1 2 2 0 2-3a5 5 0 01-7 6l-7 7-3-3 7-7a4 4 0 013-4z"/></svg><h3>The plan</h3><p>I talk to your crew, write it up and go through it with you.</p><div class="price">$1,000 fixed</div></div>
-      <div class="card"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.500"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M16 5a3.500 3.500 0 010 6.500M18 14c2 1 3 3 3 6"/></svg><h3>Get it built</h3><p>Give the plan to Grok, Claude or ChatGPT. Or get me to build it, now or later.</p><div class="price">$4,000 if I build it</div><p style="margin-top:8px">I can look after it too, from $1,500 a month.</p></div>
-    </div>
-    <div class="plan-keep">
-    <p class="eyebrow">What you get</p>
-    <h3 class="big2">Here's a real one.</h3>
-    <p class="p">I did this for Santa's Lights.</p>
-    <div class="boards">
-      <div class="board" aria-label="Leak map from a real plan">
-        <div class="bh"><h4>What's leaking</h4><span>From a real plan</span></div>
-        <div class="lk"><div class="r">1</div><div><b>Paid ads: 205 leads → 3 jobs</b></div></div>
-        <div class="lk"><div class="r">2</div><div><b>146 open quotes going cold</b></div></div>
-        <div class="lk"><div class="r">3</div><div><b>About $750 in 5 days in software fees</b></div></div>
-        <div class="lk"><div class="r">4</div><div><b>Paying a middleman to connect two apps</b></div></div>
-        <div class="lk"><div class="r">5</div><div><b>A slow website that's hard to change</b></div></div>
-      </div>
-      <div class="board" aria-label="Build plan from a real plan">
-        <div class="bh"><h4>The build plan</h4><span>In order, one step at a time</span></div>
-        <div class="ph"><div class="t">1 · Move the website off the old platform</div></div>
-        <div class="ph"><div class="t">2 · Stop paying the middleman</div></div>
-        <div class="ph"><div class="t">3 · Live scoreboard: which ads make money</div></div>
-        <div class="ph"><div class="t">4 · Automatic replies, for cents</div></div>
-        <div class="ph"><div class="t">5 · Marketing helpers</div></div>
-      </div>
-    </div>
-    </div>
-    <div class="base3">
-      <div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6a4 4 0 015-1l-3 3 1 2 2 0 2-3a5 5 0 01-7 6l-7 7-3-3 7-7a4 4 0 013-4z"/></svg><b>Works with what you use</b></div>
-      <div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V8a4 4 0 018 0v3"/></svg><b>Your accounts, your data</b><span>Use the plan for your own business as long as you like.</span></div>
-      <div><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M15 9c-1-1.500-6-1.500-6 .8S15 11.500 15 14s-5 2.200-6 .5M12 6v12"/></svg><b>No markup on AI or software</b></div>
     </div>
     <div class="cta-row c"><a class="btn" href="#apply">Get my plan</a></div>
   </div>
@@ -1147,7 +1058,6 @@
       </nav>
       <nav aria-label="Try it">
         <h4>Try it</h4>
-        <a href="#calc">Leak calculator</a>
         <a href="scorecard.html">Leak Scorecard</a>
         <a href="#apply">Get my plan</a>
       </nav>
@@ -1169,27 +1079,6 @@
 <script>
   // ---- CONFIG ----
   var CONFIG = { webhookUrl: "/api/lead", thanksUrl: "thanks.html" };
-
-  // ---- Leak calculator ----
-  (function(){
-    var $ = function(id){ return document.getElementById(id); };
-    var money = function(n){ return '$' + Math.round(n).toLocaleString('en-US'); };
-    function calc(){
-      var leads = +$('leads').value, value = +$('value').value, close = +$('close').value, missed = +$('missed').value, hours = +$('hours').value;
-      $('v-leads').textContent = leads;
-      $('v-value').textContent = money(value);
-      $('v-close').textContent = close + '%';
-      $('v-missed').textContent = missed + '%';
-      $('v-hours').textContent = hours + ' hrs';
-      var lost = leads * 12 * (missed/100) * (close/100) * value;
-      var time = hours * 40 * 52;
-      $('o-lost').textContent = money(lost);
-      $('o-time').textContent = money(time);
-      $('o-total').textContent = money(lost + time);
-    }
-    ['leads','value','close','missed','hours'].forEach(function(id){ $(id).addEventListener('input', calc); });
-    calc();
-  })();
 
   // ---- Live ticker: the real $500k-a-year leak figure, counted per second since the page opened ----
   (function(){
@@ -1348,6 +1237,26 @@
   function go(){ if(!moved) document.querySelector(h).scrollIntoView({behavior:'instant',block:'start'}); }
   if(document.fonts&&document.fonts.ready) document.fonts.ready.then(go);
   addEventListener('load',function(){ setTimeout(go,150); });
+})();
+</script>
+<script>
+(function(){
+  var box=document.getElementById('vid'),v=document.getElementById('planVid'),b=document.getElementById('vidBtn');
+  if(!box||!v||!b)return;
+  var f=window.matchMedia('(max-width:700px)').matches?'tall':'wide',calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var loading=null,paused=calm,seen=false;
+  v.poster='img/plan-'+f+'.jpg';
+  // Loaded as one piece: iPhones refuse to stream a video from hosts that ignore byte ranges.
+  function load(){
+    if(!loading)loading=fetch('img/plan-'+f+'.mp4').then(function(r){if(!r.ok)throw 0;return r.blob();}).then(function(x){v.src=URL.createObjectURL(new Blob([x],{type:'video/mp4'}));},function(){loading=null;});
+    return loading;
+  }
+  function go(){load().then(function(){if(seen&&!paused&&v.src){var p=v.play();if(p)p.catch(function(){});}});}
+  v.addEventListener('playing',function(){box.classList.add('on');b.setAttribute('aria-label','Pause video');});
+  v.addEventListener('pause',function(){box.classList.remove('on');b.setAttribute('aria-label','Play video');});
+  function tog(){if(v.paused){paused=false;seen=true;go();}else{paused=true;v.pause();}}
+  b.addEventListener('click',tog);v.addEventListener('click',tog);
+  if('IntersectionObserver' in window)new IntersectionObserver(function(e){seen=e[e.length-1].isIntersecting;if(seen){if(!paused)go();}else v.pause();},{threshold:.35}).observe(box);
 })();
 </script>
 </body>
