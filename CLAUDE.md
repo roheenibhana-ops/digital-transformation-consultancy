@@ -1,6 +1,6 @@
 # Project: Plan First Studio funnel
 
-Static two-page funnel for a digital transformation consultant. It sells a fixed price build and a monthly retainer to established home service businesses. Hosted on Cloudflare (Workers with static assets) from this GitHub repo. No build step, no framework.
+Static two-page funnel for a digital transformation consultant. It sells a $1,000 written plan, then an optional build and monthly retainer, to established home service businesses. Hosted on Cloudflare (Workers with static assets) from this GitHub repo. No build step, no framework.
 
 ## Files
 
@@ -21,7 +21,20 @@ Static two-page funnel for a digital transformation consultant. It sells a fixed
 
 "The lander is very wordy. Make it all visual to tell the same story." Every section makes its point with a picture (icon rows, the app hub, the plan fork, paper card to report card, rules lanes, bill bars and funnel, proof tiles) and a few words. Do not add paragraphs back: if something needs explaining, put it in the "See the full list" fold in the $5,000 panel or in the FAQ. Pictures use real numbers or are marked as an example. The exact terms (guarantee, $2,500 plan, fees not included, licence) stay on the page.
 
-## The offer (keep copy consistent with this)
+## The offer now (owner, 2026-12-26; wins over anything older below)
+
+The offer is **the plan: $1,000 fixed**. The owner: "before you let a bunch of bots loose", "all these tradies are using Grok, they can feed it my plan", "if they're scared to use Grok or really want to do it well I can build it out later", "AI will only give you what you ask, it's not going to come up with the ideas for you".
+
+1. Free 30-minute fit call.
+2. The plan, $1,000: about four hours with the owner and crew, then how a job goes through the business, where time and money are lost, what to fix first, the rules, what the bot checks before it texts, when it asks a person, which apps connect, which AI and its rough monthly cost and limit, the first job written out step by step to paste into Grok, ChatGPT or Claude, what to test, and a call to go through it. Don't like it? Money back within 7 days of getting it (they can't use the plan after a refund). Otherwise it is theirs to use for their own business.
+3. Optional build, now or later: $4,000 more (full setup plus the first job). Bigger jobs get their own fixed price first. The system underneath stays licensed.
+4. Optional upkeep from $1,500 a month.
+
+This replaces "$5,000 fixed", "Don't like the plan? Pay nothing", the $2,500 keep the plan price, and the rule against saying the plan is theirs.
+
+Voice (owner, 2026-12-26: "no, you put AI talk in there"): write how the owner talks. Short, plain, a bit blunt. No clever product names (it is just "the plan"), no slogans in threes, no "not X, but Y".
+
+## Older notes on the offer (background)
 
 Positioning (owner, 2026-12-24: "it's not about quotes, it's about building a fully functional AI system to automate all your tasks, from a BA not just an idiot"): "I work out how your business really runs, then build one AI system that does the busywork." Everything lives in one app on the client's own accounts. Lost quotes are one example (the calculator, the scorecard and the live counter stay as that example), not the whole pitch. (Older wording: "I find where quote requests go cold and jobs slip away, then build the app that fixes it.") The owner's title is "digital transformation consultant" (owner, 2026-12-26; it was "technical business analyst"). Her nine years were in business analysis, so never write nine years as a digital transformation consultant. She builds with AI: not a developer (owner, 2026-12-24: never imply it), not a marketing agency, not a prompt engineer. Every build is custom: it works around the client, not the other way round, and gives them "a full handle on your business in one app" (owner, 2026-12-24). The two big gripes with AI are cost and mistakes (owner): the answer is fixed rules for prices, days and who gets a text, with AI only reading and writing. Say "less to get wrong" and "fewer mistakes", never "no mistakes", and never "rules engine" or "code" in copy. Real bill (owner gave the screenshot, 2026-12-24): $43.90 of AI over 23 days of use (Nov 24 to Dec 16; the client moved to their own AI account on Dec 17, so never call it a full month). The unhappy customer scan went through 69,294 texts, 18,908 call records and 6,079 GoHighLevel conversations in 76 minutes for about $6.50, with fixed rules first and AI reading 1,985 conversations. The Nov 25 spike (about $10) was reading 20,650 old texts plus chats and calls for the house voice and content ideas. AI running cost only, not the build. Never name the client next to it. The "$750 in 5 days" before figure may sit beside it only with the note that the two do different jobs. The owner recalls about $1,200 a week for the old tool: do not publish that without a bill. Claude Max credit ($100 a month of API credit, claimed by linking a Console organization; checked 2026-12-24 at platform.claude.com/docs/en/about-claude/api-credits-for-subscribers): recheck before reusing, and never call it "free" without saying the plan is paid.
 
