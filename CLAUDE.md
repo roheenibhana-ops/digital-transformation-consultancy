@@ -27,8 +27,10 @@ The offer is **the plan: $1,000 fixed**. The owner: "before you let a bunch of b
 
 1. Free 30-minute fit call.
 2. The plan, $1,000: about four hours with the owner and crew, then how a job goes through the business, where time and money are lost, what to fix first, the rules, what the bot checks before it texts, when it asks a person, which apps connect, which AI and its rough monthly cost and limit, the first job written out step by step to paste into Grok, ChatGPT or Claude, what to test, and a call to go through it. Don't like it? Money back within 7 days of getting it (they can't use the plan after a refund). Otherwise it is theirs to use for their own business.
-3. Optional build, now or later: $4,000 more (full setup plus the first job). Bigger jobs get their own fixed price first. The system underneath stays licensed.
-4. Optional upkeep from $1,500 a month.
+3. Optional build, now or later: a fixed price quoted once the plan is done (full setup plus the first job). The system underneath stays licensed.
+4. Optional upkeep, quoted for each client.
+
+The $1,000 is the only price on the site and in posts and ads. No build or monthly price is published (owner, 2026-12-27: focus on the offer and getting leads, "then take the call and gauge").
 
 This replaces "$5,000 fixed", "Don't like the plan? Pay nothing", the $2,500 keep the plan price, and the rule against saying the plan is theirs.
 
@@ -100,7 +102,7 @@ Three bot check carousel drafts ("Built your own bot?", "It texted the wrong thi
 
 ## Paid ads (Dec 2026)
 
-Three static ads around the real AI bill are drafted for January (two bills, who needed a call, free bot check). They link to `/?utm_...#bill` and `#botcheck`, so keep both ids on the page. The lead alert email shows the campaign and the ad from the utm tags. The ads sell the $1,000 plan (owner, 2026-12-26); any $4,000 build is the full setup plus the first job, never several jobs. Keep "the two do different jobs" next to the $750 figure. No spend or launch without the owner's yes.
+Three static ads around the real AI bill are drafted for January (two bills, who needed a call, free bot check). They link to `/?utm_...#bill` and `#botcheck`, so keep both ids on the page. The lead alert email shows the campaign and the ad from the utm tags. The ads sell the $1,000 plan (owner, 2026-12-26); never put a build or monthly price in an ad. Keep "the two do different jobs" next to the $750 figure. No spend or launch without the owner's yes.
 
 ## Open TODOs
 
