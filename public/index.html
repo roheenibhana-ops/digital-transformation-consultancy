@@ -698,16 +698,12 @@
   .joins{padding:72px 0 24px}.joins .kcard ul{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin:8px 0 0;padding:0;list-style:none}.joins .kcard li{display:flex;align-items:center;gap:12px;border-top:1px solid #E4DFD3;padding:11px 0;font-size:16px;color:#16181D}
   .back3{padding:72px 0 96px}.b3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}.b3 div{background:var(--amber);color:var(--ink);border-radius:20px;padding:28px}.b3 b{display:block;font:400 clamp(32px,3.2vw,42px)/1 "Bebas Neue",sans-serif;margin-bottom:12px}.b3 span{font-size:17px;line-height:1.4;display:block;font-weight:500}
   .scene{width:100%;height:auto;display:block;border-radius:24px}
-.scene{position:relative;overflow:hidden;aspect-ratio:16/10;container-type:inline-size;background:#15171C}.scene.gm{aspect-ratio:16/13}.scene img{width:100%;height:100%;object-fit:cover;display:block}
-.miss img{filter:blur(7px) brightness(.72);transform:scale(1.06)}
-.mkph{position:absolute;left:50%;top:22%;width:56%;margin-left:-28%;height:100%;background:#0A0A0C;border-radius:9cqw 9cqw 0 0;padding:2cqw 2cqw 0;box-shadow:0 0 0 .35cqw #4A4D55,0 4cqw 10cqw rgba(0,0,0,.6)}.mkph .mkps{background:#fff;height:100%;border-radius:7.2cqw 7.2cqw 0 0;padding:4cqw 3.4cqw;font-family:Inter,sans-serif}
-.mkph .mkps p{margin:0;font-size:3.9cqw;line-height:1.32;color:#111}.mkph .mkps .mkpn{text-align:center;font-weight:700;font-size:3.3cqw;color:#555;padding-bottom:3cqw;border-bottom:1px solid #E4E4E8}.mkph .mkps .mkp1,.mkph .mkps .mkp2{width:fit-content;max-width:86%;padding:2.4cqw 3.2cqw;border-radius:4cqw;margin-top:3.4cqw}.mkph .mkps .mkp1{background:#E9E9EE;border-bottom-left-radius:1cqw}.mkph .mkps .mkp2{background:#1D6BF3;color:#fff;margin-left:auto;border-bottom-right-radius:1cqw}
-@media(prefers-reduced-motion:no-preference){.miss img{animation:msBlur 11s ease-in-out infinite}.miss .mkph{animation:msUp 11s cubic-bezier(.3,.8,.3,1) infinite}.miss .mkp1{animation:msA 11s linear infinite;transform-origin:0 100%}.miss .mkp2{animation:msB 11s linear infinite;transform-origin:100% 100%}.scene:not(.miss) img{animation:msPan 14s ease-in-out infinite alternate}}
-@keyframes msBlur{0%,10%{filter:blur(0) brightness(1);transform:scale(1)}22%,90%{filter:blur(7px) brightness(.72);transform:scale(1.06)}100%{filter:blur(0) brightness(1);transform:scale(1)}}
-@keyframes msUp{0%,10%{transform:translateY(82%)}22%,90%{transform:none}100%{transform:translateY(82%)}}
-@keyframes msA{0%,24%{opacity:0;transform:scale(.8)}28%,100%{opacity:1;transform:none}}
-@keyframes msB{0%,46%{opacity:0;transform:scale(.8)}50%,100%{opacity:1;transform:none}}
-@keyframes msPan{from{transform:scale(1)}to{transform:scale(1.14)}}
+.scene{position:relative;overflow:hidden;aspect-ratio:16/10;container-type:inline-size;background:#15171C}.scene.gm{aspect-ratio:3/2}.scene img{width:100%;height:100%;object-fit:cover;display:block}
+.miss .mkp1,.miss .mkp2{position:absolute;margin:0;font:500 3.5cqw/1.3 Inter,sans-serif;padding:2.2cqw 3cqw;border-radius:3.6cqw;box-shadow:0 1cqw 4cqw rgba(0,0,0,.28)}.miss .mkp1{left:2.5%;top:4%;width:max-content;max-width:27cqw;font-size:max(3cqw,11px);text-wrap:balance;padding:2cqw 2.4cqw;background:#fff;color:#111;border-bottom-left-radius:.9cqw}.miss .mkp2{left:58%;top:80%;background:#1559D6;color:#fff;border-bottom-right-radius:.9cqw}
+@media(prefers-reduced-motion:no-preference){.miss img{transform-origin:62% 30%;animation:msPan 9s ease-in-out infinite alternate}.miss .mkp1{animation:msA 9s linear infinite;transform-origin:0 100%}.miss .mkp2{animation:msB 9s linear infinite;transform-origin:0 0}.scene:not(.miss) img{animation:msPan 14s ease-in-out infinite alternate}}
+@keyframes msA{0%,10%{opacity:0;transform:scale(.7)}13%,94%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}
+@keyframes msB{0%,38%{opacity:0;transform:scale(.7)}41%,94%{opacity:1;transform:none}98%,100%{opacity:0;transform:none}}
+@keyframes msPan{from{transform:scale(1)}to{transform:scale(1.1)}}
   .hero.nh.mk1>.wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-areas:"a s" "b s";grid-template-rows:auto 1fr;gap:20px 56px;align-items:start}.ha{grid-area:a}.hb{grid-area:b}.mk1 .hs{grid-area:s;align-self:center}
   .mk1 h1{margin:0}.hb p{font-size:20px;line-height:1.5;color:var(--soft);margin:0 0 12px}.say{color:var(--text)!important;font-weight:600}.say b{display:block;font:400 clamp(38px,4vw,52px)/1.05 "Bebas Neue",sans-serif;color:var(--amber);margin-top:6px}.hb .ctas{margin-top:24px}.hb .sub{font-size:17px;color:var(--muted);margin-top:16px}
   .wk{padding:80px 0;background:var(--panel)}.wk ol{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.wk li{background:var(--bg);border:1px solid var(--line);border-radius:20px;overflow:hidden}.wk li .scene{border-radius:0}.wk li>div:not(.scene){padding:22px 22px 24px}.wk .wh,.gtx .wh{color:#FF8080;font-weight:700;font-size:16px}.wk h3{font-size:clamp(32px,2.9vw,38px);line-height:1;margin:10px 0 14px}.wk li>div:not(.scene) p:last-child{color:var(--soft);font-size:17px;line-height:1.45}.made{text-align:center;color:var(--muted);margin-top:32px;font-size:18px}
@@ -742,7 +738,7 @@
       <p class="eyebrow">For home service owners with crews out every day</p>
       <h1>Mike missed the goal.</h1>
     </div>
-    <div class="hs"><div class="scene gm miss" role="img" aria-label="The game is a blur behind Mike's phone while he answers a customer's text"><img src="img/story/game.webp" alt="" fetchpriority="high"><div class="mkph" aria-hidden="true"><div class="mkps"><p class="mkpn">Customer</p><p class="mkp1">Hi Mike, are we still on for tomorrow?</p><p class="mkp2">Yes, 8am</p></div></div></div></div>
+    <div class="hs"><div class="scene gm miss" role="img" aria-label="Mike looks down at his phone while his daughter celebrates her goal behind him"><img src="img/story/game.webp" alt="" fetchpriority="high"><p class="mkp1" aria-hidden="true">Hi Mike, are we still on for tomorrow?</p><p class="mkp2" aria-hidden="true">Yes, 8am</p></div></div>
     <div class="hb">
       <p>His daughter asked him all week if he was coming. He came. He was standing right there.</p>
       <p>Then his phone buzzed. He looked down to type "Yes, 8am."</p>
@@ -759,12 +755,12 @@
     <h2 class="big">It wasn't just the goal.</h2>
     <p class="lead2">This was the rest of Mike's week.</p>
     <ol>
-      <li><div class="scene"><img src="img/story/dog.webp" alt="A big dog barking, teeth showing" loading="lazy" style="transform-origin:28% 30%"></div><div><p class="wh">Monday, 7:20 AM</p><h3>"Is there a dog?"</h3><p>There was a dog. Danny and the crew found out first.</p></div></li>
-      <li><div class="scene"><img src="img/story/table.webp" alt="Mike on the phone at the table while Jess looks at him" loading="lazy" style="transform-origin:40% 30%"></div><div><p class="wh">Wednesday, 6:40 PM</p><h3>"What did I just say?"</h3><p>His wife Jess was telling him about her day. He was working out who had the big ladder.</p></div></li>
-      <li><div class="scene"><img src="img/story/truck.webp" alt="A red and white pickup outside Linda's house" loading="lazy" style="transform-origin:50% 55%"></div><div><p class="wh">Thursday, 3:30 PM</p><h3>Somebody else's truck.</h3><p>It was outside Linda's house. He'd been meaning to call about her quote.</p></div></li>
-      <li><div class="scene"><img src="img/story/bed.webp" alt="A laptop still open late at night" loading="lazy" style="transform-origin:20% 60%"></div><div><p class="wh">Sunday, 10:30 PM</p><h3>Jess went to bed on her own.</h3><p>Mike still had two quotes to write.</p></div></li>
+      <li><div class="scene"><img src="img/story/dog.webp" alt="Danny with his hands up behind a big scruffy dog" loading="lazy" style="transform-origin:60% 70%"></div><div><p class="wh">Monday, 7:20 AM</p><h3>"Is there a dog?"</h3><p>There was a dog. Danny and the crew found out first.</p></div></li>
+      <li><div class="scene"><img src="img/story/table.webp" alt="Mike staring into space at dinner while Jess looks at him" loading="lazy" style="transform-origin:50% 25%"></div><div><p class="wh">Wednesday, 6:40 PM</p><h3>"What did I just say?"</h3><p>His wife Jess was telling him about her day. He was working out who had the big ladder.</p></div></li>
+      <li><div class="scene"><img src="img/story/truck.webp" alt="Mike in his truck, looking away from a white pickup parked outside Linda's house" loading="lazy" style="transform-origin:60% 40%"></div><div><p class="wh">Thursday, 3:30 PM</p><h3>Somebody else's truck.</h3><p>It was outside Linda's house. He'd been meaning to call about her quote.</p></div></li>
+      <li><div class="scene"><img src="img/story/bed.webp" alt="Mike at his laptop late at night while Jess turns the light off" loading="lazy" style="transform-origin:50% 40%"></div><div><p class="wh">Sunday, 10:30 PM</p><h3>Jess went to bed on her own.</h3><p>Mike still had two quotes to write.</p></div></li>
     </ol>
-    <p class="made">They're all made up. You've probably been Mike.</p>
+    <p class="made">They're all made up, and so are the pictures. You've probably been Mike.</p>
   </div>
 </section>
 
@@ -780,7 +776,7 @@
 
 <section class="goal" id="goal">
   <div class="wrap">
-    <div class="hs"><div class="scene gm"><img src="img/story/game.webp" alt="Mike's daughter on the field with the ball, in clear focus" loading="lazy" style="transform-origin:52% 40%"></div></div>
+    <div class="hs"><div class="scene gm"><img src="img/story/goal2.webp" alt="Mike cheering with both arms up as his daughter runs to him" loading="lazy" style="transform-origin:50% 35%"></div></div>
     <div class="gtx">
       <p class="wh">Saturday, 10:20 AM. Same field.</p>
       <h2>She scored again.</h2>
