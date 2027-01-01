@@ -709,6 +709,13 @@
   .wk{padding:80px 0;background:var(--panel)}.wk ol{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.wk li{background:var(--bg);border:1px solid var(--line);border-radius:20px;overflow:hidden}.wk li .scene{border-radius:0}.wk li>div:not(.scene){padding:22px 22px 24px}.wk .wh,.gtx .wh{color:#FF8080;font-weight:700;font-size:16px}.wk h3{font-size:clamp(32px,2.9vw,38px);line-height:1;margin:10px 0 14px}.wk li>div:not(.scene) p:last-child{color:var(--soft);font-size:17px;line-height:1.45}.made{text-align:center;color:var(--muted);margin-top:32px;font-size:18px}
   .goal{padding:40px 0 88px}.goal>.wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px 56px;align-items:center}.gtx .wh{color:#4ADE80}.gtx h2{font-size:clamp(52px,6.4vw,92px);line-height:.95;margin:8px 0 22px}.gtx p{font-size:20px;line-height:1.5;color:var(--soft);margin-bottom:12px}.goal .cta-row{grid-column:1/-1}
   @media(max-width:1000px){.wk ol{grid-template-columns:1fr 1fr}}
+  .price1{text-wrap:balance}.price1 b{text-wrap:balance}
+  .hero .hof{font-size:20px;line-height:1.45;color:var(--soft);border-left:4px solid var(--amber);padding:2px 0 2px 16px;margin:22px 0 4px;max-width:520px}.hof b{display:block;color:var(--text);font-size:22px;margin-top:4px}
+  .deal3{padding:0 0 88px}.d3{background:var(--amber);color:var(--ink);border-radius:28px;padding:56px;text-align:center}.d3 h2{font-size:clamp(40px,5.4vw,74px);line-height:.98;margin:0 auto 30px;max-width:960px;color:var(--ink);text-wrap:balance}
+  .pick{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.pick a{display:flex;align-items:center;justify-content:center;min-height:64px;padding:8px 30px;border-radius:16px;background:var(--ink);color:#fff;font-weight:700;font-size:21px;text-decoration:none;transition:transform .12s ease}.pick a:hover{transform:translateY(-2px);color:var(--amber)}
+  .d3b{font-size:clamp(22px,2.6vw,30px);line-height:1.3;font-weight:800;margin:30px auto 34px;text-wrap:balance}
+  .d3 ol{list-style:none;margin:0;padding:28px 0 0;border-top:2px solid rgba(18,16,6,.2);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;text-align:left}.d3 li .wh{font-weight:600;font-size:15px;margin:0;color:var(--ink)}.d3 li h3{font:400 38px/1 "Bebas Neue",sans-serif;margin:6px 0 8px;color:var(--ink)}.d3 li p{margin:0;font-size:18px;line-height:1.45}.d3s{font-size:15px;line-height:1.5;margin:30px auto 0;max-width:640px;text-wrap:balance}
+  @media(max-width:860px){.d3{padding:38px 20px;border-radius:22px}.d3 ol{grid-template-columns:minmax(0,1fr);gap:22px}.pick{flex-direction:column}.hero .hof{font-size:18px}.hof b{font-size:20px}.deal3{padding-bottom:64px}}
   @media(max-width:860px){.hero.nh.mk1>.wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"a" "s" "b";grid-template-rows:none}.goal>.wrap{grid-template-columns:minmax(0,1fr)}}
   @media(max-width:560px){.wk{padding:56px 0}.wk ol{grid-template-columns:minmax(0,1fr);gap:12px}.hb p,.gtx p{font-size:18px}}
   .scl{margin-top:28px;text-align:center;color:var(--muted)}
@@ -721,7 +728,7 @@
 </head>
 <body>
 
-<div class="spots">Only 10 calls open each month. <a href="#apply">Grab one</a></div>
+<div class="spots">I take on one new company a week. <a href="#apply">Book a free call</a></div>
 
 <header class="top">
   <div class="wrap">
@@ -744,8 +751,8 @@
       <p>Then his phone buzzed. He looked down to type "Yes, 8am."</p>
       <p>Everyone around him started cheering.</p>
       <p class="say">In the truck she said, "Did you see it, Dad?"<b>He said yeah.</b></p>
-      <div class="ctas"><a class="btn" href="#apply">Book a free call</a><a class="btn ghost" href="#jobs">See what happened next</a></div>
-      <p class="sub">One solution to answer your customers, make your quotes and plan your crews. Free 30-minute call.</p>
+      <p class="hof">Pick one job you hate doing. I'll take it off your plate in 7 days. <b>You don't pay until it's gone.</b></p>
+      <div class="ctas"><a class="btn" href="#deal">Pick your job</a><a class="btn ghost" href="#jobs">See what happened next</a></div>
     </div>
   </div>
 </section>
@@ -785,6 +792,26 @@
       <p class="say"><b>He was looking right at her.</b></p>
     </div>
     <div class="cta-row c"><a class="btn" href="#apply">Book a free call</a></div>
+  </div>
+</section>
+
+<section class="deal3" id="deal">
+  <div class="wrap">
+    <div class="d3">
+      <h2>If I took one job you hate off your plate by next week, which one would it be?</h2>
+      <div class="pick">
+        <a href="#apply" data-pain="Writing quotes">Writing quotes</a>
+        <a href="#apply" data-pain="Chasing quotes">Chasing quotes</a>
+        <a href="#apply" data-pain="Planning tomorrow">Planning tomorrow</a>
+      </div>
+      <p class="d3b">Give me 7 days. You don't pay until it's gone.</p>
+      <ol>
+        <li><p class="wh">First 7 days</p><h3>That job's gone.</h3><p>It gets done for you, and you check it. Then you pay.</p></li>
+        <li><p class="wh">Next 3 months</p><h3>Two more go.</h3><p>They're in the same price.</p></li>
+        <li><p class="wh">After that</p><h3>I look after it.</h3><p>For a monthly fee, so you don't have to think about it.</p></li>
+      </ol>
+      <p class="d3s">The 7 days start once I've got your logins and talked to your team. You get the price, and what "gone" means, in writing first.</p>
+    </div>
   </div>
 </section>
 
@@ -860,9 +887,9 @@
   <div class="wrap">
     <p class="eyebrow">How it goes</p>
     <h2 class="big">You won't be building anything.</h2>
-    <ol class="how5"><li><b>We talk</b><span>Thirty minutes, free. Bring one real job and we'll go through it.</span></li><li><b>I learn how you work</b><span>About four hours with you and your team. That's all I need from you.</span></li><li><b>I set it up</b><span>On your own accounts, with the apps you already use.</span></li><li><b>You use it</b><span>I can look after it every month, or show your team how to.</span></li></ol>
+    <ol class="how5"><li><b>We talk</b><span>Thirty minutes, free. You tell me which job you hate most.</span></li><li><b>I learn how you work</b><span>About four hours with you and your team. That's all I need from you.</span></li><li><b>I take it off you</b><span>In 7 days, on your own accounts, with the apps you already use.</span></li><li><b>You pay when it's gone</b><span>Then we do the next two.</span></li></ol>
     <div class="appsr"><p>Works with what you've got</p><ul><li>Jobber</li><li>GoHighLevel</li><li>CompanyCam</li><li>Quo</li><li>QuickBooks</li><li>Google Business</li><li>Zapier</li><li class="y">Yours?</li></ul></div>
-    <p class="price1"><b>One fixed price, in writing, before I start.</b> You pay your own app bills directly. I don't add anything on top.</p>
+    <p class="price1"><b>One fixed price, in writing, before I start. You pay it when the first job's gone.</b> You pay your own app, AI and text bills directly. I don't add anything on top.</p>
     <div class="cta-row c"><a class="btn" href="#apply">Book a free call</a></div>
   </div>
 </section>
@@ -872,11 +899,11 @@
     <div class="l">
       <h2 id="apH" tabindex="-1">Let's look at your jobs.</h2>
       <p id="apP">Tell me a bit about your business, then pick a time for a free 30-minute call.</p>
-      <p class="s" id="apS">Only 10 calls each month. For home service businesses doing $500k+.</p>
+      <p class="s" id="apS">One new company a week. For home service businesses doing $500k+.</p>
       <ol class="next">
         <li><div><b id="ap1b">Pick a time.</b><span id="ap1">Thirty minutes, on video.</span></div></li>
-        <li><div><b id="ap2b">Bring one real job.</b><span id="ap2">We'll go through it and see what you could hand over.</span></div></li>
-        <li><div><b id="ap3b">I'll tell you if it's worth doing.</b><span id="ap3">If it is, you get one fixed price in writing.</span></div></li>
+        <li><div><b id="ap2b">Tell me the job you hate most.</b><span id="ap2">I'll tell you straight if I can take it off you in 7 days.</span></div></li>
+        <li><div><b id="ap3b">You get one fixed price in writing.</b><span id="ap3">You don't pay it until that job's gone.</span></div></li>
       </ol>
       <p class="modesw" id="modeSw"><a href="#apply" data-mode="bot" id="modeLink">Built your own bot? Book a free bot check instead.</a></p>
     </div>
@@ -897,7 +924,7 @@
         <div class="f"><label for="f-trade">Your trade</label><select id="f-trade" name="trade" required><option value="">Select…</option><option>Roofing</option><option>Concrete</option><option>Builder, remodeler or basement finishing</option><option>Gutters</option><option>Exterior or lighting</option><option>HVAC or plumbing</option><option>Landscaping</option><option>Solar</option><option>Other home service</option></select></div>
         <div class="f"><label for="f-rev">Yearly revenue</label><select id="f-rev" name="leads_per_month" required><option value="">Select…</option><option>$500k to $1M</option><option>$1M to $3M</option><option>$3M to $10M</option><option>$10M+</option></select></div>
         </div>
-        <div class="f"><label for="f-pain" id="painL">What are you sick of doing every night?</label><textarea id="f-pain" name="biggest_leak" rows="3"></textarea></div>
+        <div class="f"><label for="f-pain" id="painL">Which job do you hate doing most?</label><textarea id="f-pain" name="biggest_leak" rows="3"></textarea></div>
         <div class="f" id="checkRow" hidden><label for="f-check" id="checkQ">Quick check</label><input id="f-check" name="check" type="text" autocomplete="off" autocapitalize="off" spellcheck="false"></div>
         <button class="btn" type="submit" id="submitBtn">Send and pick a time</button>
         <p class="msg" id="formMsg" role="alert">Something went wrong sending that. Please try again in a minute.</p>
@@ -927,7 +954,8 @@
   <div class="wrap">
     <h2 class="big">Straight answers</h2>
     <div class="faqg">
-      <details><summary>What does it cost?</summary><p>It depends on the apps you use and how your jobs run. You get one fixed price in writing after we've talked, before I start anything.</p></details>
+      <details><summary>What does it cost?</summary><p>It depends on the apps you use and how your jobs run. You get one fixed price in writing after we've talked, before I start anything. You don't pay it until the first job's off your plate.</p></details>
+      <details><summary>What if it isn't gone in 7 days?</summary><p>Then you still haven't paid me. I keep going until it is.</p></details>
       <details><summary>We're swamped. How much time do you need?</summary><p>The 30-minute call, then about four hours with you and your team. I do the rest, and you check it with me before it goes live.</p></details>
       <details><summary>Will my crew have to change anything?</summary><p>The aim is no. If they take photos and fill in a paper card now, they keep doing that.</p></details>
       <details><summary>Do I have to leave Jobber?</summary><p>No. You keep the apps you use now, as long as they allow connections. I'll check yours before I give you a price.</p></details>
@@ -970,7 +998,7 @@
 <section class="lastcall">
   <div class="wrap">
     <h2 class="big">Don't miss the next one.</h2>
-    <p>Bring one job. I'll show you what you could hand over.</p>
+    <p>One job off your plate in 7 days. You don't pay until it's gone.</p>
     <div class="cta-row c"><a class="btn dark" href="#apply">Book a free call</a></div>
   </div>
 </section>
@@ -1012,7 +1040,7 @@
   </div>
 </footer>
 
-<div class="sticky" id="sticky"><p><b>Bring one job.</b> I'll show you what you could hand over.</p><a class="btn" href="#apply">Book a free call</a></div>
+<div class="sticky" id="sticky"><p><b>One job off your plate in 7 days.</b> You don't pay until it's gone.</p><a class="btn" href="#apply">Book a free call</a></div>
 
 <script>
   // ---- CONFIG ----
@@ -1032,9 +1060,9 @@
   (function(){
     var form = document.getElementById('applyForm');
     var T = {
-      apply: { apH:"Let's look at your jobs.", apP:'Tell me a bit about your business, then pick a time for a free 30-minute call.', apS:'Only 10 calls each month. For home service businesses doing $500k+.',
-        ap1b:'Pick a time.', ap1:'Thirty minutes, on video.', ap2b:'Bring one real job.', ap2:"We'll go through it and see what you could hand over.", ap3b:"I'll tell you if it's worth doing.", ap3:'If it is, you get one fixed price in writing.',
-        painL:'What are you sick of doing every night?', phoneWhat:'call', sentLink:'Pick a time for your call', href:'thanks.html#book', btn:'Send and pick a time', link:'Built your own bot? Book a free bot check instead.', ph:'' },
+      apply: { apH:"Let's look at your jobs.", apP:'Tell me a bit about your business, then pick a time for a free 30-minute call.', apS:'One new company a week. For home service businesses doing $500k+.',
+        ap1b:'Pick a time.', ap1:'Thirty minutes, on video.', ap2b:'Tell me the job you hate most.', ap2:"I'll tell you straight if I can take it off you in 7 days.", ap3b:'You get one fixed price in writing.', ap3:"You don't pay it until that job's gone.",
+        painL:'Which job do you hate doing most?', phoneWhat:'call', sentLink:'Pick a time for your call', href:'thanks.html#book', btn:'Send and pick a time', link:'Built your own bot? Book a free bot check instead.', ph:'' },
       bot: { apH:'Book your free bot check.', apP:'Tell me a little about your business and your bot, then pick a time for a 30-minute call straight away.', apS:'Free, no obligation. For home service businesses doing $500k+.',
         ap1b:'Pick a time for your bot check.', ap1:'Thirty minutes, booked as soon as you send this.', ap2b:'I read what you sent before we talk.', ap2:"Screenshots or a rough list of what it does help. You can bring them to the call.", ap3b:'You decide what happens next.', ap3:"Keep running it as it is, fix it yourself, or get me to sort it out for you.",
         painL:"What did you build, and what's going wrong?", phoneWhat:'bot check', sentLink:'Pick a time for your bot check', href:'thanks.html?from=botcheck#book', btn:'Send and pick a time', link:'Want the normal call instead? Switch back.', ph:'For example: a ChatGPT bot that answers our website leads. The bill keeps going up.' }
@@ -1057,6 +1085,12 @@
       if (changed) setTimeout(function(){ var h = document.getElementById('apH'); if (h) h.focus({ preventScroll: true }); }, 50);
     });
     form.setAttribute('data-mode', 'apply');
+    // Tapping a job in the offer fills in the form's job box. Never over their own words.
+    var pain = document.getElementById('f-pain'), picked = '';
+    document.addEventListener('click', function(e){
+      var a = e.target.closest && e.target.closest('a[data-pain]');
+      if (a && (!pain.value.trim() || pain.value === picked)) pain.value = picked = a.getAttribute('data-pain');
+    });
   })();
 
   // ---- Application form -> /api/lead ----
