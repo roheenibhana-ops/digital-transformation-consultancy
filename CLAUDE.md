@@ -25,15 +25,17 @@ Static two-page funnel for a digital transformation consultant. It sells one sol
 
 Owner: "better storytelling. Not selling AI. But selling the solution", "I am trying to save your marriage, give you more family time, get you more customers", "should we even put the price if we're trying to sell a solution".
 
-- **The reader is the main character**: a busy owner with crews out every day. It opens with "Your family's at dinner. You're still doing quotes." and ends the job story with "You're home for dinner." Kim is a made-up customer and the page says so; her prices are marked as examples.
+- **It is Mike's story** (owner, 2027-01-01: "get better at storytelling", then "rewrite the page and posts as Mike"). Mike owns a gutter company. He misses his daughter's goal answering a text ("Did you see it, Dad?" "He said yeah."), then his week, then Kim's job goes through without him, then the same field and "She scored again. He was looking right at her."
+- Cast, all made up and the page says so ("They're all made up. You've probably been Mike."): Mike, his wife Jess, his daughter, Danny (crew), Kim (customer, dog Biscuit), Linda (quote he never followed up), Bob (rain day), Sue (dog Moose). Keep their facts the same everywhere.
+- Storytelling rule: one person, one moment, something happens, a short last line, and a picture. Not a list of problems with a sales line. True stories (the paper card, the real numbers, the testimonial) stay true and never have Mike in them.
 - **No price anywhere on the site, in posts or in ads.** The page says "One fixed price, in writing, before I start." Prices are talked about on the call. This replaces "the $1,000 is the only price".
-- One button, "Show me on my jobs", books the free 30-minute call: they bring one real job and go through it.
+- One button, "Book a free call", books the free 30-minute call.
 - AI, Grok, Claude and ChatGPT only come up near the bottom (FAQ, the bill, the bot check).
-- Never promise more customers. Say "the jobs you were losing".
+- Never promise more customers. Say what gets answered and followed up.
 - **Never call it an app** (owner, 2027-01-01: "Don't say app. Call it a solution"), on the site, in posts, ads or the video. Only the tools owners already use (Jobber, CompanyCam and so on) are apps.
 - **Say "One solution to ..."**, never "I set up one solution that ...", and do not talk about testing it on their jobs (owner, 2027-01-01).
 - The Jobber, CompanyCam and GoHighLevel animation (`.joins`, "Keep the apps you've got.") stays: the owner asked for it back on 2027-01-01.
-- Page order: hero, one job (`#jobs`), video, the apps animation, what you get back, proof (`#proof`), logos, how it goes (`#offer`), form (`#apply`), who (`#who`), FAQ (`#faq`), the AI bill (`#bill`), free bot check (`#botcheck`), last call. Keep the ids `#bill` and `#botcheck`: the ads link to them. `#plan`, `#vid` and `#packages` are gone.
+- Page order: hero (Mike at the game), his week (`#week`), one job (`#jobs`), the second goal (`#goal`), video, the apps animation, what Mike got back, proof (`#proof`), logos, how it goes (`#offer`), form (`#apply`), who (`#who`), FAQ (`#faq`), the AI bill (`#bill`), free bot check (`#botcheck`), last call. Keep the ids `#bill` and `#botcheck`: the ads link to them. `#plan`, `#vid` and `#packages` are gone.
 - Video: `public/img/one-job.mp4` (gutters, 16:9, just under two minutes, made-up company), plays on click, loaded whole as a blob.
 - Taken off: the live $500k counter, the $1,000 plan panel, the jobs you're sick of list and the plan video. Do not add them back unless asked.
 
@@ -114,7 +116,7 @@ var CONFIG = { webhookUrl: "/api/lead", thanksUrl: "thanks.html" };
 
 Claude runs the Plan First Studio Instagram through Buffer (organization "My Organization", the planfirststudio Instagram channel). Owner's rule: every new post is saved as a Buffer DRAFT for the owner to approve; never schedule or publish one directly. Posts go out at 14:00 UTC, at most one a day, Monday to Saturday, and nothing between Christmas Eve and the first working day of January apart from Dec 28 to 30. Copy follows the hard rules above (no invented numbers, home services only) and the ownership wording: the client's data, accounts and setup are theirs, the underlying system is licensed. Never "once the final invoice is paid, it's yours" or "your system".
 
-January posts (owner, 2027-01-01: "rewrite the January posts to match"): 14 of the 21 were rewritten as short picture stories that match the page and saved as drafts on their own dates, waiting for the owner's yes, with Jan 25 (its first slide said app). The other 6 (Jan 7, 9, 12, 13, 15 and 20) stay as they were. No price for the service and no "$1,000 plan" in any post. Use US words ("call", not "ring").
+January posts (owner, 2027-01-01: "rewrite the January posts to match"): 14 of the 21 were rewritten as short picture stories that match the page and saved as drafts on their own dates, waiting for the owner's yes, with Jan 25 (its first slide said app). The other 6 (Jan 7, 9, 12, 13, 15 and 20) stay as they were. No price for the service and no "$1,000 plan" in any post. Use US words ("call", not "ring"). Later the same day 11 of them (Jan 4, 5, 6, 8, 14, 18, 19, 21, 22, 23 and 27) became Mike stories, one moment each; Jan 11, 16, 25 and 26 are true stories and stay without him.
 
 ## Paid ads (Dec 2026)
 
