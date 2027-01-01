@@ -31,6 +31,7 @@ Owner: "better storytelling. Not selling AI. But selling the solution", "I am tr
 - AI, Grok, Claude and ChatGPT only come up near the bottom (FAQ, the bill, the bot check).
 - Never promise more customers. Say "the jobs you were losing".
 - **Never call it an app** (owner, 2027-01-01: "Don't say app. Call it a solution"), on the site, in posts, ads or the video. Only the tools owners already use (Jobber, CompanyCam and so on) are apps.
+- **Say "One solution to ..."**, never "I set up one solution that ...", and do not talk about testing it on their jobs (owner, 2027-01-01).
 - The Jobber, CompanyCam and GoHighLevel animation (`.joins`, "Keep the apps you've got.") stays: the owner asked for it back on 2027-01-01.
 - Page order: hero, one job (`#jobs`), video, the apps animation, what you get back, proof (`#proof`), logos, how it goes (`#offer`), form (`#apply`), who (`#who`), FAQ (`#faq`), the AI bill (`#bill`), free bot check (`#botcheck`), last call. Keep the ids `#bill` and `#botcheck`: the ads link to them. `#plan`, `#vid` and `#packages` are gone.
 - Video: `public/img/one-job.mp4` (gutters, 16:9, just under two minutes, made-up company), plays on click, loaded whole as a blob.
