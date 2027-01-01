@@ -1,6 +1,6 @@
 # Project: Plan First Studio funnel
 
-Static two-page funnel for a digital transformation consultant. It sells one app, set up for the owner (done for you), to established home service businesses. The page books a free 30-minute call. Hosted on Cloudflare (Workers with static assets) from this GitHub repo. No build step, no framework.
+Static two-page funnel for a digital transformation consultant. It sells one solution (never say app), set up for the owner (done for you), to established home service businesses. The page books a free 30-minute call. Hosted on Cloudflare (Workers with static assets) from this GitHub repo. No build step, no framework.
 
 ## Files
 
@@ -30,9 +30,11 @@ Owner: "better storytelling. Not selling AI. But selling the solution", "I am tr
 - One button, "Show me on my jobs", books the free 30-minute call: they bring one real job and go through it.
 - AI, Grok, Claude and ChatGPT only come up near the bottom (FAQ, the bill, the bot check).
 - Never promise more customers. Say "the jobs you were losing".
-- Page order: hero, one job (`#jobs`), video, what you get back, proof (`#proof`), logos, how it goes (`#offer`), form (`#apply`), who (`#who`), FAQ (`#faq`), the AI bill (`#bill`), free bot check (`#botcheck`), last call. Keep the ids `#bill` and `#botcheck`: the ads link to them. `#plan`, `#vid` and `#packages` are gone.
+- **Never call it an app** (owner, 2027-01-01: "Don't say app. Call it a solution"), on the site, in posts, ads or the video. Only the tools owners already use (Jobber, CompanyCam and so on) are apps.
+- The Jobber, CompanyCam and GoHighLevel animation (`.joins`, "Keep the apps you've got.") stays: the owner asked for it back on 2027-01-01.
+- Page order: hero, one job (`#jobs`), video, the apps animation, what you get back, proof (`#proof`), logos, how it goes (`#offer`), form (`#apply`), who (`#who`), FAQ (`#faq`), the AI bill (`#bill`), free bot check (`#botcheck`), last call. Keep the ids `#bill` and `#botcheck`: the ads link to them. `#plan`, `#vid` and `#packages` are gone.
 - Video: `public/img/one-job.mp4` (gutters, 16:9, just under two minutes, made-up company), plays on click, loaded whole as a blob.
-- Taken off: the live $500k counter, the $1,000 plan panel, the jobs you're sick of list, the app hub and the plan video. Do not add them back unless asked.
+- Taken off: the live $500k counter, the $1,000 plan panel, the jobs you're sick of list and the plan video. Do not add them back unless asked.
 
 ## The offer before (owner, 2026-12-26; background)
 
@@ -111,7 +113,7 @@ var CONFIG = { webhookUrl: "/api/lead", thanksUrl: "thanks.html" };
 
 Claude runs the Plan First Studio Instagram through Buffer (organization "My Organization", the planfirststudio Instagram channel). Owner's rule: every new post is saved as a Buffer DRAFT for the owner to approve; never schedule or publish one directly. Posts go out at 14:00 UTC, at most one a day, Monday to Saturday, and nothing between Christmas Eve and the first working day of January apart from Dec 28 to 30. Copy follows the hard rules above (no invented numbers, home services only) and the ownership wording: the client's data, accounts and setup are theirs, the underlying system is licensed. Never "once the final invoice is paid, it's yours" or "your system".
 
-January posts (owner, 2027-01-01: "rewrite the January posts to match"): 14 of the 21 were rewritten as short picture stories that match the page and saved as drafts on their own dates, waiting for the owner's yes. The other 7 (Jan 7, 9, 12, 13, 15, 20 and 25) stay as they were. No price for the service and no "$1,000 plan" in any post. Use US words ("call", not "ring").
+January posts (owner, 2027-01-01: "rewrite the January posts to match"): 14 of the 21 were rewritten as short picture stories that match the page and saved as drafts on their own dates, waiting for the owner's yes, with Jan 25 (its first slide said app). The other 6 (Jan 7, 9, 12, 13, 15 and 20) stay as they were. No price for the service and no "$1,000 plan" in any post. Use US words ("call", not "ring").
 
 ## Paid ads (Dec 2026)
 
