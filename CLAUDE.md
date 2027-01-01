@@ -1,10 +1,10 @@
 # Project: Plan First Studio funnel
 
-Static two-page funnel for a digital transformation consultant. It sells a $1,000 written plan, then an optional build and monthly retainer, to established home service businesses. Hosted on Cloudflare (Workers with static assets) from this GitHub repo. No build step, no framework.
+Static two-page funnel for a digital transformation consultant. It sells one app, set up for the owner (done for you), to established home service businesses. The page books a free 30-minute call. Hosted on Cloudflare (Workers with static assets) from this GitHub repo. No build step, no framework.
 
 ## Files
 
-- `public/index.html`: landing page: plan vs no plan video, the $1,000 plan, application form (self-contained: inline CSS and JS)
+- `public/index.html`: landing page: the owner's story, one job start to finish, the video, proof, application form (self-contained: inline CSS and JS)
 - `public/scorecard.html`: the 11-question Leak Scorecard; collects name and email, then shows a score out of 100 and the top three leaks
 - `public/privacy.html` and `public/terms.html`: plain-English privacy policy and terms, linked from the footers. Contact email info@planfirststudio.com; governing law is worded generically
 - `public/robots.txt`, `public/sitemap.xml`, `public/img/og.png`: crawl hints and the social share image (LinkedIn link previews). Canonical and Open Graph tags point at planfirststudio.com
@@ -21,7 +21,20 @@ Static two-page funnel for a digital transformation consultant. It sells a $1,00
 
 "The lander is very wordy. Make it all visual to tell the same story." Every section makes its point with a picture (icon rows, the app hub, the plan fork, paper card to report card, rules lanes, bill bars and funnel, proof tiles) and a few words. Do not add paragraphs back: if something needs explaining, put it in the "See the full list" fold in the $5,000 panel or in the FAQ. Pictures use real numbers or are marked as an example. The exact terms (guarantee, $2,500 plan, fees not included, licence) stay on the page.
 
-## The offer now (owner, 2026-12-26; wins over anything older below)
+## The page now (owner, 2027-01-01; wins over everything older below)
+
+Owner: "better storytelling. Not selling AI. But selling the solution", "I am trying to save your marriage, give you more family time, get you more customers", "should we even put the price if we're trying to sell a solution".
+
+- **The reader is the main character**: a busy owner with crews out every day. It opens with "Your family's at dinner. You're still doing quotes." and ends the job story with "You're home for dinner." Kim is a made-up customer and the page says so; her prices are marked as examples.
+- **No price anywhere on the site, in posts or in ads.** The page says "One fixed price, in writing, before I start." Prices are talked about on the call. This replaces "the $1,000 is the only price".
+- One button, "Show me on my jobs", books the free 30-minute call: they bring one real job and go through it.
+- AI, Grok, Claude and ChatGPT only come up near the bottom (FAQ, the bill, the bot check).
+- Never promise more customers. Say "the jobs you were losing".
+- Page order: hero, one job (`#jobs`), video, what you get back, proof (`#proof`), logos, how it goes (`#offer`), form (`#apply`), who (`#who`), FAQ (`#faq`), the AI bill (`#bill`), free bot check (`#botcheck`), last call. Keep the ids `#bill` and `#botcheck`: the ads link to them. `#plan`, `#vid` and `#packages` are gone.
+- Video: `public/img/one-job.mp4` (gutters, 16:9, just under two minutes, made-up company), plays on click, loaded whole as a blob.
+- Taken off: the live $500k counter, the $1,000 plan panel, the jobs you're sick of list, the app hub and the plan video. Do not add them back unless asked.
+
+## The offer before (owner, 2026-12-26; background)
 
 The offer is **the plan: $1,000 fixed**. The owner: "before you let a bunch of bots loose", "all these tradies are using Grok, they can feed it my plan", "I can build it out later", "AI will only give you what you ask, it's not going to come up with the ideas for you".
 
