@@ -111,11 +111,11 @@ var CONFIG = { webhookUrl: "/api/lead", thanksUrl: "thanks.html" };
 
 Claude runs the Plan First Studio Instagram through Buffer (organization "My Organization", the planfirststudio Instagram channel). Owner's rule: every new post is saved as a Buffer DRAFT for the owner to approve; never schedule or publish one directly. Posts go out at 14:00 UTC, at most one a day, Monday to Saturday, and nothing between Christmas Eve and the first working day of January apart from Dec 28 to 30. Copy follows the hard rules above (no invented numbers, home services only) and the ownership wording: the client's data, accounts and setup are theirs, the underlying system is licensed. Never "once the final invoice is paid, it's yours" or "your system".
 
-Three bot check carousel drafts ("Built your own bot?", "It texted the wrong thing.", "It works fine. For now.") wait in Buffer for approval, suggested for Jan 20, 21 and 22 at 14:00 UTC.
+January posts (owner, 2027-01-01: "rewrite the January posts to match"): 14 of the 21 were rewritten as short picture stories that match the page and saved as drafts on their own dates, waiting for the owner's yes. The other 7 (Jan 7, 9, 12, 13, 15, 20 and 25) stay as they were. No price for the service and no "$1,000 plan" in any post. Use US words ("call", not "ring").
 
 ## Paid ads (Dec 2026)
 
-Three static ads around the real AI bill are drafted for January (two bills, who needed a call, free bot check). They link to `/?utm_...#bill` and `#botcheck`, so keep both ids on the page. The lead alert email shows the campaign and the ad from the utm tags. The ads sell the $1,000 plan (owner, 2026-12-26); never put a build or monthly price in an ad. Keep "the two do different jobs" next to the $750 figure. No spend or launch without the owner's yes.
+Three static ads around the real AI bill are drafted for January (two bills, who needed a call, free bot check). They link to `/?utm_...#bill` and `#botcheck`, so keep both ids on the page. The lead alert email shows the campaign and the ad from the utm tags. The ads still talk about the $1,000 plan and must be rewritten to match the page before any launch: no price for the service in an ad (owner, 2027-01-01). Keep "the two do different jobs" next to the $750 figure. No spend or launch without the owner's yes.
 
 ## Open TODOs
 
